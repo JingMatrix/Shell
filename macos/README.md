@@ -80,7 +80,7 @@ once and preserves it on reruns. Remove the file to show the greeting again.
 | Ctrl-B Ctrl-B | Put `tmux attach \|\| tmux` into the buffer; Enter executes it. |
 | `ocr [eng\|fra\|chi_sim\|chi_tra\|num] [image]` | Read a clipboard image or select a region with macOS Screenshot; copy OCR text back. |
 | `qb` | Use qutebrowser's own IPC through its CLI; omit Sway workspace manipulation. |
-| `ls`, `l`, Kitty links | `eza` replaces GNU-only flags/colorls; Kitty-specific helpers load only inside Kitty. |
+| `ls`, `l`, Kitty links | `ls` stays the plain system command; `l` and `ll` use `eza` instead of colorls; Kitty-specific helpers load only inside Kitty. |
 | `nnn` deletion | Uses `/usr/bin/trash` to move items to macOS Trash, including outside Kitty. |
 | User binaries, Go, Cargo, gems, pnpm | Preserve inherited PATH and add user tool paths without replacing system paths. |
 | Android/Kaldi/luamake | Enabled when their SDK/project directories exist, with the native Mac Android SDK path preferred. |

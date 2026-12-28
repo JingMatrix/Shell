@@ -74,14 +74,14 @@ function qb {
 compdef _ocr ocr
 
 alias gcl="git clone --recursive --shallow-submodules --depth 1"
+# Oh My Zsh aliases ls; keep the plain command, since programs read its output.
+(( ! $+aliases[ls] )) || unalias ls
 if [[ $TERM == xterm-kitty ]]; then
-	alias ls="ls --color --hyperlink=auto"
 	alias l="colorls -al --hyperlink"
 	function rg {
 		kitty +kitten hyperlinked_grep $@
 	}
 else
-	alias ls="ls --color"
 	alias l="colorls -al"
 fi
 

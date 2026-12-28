@@ -10,16 +10,15 @@ KEYTIMEOUT=10
 
 alias gcl='git clone --recursive --shallow-submodules --depth 1'
 (( ! $+commands[nvim] )) || alias vim=nvim
+# Oh My Zsh aliases ls; keep the plain command, since programs read its output.
+(( ! $+aliases[ls] )) || unalias ls
 if (( $+commands[eza] )); then
-    alias ls='eza --group-directories-first'
     alias l='eza --long --all --git --group-directories-first'
     alias ll=l
 else
-    alias ls='ls -G'
     alias l='ls -lahG'
 fi
 if [[ $TERM == xterm-kitty ]]; then
-    (( ! $+commands[eza] )) || alias ls='eza --group-directories-first --hyperlink'
     alias icat='kitten icat'
     function rg { kitten hyperlinked_grep "$@"; }
 fi
