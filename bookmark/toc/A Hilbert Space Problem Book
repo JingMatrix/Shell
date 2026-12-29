@@ -1,0 +1,584 @@
+d=0
+Preface,7
+Contents,11
+Problems,19
+	1. Vectors,21
+		1. Limits of quadratic forms,21
+		2. Schwarz inequality,22
+		3. Representation of linear functionals,22
+		4. Strict convexity,22
+		5. Continuous curves,23
+		6. Uniqueness of crinkled arcs,24
+		7. Linear dimension,24
+		8. Total sets,24
+		9. Infinitely total sets,25
+		10. Infinite Vandermondes,25
+		11. T-total sets,26
+		12. Approximate bases,26
+	2. Spaces,27
+		13. Vector sums,27
+		14. Lattice of subspaces,27
+		15. Vector sums and the modular law,28
+		16. Local compactness and dimension,28
+		17. Separability and dimension,28
+		18. Measure in Hilbert space,28
+	3. Weak Topology,30
+		19. Weak closure of subspaces,30
+		20. Weak continuity of norm and inner product,31
+		21. Semicontinuity of norm,31
+		22. Weak separability,32
+		23. Weak compactness of the unit ball,32
+		24. Weak metrizability of the unit ball,32
+		25. Weak closure of the unit sphere,32
+		26. Weak metrizability and separability,32
+		27. Uniform boundedness,32
+		28. Weak metrizability of Hilbert space,33
+		29. Linear functionals on l²,33
+		30. Weak completeness,34
+	4. Analytic Functions,35
+		31. Analytic Hilbert spaces,35
+		32. Basis for A²,35
+		33. Real functions in H²,35
+		34. Products in H²,37
+		35. Analytic characterization of H²,37
+		36. Functional Hilbert spaces,37
+		37. Kernel functions,38
+		38. Conjugation in functional Hilbert spaces,39
+		39. Continuity of extension,40
+		40. Radial limits,40
+		41. Bounded approximation,40
+		42. Multiplicativity of extension,40
+		43. Dirichlet problem,40
+	5. Infinite Matrices,41
+		44. Column-finite matrices,41
+		45. Schur test,42
+		46. Hilbert matrix,43
+		47. Exponential Hilbert matrix,43
+		48. Positivity of the Hilbert matrix,43
+		49. Series of vectors,43
+	6. Boundedness and Invertibility,45
+		50. Boundedness on bases,45
+		51. Uniform boundedness of linear transformations,45
+		52. Invertible transformations,46
+		53. Diminishable complements,47
+		54. Dimension in inner-product spaces,48
+		55. Total orthonormal sets,48
+		56. Preservation of dimension,48
+		57. Projections of equal rank,49
+		58. Closed graph theorem,49
+		59. Range inclusion and factorization,49
+		60. Unbounded symmetric transformations,50
+	7. Multiplication Operators,51
+		61. Diagonal operators,51
+		62. Multiplications on l²,52
+		63. Spectrum of a diagonal operator,52
+		64. Norm of a multiplication,53
+		65. Boundedness of multipliers,53
+		66. Boundedness of multiplications,53
+		67. Spectrum of a multiplication,53
+		68. Multiplications on functional Hilbert spaces,54
+		69. Multipliers of functional Hilbert spaces,54
+	8. Operator Matrices,56
+		70. Commutative operator determinants,56
+		71. Operator determinants,57
+		72. Operator determinants with a finite entry,58
+	9. Properties of Spectra,59
+		73. Spectra and conjugation,59
+		74. Spectral mapping theorem,60
+		75. Similarity and spectrum,60
+		76. Spectrum of a product,61
+		77. Closure of approximate point spectrum,61
+		78. Boundary of spectrum,61
+	10. Examples of Spectra,62
+		79. Residual spectrum of a normal operator,62
+		80. Spectral parts of a diagonal operator,62
+		81. Spectral parts of a multiplication,62
+		82. Unilateral shift,62
+		83. Structure of the set of eigenvectors,63
+		84. Bilateral shift,63
+		85. Spectrum of a functional multiplication,64
+	11. Spectral Radius,65
+		86. Analyticity of resolvents,65
+		87. Non-emptiness of spectra,65
+		88. Spectral radius,66
+		89. Weighted shifts,66
+		90. Similarity of weighted shifts,67
+		91. Norm and spectral radius of a weighted shift,68
+		92. Power norms,68
+		93. Eigenvalues of weighted shifts,68
+		94. Approximate point spectrum of a weighted shift,69
+		95. Weighted sequence spaces,69
+		96. One-point spectrum,70
+		97. Analytic quasinilpotents,71
+		98. Spectrum of a direct sum,71
+	12. Norm Topology,72
+		99. Metric space of operators,72
+		100. Continuity of inversion,72
+		101. Interior of conjugate class,73
+		102. Continuity of spectrum,73
+		103. Semicontinuity of spectrum,74
+		104. Continuity of spectral radius,74
+		105. Normal continuity of spectrum,75
+		106. Quasinilpotent perturbations of spectra,76
+	13. Operator Topologies,77
+		107. Topologies for operators,77
+		108. Continuity of norm,79
+		109. Semicontinuity of operator norm,79
+		110. Continuity of adjoint,79
+		111. Continuity of multiplication,79
+		112. Separate continuity of multiplication,80
+		113. Sequential continuity of multiplication,80
+		114. Weak sequential continuity of squaring,80
+		115. Weak convergence of projections,80
+	14. Strong Operator Topology,81
+		116. Strong normal continuity of adjoint,81
+		117. Strong bounded continuity of multiplication,81
+		118. Strong operator versus weak vector convergence,81
+		119. Strong semicontinuity of spectrum,81
+		120. Increasing sequences of Hermitian operators,82
+		121. Square roots,82
+		122. Infimum of two projections,82
+	15. Partial Isometries,84
+		123. Spectral mapping theorem for normal operators,84
+		124. Decreasing squares,86
+		125. Polynomially diagonal operators,86
+		126. Continuity of the functional calculus,86
+		127. Partial isometries,87
+		128. Maximal partial isometries,88
+		129. Closure and connectedness of partial isometries,89
+		130. Rank, co-rank, and nullity,89
+		131. Components of the space of partial isometries,90
+		132. Unitary equivalence for partial isometries,90
+		133. Spectrum of a partial isometry,91
+	16. Polar Decomposition,92
+		134. Polar decomposition,92
+		135. Maximal polar representation,93
+		136. Extreme points,93
+		137. Quasinormal operators,93
+		138. Mixed Schwarz inequality,93
+		139. Quasinormal weighted shifts,94
+		140. Density of invertible operators,94
+		141. Connectedness of invertible operators,94
+	17. Unilateral Shift,95
+		142. Reducing subspaces of normal operators,95
+		143. Products of symmetries,95
+		144. Unilateral shift versus normal operators,95
+		145. Square root of shift,96
+		146. Commutant of the bilateral shift,96
+		147. Commutant of the unilateral shift,96
+		148. Commutant of the unilateral shift as limit,97
+		149. Characterization of isometries,97
+		150. Distance from shift to unitary operators,98
+		151. Square roots of shifts,98
+		152. Shifts as universal operators,99
+		153. Similarity to parts of shifts,99
+		154. Similarity to contractions,100
+		155. Wandering subspaces,100
+		156. Special invariant subspaces of the shift,101
+		157. Invariant subspaces of the shift,101
+		158. F. and M. Riesz theorem,102
+		159. Reducible weighted shifts,103
+	18. Cyclic Vectors,104
+		160. Cyclic vectors,104
+		161. Density of cyclic operators,106
+		162. Density of non-cyclic operators,106
+		163. Cyclicity of a direct sum,106
+		164. Cyclic vectors of adjoints,106
+		165. Cyclic vectors of a position operator,106
+		166. Totality of cyclic vectors,107
+		167. Cyclic operators and matrices,107
+		168. Dense orbits,107
+	19. Properties of Compactness,108
+		169. Mixed continuity,108
+		170. Compact operators,108
+		171. Diagonal compact operators,109
+		172. Normal compact operators,110
+		173. Hilbert-Schmidt operators,110
+		174. Compact versus Hilbert-Schmidt,112
+		175. Limits of operators of finite rank,112
+		176. Ideals of operators,112
+		177. Compactness on bases,113
+		178. Square root of a compact operator,113
+		179. Fredholm alternative,113
+		180. Range of a compact operator,114
+		181. Atkinson's theorem,114
+		182. Weyl's theorem,114
+		183. Perturbed spectrum,115
+		184. Shift modulo compact operators,115
+		185. Distance from shift to compact operators,115
+	20. Examples of Compactness,116
+		186. Bounded Volterra kernels,116
+		187. Unbounded Volterra kernels,117
+		188. Volterra integration operator,117
+		189. Skew-symmetric Volterra operator,118
+		190. Norm 1, spectrum {1},118
+		191. Donoghue lattice,118
+	21. Subnormal Operators,121
+		192. Putnam-Fuglede theorem,121
+		193. Algebras of normal operators,122
+		194. Spectral measure of the unit disc,122
+		195. Subnormal operators,123
+		196. Quasinormal invariants,124
+		197. Minimal normal extensions,124
+		198. Polynomials in the shift,124
+		199. Similarity of subnormal operators,125
+		200. Spectral inclusion theorem,125
+		201. Filling in holes,125
+		202. Extensions of finite co-dimension,125
+		203. Hyponormal operators,126
+		204. Normal and subnormal partial isometries,127
+		205. Norm powers and power norms,128
+		206. Compact hyponormal operators,128
+		207. Hyponormal, compact imaginary part,128
+		208. Hyponormal idempotents,129
+		209. Powers of hyponormal operators,129
+	22. Numerical Range,130
+		210. Toeplitz-Hausdorff theorem,130
+		211. Higher-dimensional numerical range,132
+		212. Closure of numerical range,132
+		213. Numerical range of a compact operator,132
+		214. Spectrum and numerical range,133
+		215. Quasinilpotence and numerical range,133
+		216. Normality and numerical range,133
+		217. Subnormality and numerical range,134
+		218. Numerical radius,134
+		219. Normaloid, convexoid, and spectraloid operators,135
+		220. Continuity of numerical range,135
+		221. Power inequality,136
+	23. Unitary Dilations,138
+		222. Unitary dilations,138
+		223. Images of subspaces,139
+		224. Weak closures and dilations,139
+		225. Strong closures and extensions,140
+		226. Strong limits of hyponormal operators,142
+		227. Unitary power dilations,142
+		228. Ergodic theorem,144
+		229. von Neumann's inequality,145
+	24. Commutators,146
+		230. Commutators,146
+		231. Limits of commutators,147
+		232. Kleinecke-Shirokov theorem,148
+		233. Distance from a commutator to the identity,148
+		234. Operators with large kernels,148
+		235. Direct sums as commutators,150
+		236. Positive self-commutators,150
+		237. Projections as self-commutators,151
+		238. Multiplicative commutators,151
+		239. Unitary multiplicative commutators,152
+		240. Commutator subgroup,152
+	25. Toeplitz Operators,153
+		241. Laurent operators and matrices,153
+		242. Toeplitz operators and matrices,153
+		243. Toeplitz products,155
+		244. Compact Toeplitz products,156
+		245. Spectral inclusion theorem for Toeplitz operators,156
+		246. Continuous Toeplitz products,157
+		247. Analytic Toeplitz operators,157
+		248. Eigenvalues of Hermitian Toeplitz operators,157
+		249. Zero-divisors,158
+		250. Spectrum of a Hermitian Toeplitz operator,158
+Hints,159
+	1. Vectors,161
+	2. Spaces,161
+	3. Weak Topology,162
+	4. Analytic Functions,163
+	5. Infinite Matrices,164
+	6. Boundedness and Invertibility,165
+	7. Multiplication Operators,166
+	8. Operator Matrices,166
+	9. Properties of Spectra,167
+	10. Examples of Spectra,167
+	11. Spectral Radius,168
+	12. Norm Topology,169
+	13. Operator Topologies,170
+	14. Strong Operator Topology,170
+	15. Partial Isometries,171
+	16. Polar Decomposition,172
+	17. Unilateral Shift,172
+	18. Cyclic Vectors,174
+	19. Properties of Compactness,175
+	20. Examples of Compactness,176
+	21. Subnormal Operators,177
+	22. Numerical Range,178
+	23. Unitary Dilations,179
+	24. Commutators,180
+	25. Toeplitz Operators,181
+Solutions,183
+	1. Vectors,185
+		Solution 1,185
+		Solution 2,185
+		Solution 3,186
+		Solution 4,186
+		Solution 5,187
+		Solution 6,187
+		Solution 7,188
+		Solution 8,190
+		Solution 9,191
+		Solution 10,191
+		Solution 11,192
+		Solution 12,192
+	2. Spaces,194
+		Solution 13,194
+		Solution 14,195
+		Solution 15,195
+		Solution 16,195
+		Solution 17,196
+		Solution 18,196
+	3. Weak Topology,197
+		Solution 19,197
+		Solution 20,198
+		Solution 21,198
+		Solution 22,198
+		Solution 23,198
+		Solution 24,199
+		Solution 25,201
+		Solution 26,201
+		Solution 27,202
+		Solution 28,203
+		Solution 29,203
+		Solution 30,204
+	4. Analytic Functions,205
+		Solution 31,205
+		Solution 32,206
+		Solution 33,208
+		Solution 34,208
+		Solution 35,209
+		Solution 36,210
+		Solution 37,210
+		Solution 38,211
+		Solution 39,212
+		Solution 40,212
+		Solution 41,213
+		Solution 42,215
+		Solution 43,215
+	5. Infinite Matrices,217
+		Solution 44,217
+		Solution 45,218
+		Solution 46,219
+		Solution 47,219
+		Solution 48,219
+		Solution 49,219
+	6. Boundedness and Invertibility,221
+		Solution 50,221
+		Solution 51,222
+		Solution 52,222
+		Solution 53,223
+		Solution 54,224
+		Solution 55,224
+		Solution 56,225
+		Solution 57,226
+		Solution 58,226
+		Solution 59,227
+		Solution 60,227
+	7. Multiplication Operators,228
+		Solution 61,228
+		Solution 62,228
+		Solution 63,229
+		Solution 64,229
+		Solution 65,230
+		Solution 66,231
+		Solution 67,232
+		Solution 68,232
+		Solution 69,233
+	8. Operator Matrices,235
+		Solution 70,235
+		Solution 71,236
+		Solution 72,239
+	9. Properties of Spectra,240
+		Solution 73,240
+		Solution 74,240
+		Solution 75,241
+		Solution 76,242
+		Solution 77,242
+		Solution 78,242
+	10. Examples of Spectra,244
+		Solution 79,244
+		Solution 80,244
+		Solution 81,244
+		Solution 82,245
+		Solution 83,246
+		Solution 84,247
+		Solution 85,247
+	11. Spectral Radius,249
+		Solution 86,249
+		Solution 87,250
+		Solution 88,250
+		Solution 89,251
+		Solution 90,251
+		Solution 91,252
+		Solution 92,252
+		Solution 93,252
+		Solution 94,253
+		Solution 95,254
+		Solution 96,254
+		Solution 97,255
+		Solution 98,255
+	12. Norm Topology,257
+		Solution 99,257
+		Solution 100,257
+		Solution 101,258
+		Solution 102,258
+		Solution 103,259
+		Solution 104,260
+		Solution 105,261
+		Solution 106,262
+	13. Operator Topologies,264
+		Solution 107,264
+		Solution 108,264
+		Solution 109,265
+		Solution 110,265
+		Solution 111,266
+		Solution 112,267
+		Solution 113,267
+		Solution 114,268
+		Solution 115,268
+	14. Strong Operator Topology,269
+		Solution 116,269
+		Solution 117,269
+		Solution 118,270
+		Solution 119,270
+		Solution 120,271
+		Solution 121,272
+		Solution 122,272
+	15. Partial Isometries,274
+		Solution 123,274
+		Solution 124,274
+		Solution 125,275
+		Solution 126,275
+		Solution 127,276
+		Solution 128,277
+		Solution 129,277
+		Solution 130,277
+		Solution 131,278
+		Solution 132,278
+		Solution 133,279
+	16. Polar Decomposition,280
+		Solution 134,280
+		Solution 135,281
+		Solution 136,281
+		Solution 137,282
+		Solution 138,282
+		Solution 139,283
+		Solution 140,283
+		Solution 141,284
+	17. Unilateral Shift,285
+		Solution 142,285
+		Solution 143,286
+		Solution 144,287
+		Solution 145,287
+		Solution 146,288
+		Solution 147,289
+		Solution 148,289
+		Solution 149,290
+		Solution 150,291
+		Solution 151,291
+		Solution 152,292
+		Solution 153,293
+		Solution 154,294
+		Solution 155,295
+		Solution 156,296
+		Solution 157,296
+		Solution 158,297
+		Solution 159,297
+	18. Cyclic Vectors,299
+		Solution 160,299
+		Solution 161,300
+		Solution 162,300
+		Solution 163,301
+		Solution 164,301
+		Solution 165,302
+		Solution 166,303
+		Solution 167,303
+		Solution 168,304
+	19. Properties of Compactness,306
+		Solution 169,306
+		Solution 170,307
+		Solution 171,307
+		Solution 172,308
+		Solution 173,308
+		Solution 174,309
+		Solution 175,310
+		Solution 176,310
+		Solution 177,310
+		Solution 178,312
+		Solution 179,312
+		Solution 180,313
+		Solution 181,313
+		Solution 182,314
+		Solution 183,314
+		Solution 184,314
+		Solution 185,315
+	20. Examples of Compactness,316
+		Solution 186,316
+		Solution 187,317
+		Solution 188,318
+		Solution 189,319
+		Solution 190,320
+		Solution 191,320
+	21. Subnormal Operators,322
+		Solution 192,322
+		Solution 193,323
+		Solution 194,323
+		Solution 195,323
+		Solution 196,324
+		Solution 197,324
+		Solution 198,325
+		Solution 199,325
+		Solution 200,326
+		Solution 201,326
+		Solution 202,327
+		Solution 203,327
+		Solution 204,328
+		Solution 205,329
+		Solution 206,329
+		Solution 207,330
+		Solution 208,330
+		Solution 209,331
+	22. Numerical Range,332
+		Solution 210,332
+		Solution 211,333
+		Solution 212,334
+		Solution 213,335
+		Solution 214,335
+		Solution 215,336
+		Solution 216,336
+		Solution 217,336
+		Solution 218,337
+		Solution 219,337
+		Solution 220,338
+		Solution 221,338
+	23. Unitary Dilations,340
+		Solution 222,340
+		Solution 223,341
+		Solution 224,342
+		Solution 225,342
+		Solution 226,343
+		Solution 227,344
+		Solution 228,344
+		Solution 229,345
+	24. Commutators,347
+		Solution 230,347
+		Solution 231,348
+		Solution 232,348
+		Solution 233,349
+		Solution 234,350
+		Solution 235,351
+		Solution 236,352
+		Solution 237,352
+		Solution 238,353
+		Solution 239,353
+		Solution 240,354
+	25. Toeplitz Operators,356
+		Solution 241,356
+		Solution 242,356
+		Solution 243,358
+		Solution 244,359
+		Solution 245,360
+		Solution 246,361
+		Solution 247,362
+		Solution 248,363
+		Solution 249,363
+		Solution 250,363
+References,365
+List of Symbols,373
+Index,375

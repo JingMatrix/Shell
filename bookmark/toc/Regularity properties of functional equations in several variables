@@ -1,0 +1,42 @@
+d=0
+Table of Contents,7
+Preface,9
+d=9
+Chapter I. Preliminaries,1
+	§1. Introduction,1
+	§2. Notation and terminology,40
+d=8
+Chapter II. Steinhaus type theorems,53
+	§3. Generalizations of a theorem of Steinhaus,53
+	§4. Generalizations of a theorem of Piccard,66
+d=7
+Chapter III. Boundedness and continuity of solutions,73
+	§5. Measurability and boundedness,73
+	§6. Continuity of bounded measurable solutions,76
+	§7. On a problem of Mazur,81
+	§8. Continuity of measurable solutions,86
+	§9. Continuity of solutions having Baire property,94
+	§10. Almost solutions,100
+Chapter IV. Differentiability and analyticity,109
+	§11. Local Lipschitz property of continuous solutions,109
+	§12. Hölder continuity of solutions,128
+	§13. Solutions of bounded variation,132
+	§14. Differentiability,137
+	§15. Higher order differentiability,141
+	§16. Analyticity,144
+d=6
+Chapter V. Regularity theorems on manifolds,157
+	§17. Local and global results on manifolds,157
+d=5
+Chapter VI. Regularity results with fewer variables,169
+	§18. Światak’s method,170
+	§19. Between measurability and continuity,174
+	§20. Between Baire property and continuity,204
+	§21. Between continuity and differentiability,218
+d=4
+Chapter VII. Applications,231
+	§22. Simple applications,231
+	§23. Characterization of the Dirichlet distribution,275
+	§24. Characterization of Weierstrass’s sigma function,285
+References,335
+Index,347

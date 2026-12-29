@@ -1,0 +1,180 @@
+d=0
+Contents,5
+Preface,11
+Notation and Terminology,13
+d=14
+1. MANIFOLD THEORY,1
+	Smooth Manifolds,1
+	Smooth Mappings,4
+	Tangent Vectors,6
+	Differential Maps,9
+	Curves,10
+	Vector Fields,12
+	One-Forms,14
+	Submanifolds,15
+	Immersions and Submersions,19
+	Topology of Manifolds,21
+	Some Special Manifolds,24
+	Integral Curves,27
+2. TENSORS,34
+	Basic Algebra,34
+	Tensor Fields,35
+	Interpretations,36
+	Tensors at a Point,37
+	Tensor Components,39
+	Contraction,40
+	Covariant Tensors,42
+	Tensor Derivations,43
+	Symmetric Bilinear Forms,46
+	Scalar Products,47
+3. SEMI-RIEMANNIAN MANIFOLDS,54
+	Isometries,58
+	The Levi-Civita Connection,59
+	Parallel Translation,65
+	Geodesics,67
+	The Exponential Map,70
+	Curvature,74
+	Sectional Curvature,77
+	Semi-Riemannian Surfaces,80
+	Type-Changing and Metric Contraction,81
+	Frame Fields,84
+	Some Differential Operators,85
+	Ricci and Scalar Curvature,87
+	Semi-Riemannian Product Manifolds,89
+	Local Isometries,90
+	Levels of Structure,93
+4. SEMI-RIEMANNIAN SUBMANIFOLDS,97
+	Tangents and Normals,97
+	The Induced Connection,98
+	Geodesics in Submanifolds,102
+	Totally Geodesic Submanifolds,104
+	Semi-Riemannian Hypersurfaces,106
+	Hyperquadrics,108
+	The Codazzi Equation,114
+	Totally Umbilic Hypersurfaces,116
+	The Normal Connection,118
+	A Congruence Theorem,120
+	Isometric Immersions,121
+	Two-Parameter Maps,122
+5. RIEMANNIAN AND LORENTZ GEOMETRY,126
+	The Gauss Lemma,126
+	Convex Open Sets,129
+	Arc Length,131
+	Riemannian Distance,132
+	Riemannian Completeness,138
+	Lorentz Causal Character,140
+	Timecones,143
+	Local Lorentz Geometry,146
+	Geodesics in Hyperquadrics,149
+	Geodesics in Surfaces,150
+	Completeness and Extendibility,154
+6. SPECIAL RELATIVITY,158
+	Newtonian Space and Time,158
+	Newtonian Space-Time,160
+	Minkowski Spacetime,163
+	Minkowski Geometry,164
+	Particles Observed,167
+	Some Relativistic Effects,171
+	Lorentz-Fitzgerald Contraction,174
+	Energy-Momentum,176
+	Collisions,179
+	An Accelerating Observer,181
+7. CONSTRUCTIONS,185
+	Deck Transformations,185
+	Orbit Manifolds,187
+	Orientability,189
+	Semi-Riemannian Coverings,191
+	Lorentz Time-Orientability,194
+	Volume Elements,194
+	Vector Bundles,197
+	Local Isometries,200
+	Matched Coverings,203
+	Warped Products,204
+	Warped Product Geodesics,207
+	Curvature of Warped Products,209
+	Semi-Riemannian Submersions,212
+8. SYMMETRY AND CONSTANT CURVATURE,215
+	Jacobi Fields,215
+	Tidal Forces,218
+	Locally Symmetric Manifolds,219
+	Isometries of Normal Neighborhoods,221
+	Symmetric Spaces,224
+	Simply Connected Space Forms,227
+	Transvections,231
+9. ISOMETRIES,233
+	Semiorthogonal Groups,233
+	Some Isometry Groups,239
+	Time-Orientability and Space-Orientability,240
+	Linear Algebra,242
+	Space Forms,243
+	Killing Vector Fields,249
+	The Lie Algebra 𝔦(M),252
+	I(M) as Lie Group,254
+	Homogeneous Spaces,257
+10. CALCULUS OF VARIATIONS,263
+	First Variation,263
+	Second Variation,266
+	The Index Form,268
+	Conjugate Points,270
+	Local Minima and Maxima,272
+	Some Global Consequences,277
+	The Endmanifold Case,280
+	Focal Points,281
+	Applications,286
+	Variation of E,288
+	Focal Points along Null Geodesics,290
+	A Causality Theorem,293
+11. HOMOGENEOUS AND SYMMETRIC SPACES,300
+	More about Lie Groups,300
+	Bi-Invariant Metrics,304
+	Coset Manifolds,306
+	Reductive Homogeneous Spaces,310
+	Symmetric Spaces,315
+	Riemannian Symmetric Spaces,319
+	Duality,321
+	Some Complex Geometry,323
+12. GENERAL RELATIVITY; COSMOLOGY,332
+	Foundations,332
+	The Einstein Equation,336
+	Perfect Fluids,337
+	Robertson-Walker Spacetimes,341
+	The Robertson-Walker Flow,345
+	Robertson-Walker Cosmology,347
+	Friedmann Models,350
+	Geodesics and Redshift,353
+	Observer Fields,358
+	Static Spacetimes,360
+13. SCHWARZSCHILD GEOMETRY,364
+	Building the Model,364
+	Geometry of N and B,368
+	Schwarzschild Observers,371
+	Schwarzschild Geodesics,372
+	Free Fall Orbits,374
+	Perihelion Advance,378
+	Lightlike Orbits,380
+	Stellar Collapse,384
+	The Kruskal Plane,386
+	Kruskal Spacetime,389
+	Black Holes,392
+	Kruskal Geodesics,395
+14. CAUSALITY IN LORENTZ MANIFOLDS,401
+	Causality Relations,402
+	Quasi-Limits,404
+	Causality Conditions,407
+	Time Separation,409
+	Achronal Sets,413
+	Cauchy Hypersurfaces,415
+	Warped Products,417
+	Cauchy Developments,419
+	Spacelike Hypersurfaces,425
+	Cauchy Horizons,428
+	Hawking's Singularity Theorem,431
+	Penrose's Singularity Theorem,434
+APPENDIX A. FUNDAMENTAL GROUPS AND COVERING MANIFOLDS,441
+APPENDIX B. LIE GROUPS,446
+	Lie Algebras,447
+	Lie Exponential Map,449
+	The Classical Groups,450
+APPENDIX C. NEWTONIAN GRAVITATION,453
+References,456
+Index,459

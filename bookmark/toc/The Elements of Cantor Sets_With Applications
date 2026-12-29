@@ -1,0 +1,91 @@
+d=1
+Contents in Brief,5
+Contents,6
+Foreword,9
+Preface,11
+Acknowledgments,13
+Introduction,14
+d=16
+1 A Quick Biography of Cantor,1
+d=15
+2 Basics,5
+	2.1 Review,5
+	Exercises,14
+d=14
+3 Introducing the Cantor Set,17
+	3.1 Some Definitions and Basics,17
+	3.2 Size of a Cantor Set,21
+		3.2.1 Cardinality,22
+		3.2.2 Category,29
+		3.2.3 Measure,36
+	3.3 Large and Small,47
+	Exercises,48
+d=13
+4 Cantor Sets and Continued Fractions,51
+	4.1 Introducing Continued Fractions,52
+	4.2 Constructing a Cantor Set,59
+	4.3 Diophantine Equations,60
+	4.4 Miscellaneous,63
+	Exercises,65
+5 p-adic Numbers and Valuations,67
+	5.1 Some Abstract Algebra,67
+	5.2 p-adic Numbers,72
+		5.2.1 An Analysis Point of View,72
+		5.2.2 An Algebra Point of View,75
+	5.3 p-adic Integers and Cantor Sets,80
+	5.4 p-adic Rational Numbers,82
+	Exercises,88
+d=12
+6 Self-Similar Objects,91
+	6.1 The Meaning of Self-Similar,91
+	6.2 Metric Spaces,92
+	6.3 Sequences in (S, d),97
+	6.4 Affine Transformations,106
+	6.5 An Application for an IFS,114
+	Exercises,116
+d=11
+7 Various Notions of Dimension,119
+	7.1 Limit Supremum and Limit Infimum,119
+	7.2 Topological Dimension,123
+	7.3 Similarity Dimension,127
+	7.4 Box-Counting Dimension,128
+	7.5 Hausdorff Measure and Dimension,131
+	7.6 Miscellaneous Notions of Dimension,136
+	Exercises,140
+d=10
+8 Porosity and Thickness—Looking at the Gaps,143
+	8.1 The Porosity of a Set,143
+	8.2 Symmetric Sets and Symmetric Porosity,146
+	8.3 A New and Different Definition of Cantor Set,149
+	8.4 Thickness of a Cantor Set,150
+	8.5 Applying Thickness,151
+	8.6 A Bit More on Thickness,153
+	8.7 Porosity in a Metric Space,154
+	Exercises,156
+9 Creating Pathological Functions via C,157
+	9.1 Sequences of Functions,157
+	9.2 The Cantor Function,161
+	9.3 Space-Filling Curves,168
+	9.4 Baire Class One Functions,171
+	9.5 Darboux Functions,173
+	9.6 Linearly Continuous Functions,177
+	Exercises,180
+10 Generalizations and Applications,181
+	10.1 Generalizing Cantor Sets,181
+	10.2 Fat Cantor Sets,185
+	10.3 Sums of Cantor Sets,186
+	10.4 Differences of Cantor Sets,193
+	10.5 Products of Cantor Sets,195
+	10.6 Cantor Target,197
+	10.7 Ana Sets,198
+	10.8 Average Distance,201
+	10.9 Non-Averaging Sets,203
+	10.10 Cantor Series and Cantor Sets,205
+	10.11 Liouville Numbers and Irrationality Exponents,207
+	10.12 Sets of Sums of Convergent Alternating Series,209
+	10.13 The Monty Hall Problem,211
+d=9
+11 Epilogue,217
+d=8
+References,219
+Index,223

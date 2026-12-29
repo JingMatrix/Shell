@@ -1,0 +1,49 @@
+d=0
+Contents,6
+Preface,8
+Notation,10
+d=13
+Introduction,1
+1 Analytical Setting,10
+	1.1 Preliminaries,10
+	1.2 𝓜(S) as a Normed Space,15
+	1.3 The Positive Cone 𝓜⁺(S),26
+	1.4 Relation to the Wasserstein Distance,42
+2 Structured Population Models on the State Space ℝ⁺,58
+	2.1 Introduction of a Structured Population Model,58
+	2.2 Analysis of the Linear Model,63
+	2.3 The Nonlinear Problem,77
+	2.4 Uniqueness of a Measure Solution,80
+	2.5 Splitting Operator Approach,82
+	2.6 Measure Solutions with Semigroup Splitting Technique,90
+	2.7 Further Notes and References,99
+3 Structured Population Models on Proper Spaces,100
+	3.1 Two-Parameter Families of Homeomorphisms,101
+	3.2 Linear Structured Population Model on a Metric Space,108
+	3.3 The Nonlinear Model,119
+	3.4 Equivalence of the Generalised Model and the PDE Model,128
+	3.5 Applications,136
+4 Numerical Methods for Structured Population Models,148
+	4.1 Finite Difference Schemes,148
+	4.2 Algorithms to Compute Distances Between Measures,150
+	4.3 The Escalator Boxcar Train Algorithm,155
+	4.4 Particle Method Combined with Splitting Operator Technique,177
+	4.5 Further Notes and References,183
+5 Recent Developments and Future Perspectives,186
+	5.1 Asymptotic Analysis,186
+	5.2 Differentiability and Optimal Control Problems,195
+	5.3 Irregular Transport,203
+	5.4 Further Notes and References,207
+Appendix A Topology, Compactness and Proper Spaces,209
+Appendix B Functional Analysis,215
+Appendix C Bounded Lipschitz and Hölder Functions,220
+Appendix D Results on Approximation with Polynomials,229
+Appendix E Differential Geometry,233
+Appendix F Measure Theory,235
+Appendix G Weaker Topologies on Spaces of Measures,242
+Appendix H The Bochner Integral,269
+Appendix I Semigroups,272
+Appendix J Supplement to Chapter 2,278
+Appendix K Technical Proofs from Chapter 3,282
+References,289
+Index,307

@@ -1,0 +1,88 @@
+d=0
+Title Page,5
+Contents,9
+Preface,13
+Preface to the Second Edition,19
+Recipe for a one semester course and interdependence of the chapters,21
+Notations used in the text,23
+d=24
+Prologue. The length function,1
+Chapter 1. Riemann integration,5
+	§1.1. The Riemann integral: A review,5
+	§1.2. Characterization of Riemann integrable functions,18
+	§1.3. Historical notes: The integral from antiquity to Riemann,30
+	§1.4. Drawbacks of the Riemann integral,36
+Chapter 2. Recipes for extending the Riemann integral,45
+	§2.1. A function theoretic view of the Riemann integral,45
+	§2.2. Lebesgue's recipe,47
+	§2.3. Riesz-Daniel recipe,49
+Chapter 3. General extension theory,51
+	§3.1. First extension,51
+	§3.2. Semi-algebra and algebra of sets,54
+	§3.3. Extension from semi-algebra to the generated algebra,58
+	§3.4. Impossibility of extending the length function to all subsets of the real line,61
+	§3.5. Countably additive set functions on intervals,62
+	§3.6. Countably additive set functions on algebras,64
+	§3.7. The induced outer measure,70
+	§3.8. Choosing nice sets: Measurable sets,74
+	§3.9. The σ-algebras and extension from the algebra to the generated σ-algebra,80
+	§3.10. Uniqueness of the extension,84
+	§3.11. Completion of a measure space,89
+Chapter 4. The Lebesgue measure on ℝ and its properties,95
+	§4.1. The Lebesgue measure,95
+	§4.2. Relation of Lebesgue measurable sets with topologically nice subsets of ℝ,99
+	§4.3. Properties of the Lebesgue measure with respect to the group structure on ℝ,103
+	§4.4. Uniqueness of the Lebesgue measure,106
+	§4.5. *Cardinalities of the σ-algebras 𝓛 and 𝓑_ℝ,110
+	§4.6. Nonmeasurable subsets of ℝ,113
+	§4.7. The Lebesgue-Stieltjes measure,114
+Chapter 5. Integration,117
+	§5.1. Integral of nonnegative simple measurable functions,118
+	§5.2. Integral of nonnegative measurable functions,122
+	§5.3. Intrinsic characterization of nonnegative measurable functions,130
+	§5.4. Integrable functions,143
+	§5.5. The Lebesgue integral and its relation with the Riemann integral,153
+	§5.6. L₁[a, b] as completion of 𝓡[a, b],158
+	§5.7. Another dense subspace of L₁[a, b],163
+	§5.8. Improper Riemann integral and its relation with the Lebesgue integral,168
+	§5.9. Calculation of some improper Riemann integrals,172
+Chapter 6. Fundamental theorem of calculus for the Lebesgue integral,175
+	§6.1. Absolutely continuous functions,175
+	§6.2. Differentiability of monotone functions,179
+	§6.3. Fundamental theorem of calculus and its applications,191
+Chapter 7. Measure and integration on product spaces,209
+	§7.1. Introduction,209
+	§7.2. Product of measure spaces,212
+	§7.3. Integration on product spaces: Fubini's theorems,221
+	§7.4. Lebesgue measure on ℝ² and its properties,229
+	§7.5. Product of finitely many measure spaces,237
+Chapter 8. Modes of convergence and Lp-spaces,243
+	§8.1. Integration of complex-valued functions,243
+	§8.2. Convergence: Pointwise, almost everywhere, uniform and almost uniform,248
+	§8.3. Convergence in measure,255
+	§8.4. Lp-spaces,261
+	§8.5. *Necessary and sufficient conditions for convergence in Lp,270
+	§8.6. Dense subspaces of Lp,279
+	§8.7. Convolution and regularization of functions,281
+	§8.8. L∞(X, 𝓢, μ): The space of essentially bounded functions,291
+	§8.9. L₂(X, 𝓢, μ): The space of square integrable functions,296
+	§8.10. L₂-convergence of Fourier series,306
+Chapter 9. The Radon-Nikodym theorem and its applications,311
+	§9.1. Absolutely continuous measures and the Radon-Nikodym theorem,311
+	§9.2. Computation of the Radon-Nikodym derivative,322
+	§9.3. Change of variable formulas,331
+Chapter 10. Signed measures and complex measures,345
+	§10.1. Signed measures,345
+	§10.2. Radon-Nikodym theorem for signed measures,353
+	§10.3. Complex measures,365
+	§10.4. Bounded linear functionals on L_p^r(X, 𝓢, μ),373
+Appendix A. Extended real numbers,385
+Appendix B. Axiom of choice,389
+Appendix C. Continuum hypothesis,391
+Appendix D. Urysohn's lemma,393
+Appendix E. Singular value decomposition of a matrix,395
+Appendix F. Functions of bounded variation,397
+Appendix G. Differentiable transformations,401
+References,409
+Index,413
+Index of notations,419

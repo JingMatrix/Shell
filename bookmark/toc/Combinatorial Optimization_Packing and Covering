@@ -1,0 +1,87 @@
+d=0
+Contents,8
+Preface,12
+d=13
+1 Clutters,1
+	1.1 MFMC Property and Idealness,2
+	1.2 Blocker,5
+	1.3 Examples,7
+		1.3.1 st-Cuts and st-Paths,7
+		1.3.2 Two-Commodity Flows,8
+		1.3.3 r-Cuts and r-Arborescences,9
+		1.3.4 Dicuts and Dijoins,10
+		1.3.5 T-Cuts and T-Joins,10
+		1.3.6 Odd Cycles in Graphs,11
+		1.3.7 Edge Coloring of Graphs,11
+		1.3.8 Feedback Vertex Set,12
+	1.4 Deletion, Contraction, and Minor,13
+2 T-Cuts and T-Joins,15
+	2.1 Proof of the Edmonds–Johnson Theorem,16
+	2.2 Packing T-Cuts,17
+		2.2.1 Theorems of Seymour and Lovász,17
+		2.2.2 More Min-Max Results,19
+	2.3 Packing T-Joins,19
+3 Perfect Graphs and Matrices,21
+	3.1 The Perfect Graph Theorem,22
+	3.2 Perfect Matrices,24
+	3.3 Antiblocker,25
+	3.4 Minimally Imperfect Graphs,25
+4 Ideal Matrices,31
+	4.1 Minimally Nonideal Matrices,31
+		4.1.1 Proof of Lehman's Theorem,33
+		4.1.2 Examples of mni Clutters,36
+	4.2 Ideal Minimally Nonpacking Clutters,39
+	4.3 Clutters such that τ₂(𝒞) < τ₁(𝒞),40
+5 Odd Cycles in Graphs,41
+	5.1 Planar Graphs,41
+	5.2 Signed Graphs,42
+	5.3 Proof Outline of Guenin's Theorem,43
+	5.4 Binary Clutters,45
+		5.4.1 Seymour's Conjecture,46
+		5.4.2 Seymour's MFMC Theorem,47
+6 0, ±1 Matrices and Integral Polyhedra,49
+	6.1 Totally Unimodular Matrices,50
+	6.2 Balanced Matrices,54
+		6.2.1 Integral Polytopes,55
+		6.2.2 Total Dual Integrality,56
+		6.2.3 A Bicoloring Theorem,59
+	6.3 Perfect and Ideal 0, ±1 Matrices,61
+		6.3.1 Relation to Perfect and Ideal 0, 1 Matrices,61
+		6.3.2 Propositional Logic,62
+		6.3.3 Bigraphs and Perfect 0, ±1 Matrices,64
+7 Signing 0, 1 Matrices to Be Totally Unimodular or Balanced,67
+	7.1 Camion's Signing Algorithm,67
+	7.2 Pivoting,68
+	7.3 Tutte's Theorem,70
+	7.4 Truemper's Theorem,71
+		7.4.1 Proof of Truemper's Theorem,72
+		7.4.2 Another Proof of Tutte's Theorem,74
+8 Decomposition by k-Sum,75
+	8.1 Binary Matroids,75
+	8.2 Decomposition of Regular Matroids,78
+		8.2.1 Proof Outline,80
+		8.2.2 Recognition Algorithm,81
+	8.3 Binary Clutters,82
+		8.3.1 Relation to Binary Matroids,82
+		8.3.2 The MFMC Property,84
+		8.3.3 Idealness,85
+9 Decomposition of Balanced Matrices,87
+	9.1 Recognition Algorithm for Balanced 0, 1 Matrices,88
+		9.1.1 Smallest Unbalanced Holes,88
+		9.1.2 Recognition Algorithm,90
+	9.2 Proof Outline of the Decomposition Theorem,95
+		9.2.1 Even Wheels,95
+		9.2.2 A Conjecture,97
+	9.3 Balanced 0, ±1 Matrices,98
+		9.3.1 Decomposition Theorem,98
+		9.3.2 Recognition Algorithm,100
+10 Decomposition of Perfect Graphs,103
+	10.1 Basic Classes,103
+	10.2 Perfection-Preserving Compositions,104
+	10.3 Meyniel Graphs,107
+		10.3.1 D-Structures,109
+		10.3.2 M-Structures,110
+		10.3.3 Expanded Holes,112
+		10.3.4 The Main Theorem,113
+Bibliography,115
+Index,129

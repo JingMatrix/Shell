@@ -1,0 +1,52 @@
+d=1
+Preface,3
+Suggestions for the Use of This Book,4
+Contents,6
+d=8
+Chapter I. Preliminary Notions,1
+	1. Notions of set theory,1
+	2. Theorems on vector spaces,4
+	3. More detailed structure of homomorphisms,10
+	4. Duality and pairing,16
+	5. Linear equations,23
+	6. Suggestions for an exercise,28
+	7. Notions of group theory,29
+	8. Notions of field theory,33
+	9. Ordered fields,40
+	10. Valuations,47
+d=7
+Chapter II. Affine and Projective Geometry,51
+	1. Introduction and the first three axioms,51
+	2. Dilatations and translations,54
+	3. Construction of the field,58
+	4. Introduction of coordinates,63
+	5. Affine geometry based on a given field,66
+	6. Desargues' theorem,70
+	7. Pappus' theorem and the commutative law,73
+	8. Ordered geometry,75
+	9. Harmonic points,79
+	10. The fundamental theorem of projective geometry,85
+	11. The projective plane,98
+d=6
+Chapter III. Symplectic and Orthogonal Geometry,105
+	1. Metric structures on vector spaces,105
+	2. Definitions of symplectic and orthogonal geometry,110
+	3. Common features of orthogonal and symplectic geometry,114
+	4. Special features of orthogonal geometry,126
+	5. Special features of symplectic geometry,136
+	6. Geometry over finite fields,143
+	7. Geometry over ordered fields—Sylvester's theorem,148
+Chapter IV. The General Linear Group,151
+	1. Non-commutative determinants,151
+	2. The structure of GLₙ(k),158
+	3. Vector spaces over finite fields,169
+Chapter V. The Structure of Symplectic and Orthogonal Groups,173
+	1. Structure of the symplectic group,173
+	2. The orthogonal group of euclidean space,178
+	3. Elliptic spaces,179
+	4. The Clifford algebra,186
+	5. The spinorial norm,193
+	6. The cases dim V ≤ 4,196
+	7. The structure of the group Ω(V),204
+Bibliography and Suggestions for Further Reading,212
+Index,213

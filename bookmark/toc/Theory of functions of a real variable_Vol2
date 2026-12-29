@@ -1,0 +1,66 @@
+d=1
+Translator's Note,3
+Contents,5
+d=-1
+Chapter X. Singular Integrals. Trigonometric Series. Convex Functions,11
+	1. Concept of Singular Integral,11
+	2. Representation of a Function by a Singular Integral at a Given Point,15
+	3. Application to the Theory of Fourier Series,21
+	4. Further Properties of Trigonometric and Fourier Series,29
+	5. Schwarz Derivatives and Convex Functions,36
+	6. Uniqueness of the Trigonometric Series Expansion of a Function,48
+	Exercises,57
+Chapter XI. Point Sets in Two-Dimensional Space,60
+	1. Closed Sets,60
+	2. Open Sets,62
+	3. Theory of Measure of Plane Sets,64
+	4. Measurability and Measure as Invariants under Isometries,70
+	5. The Relation between the Measure of a Plane Set and the Measures of Its Sections,75
+Chapter XII. Measurable Functions of Several Variables and Their Integration,80
+	1. Measurable Functions. Extension of Continuous Functions,80
+	2. The Lebesgue Integral and Its Geometric Interpretation,83
+	3. Fubini's Theorem,85
+	4. Interchanging the Order of Integration,90
+Chapter XIII. Set Functions and Their Applications in the Theory of Integration,94
+	1. Absolutely Continuous Set Functions,94
+	2. The Indefinite Integral and the Differentiation of It,100
+	3. Generalization of the Preceding Results,103
+Chapter XIV. Transfinite Numbers,107
+	1. Ordered Sets. Order Types,107
+	2. Well-Ordered Sets,112
+	3. Ordinal Numbers,115
+	4. Transfinite Induction,118
+	5. The Second Number Class,119
+	6. Alephs,122
+	7. Zermelo's Axiom and Theorem,124
+Chapter XV. The Baire Classification,128
+	1. Baire Classes,128
+	2. Non-Vacuousness of the Baire Classes,133
+	3. Functions of the First Class,139
+	4. Semi-Continuous Functions,149
+Chapter XVI. Certain Generalizations of the Lebesgue Integral,157
+	1. Introduction,157
+	2. Definition of the Perron Integral,158
+	3. Fundamental Properties of the Perron Integral,160
+	4. The Indefinite Perron Integral,163
+	5. Comparison of the Perron and Lebesgue Integrals,165
+	6. Abstract Definition of the Integral and Its Generalizations,169
+	7. The Denjoy Integral in the Restricted Sense (i.e. the Denjoy-Perron Integral),175
+	8. H. Hake's Theorem,178
+	9. The P. S. Aleksandrov-H. Looman Theorem,185
+	10. The Denjoy Integral in the Wide Sense (i.e. the Denjoy-Khinchin Integral),189
+	Exercises,191
+Chapter XVII. Some Ideas from Functional Analysis,193
+	1. Metric and, in Particular, Normed Linear Spaces,193
+	2. Compactness,198
+	3. Conditions for Compactness in Certain Spaces,202
+	4. Banach's "Fixed-Point Principle" and Some of Its Applications,216
+Appendices,225
+	I. Arc Length of a Curve,225
+	II. Steinhaus's Example,228
+	III. Certain Supplementary Information about Convex Functions,230
+	IV. Change of Variable in the Lebesgue Integral,234
+	V. Hausdorff's Theorem,238
+	VI. Indefinite Integrals and Absolutely Continuous Set Functions,246
+	VII. The Role of Russian and Soviet Mathematicians in the Development of the Theory of Functions of a Real Variable,248
+Index,259

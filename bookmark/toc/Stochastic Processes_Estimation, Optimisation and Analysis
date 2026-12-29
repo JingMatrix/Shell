@@ -1,0 +1,111 @@
+d=0
+Title Page,4
+Contents,6
+Introduction,10
+d=13
+1 Stochastic Processes,1
+	1.1. Introduction,1
+	1.2. Foundations of Probability,1
+		1.2.1. Intuitive Definition of Probability,3
+		1.2.2. Random Variables,11
+		1.2.3. Stochastic Processes,15
+		1.2.4. Probability Distribution and Probability Density,19
+		1.2.5. Expectation and Conditional Mathematical Expectation,23
+		1.2.6. Characteristic Function,35
+		1.2.7. Orthogonal and Uncorrelated Sequences,37
+		1.2.8. On Convergence,41
+	1.3. Finite Markov Chains,46
+	1.4. Renewal Processes,62
+	1.5. Martingale, Supermartingale, Submartingale,68
+		1.5.1. Examples of Martingales,69
+		1.5.2. Martingale Convergence Theorems,80
+	1.6. Some Definitions,84
+	1.7. Conclusions,88
+2 Estimation of Probability Densities,93
+	2.1. Introduction,93
+	2.2. Main Probability Distributions,93
+		2.2.1. Bernoulli Distribution,94
+		2.2.2. Binomial Distribution,94
+		2.2.3. Hypergeometric Distribution,95
+		2.2.4. Poisson Distribution,96
+		2.2.5. Gaussian Distribution,99
+		2.2.6. Truncated Normal Distribution,102
+		2.2.7. Lognormal Distribution,102
+		2.2.8. Laplace Distribution,104
+		2.2.9. Cauchy Distribution,105
+		2.2.10. Exponential Distribution,106
+		2.2.11. Geometric Distribution,108
+		2.2.12. Rayleigh Distribution,109
+		2.2.13. Gamma Distribution,110
+		2.2.14. Weibull Distribution,111
+	2.3. Skewness and Kurtosis Measures,117
+	2.4. Classification of Probability Distributions,121
+	2.5. Transformation of Random Variables,123
+	2.6. Estimation of Probability Density Functions,130
+		2.6.1. Method of Moments,131
+		2.6.2. Series of Rectangular Pulses,132
+		2.6.3. Modeling Using Polynomials,133
+		2.6.4. Kernel Estimators,134
+		2.6.5. Maximum Likelihood,136
+		2.6.6. Expectation Maximization,138
+		2.6.7. Neural Networks,141
+	2.7. Numerical Examples,146
+		2.7.1. EM algorithm,146
+		2.7.2. Kurtosis-based EM-algorithm,147
+		2.7.3. Maximum Likelihood Estimation Using SNN,149
+	2.8. Model Validation,153
+		2.8.1. The χ² Approach,153
+		2.8.2. Kolmogorov Criterion,156
+	2.9. Stochastic Approximation,157
+	2.10. Conclusion,160
+3 Optimization Techniques,167
+	3.1. Introduction,167
+	3.2. Stochastic Approximation Techniques,168
+		3.2.1. Unconstrained Optimization Using Gradient Measurements,168
+		3.2.2. Unconstrained Optimization Using Function Measurements,170
+		3.2.3. Optimization under Constraints,171
+	3.3. Learning Automata,173
+		3.3.1. Learning Automaton,173
+		3.3.2. Unconstrained Optimization,177
+		3.3.3. Optimization under Constraints,183
+		3.3.4. Applications of Learning Automata,188
+	3.4. Simulated Annealing,211
+	3.5. Genetic Algorithms,214
+	3.6. Conclusions,216
+4 Analysis of Recursive Algorithms,223
+	4.1. Introduction,223
+	4.2. The Analysis of Recursive Algorithms,224
+		4.2.1. Vector Form,224
+		4.2.2. Lyapunov Approach,226
+		4.2.3. Robbins–Monro Approach,229
+		4.2.4. The Ordinary Differential Equation,232
+		4.2.5. Summary,233
+	4.3. Use of Some Inequalities, Lemmas and Theorems,234
+	4.4. Case 1: Single Learning Automaton,254
+		4.4.1. Learning Automata,255
+		4.4.2. Projection Procedure,256
+		4.4.3. Stochastic Learning Model,257
+		4.4.4. Asymptotic Properties,260
+		4.4.5. Numerical Example,263
+		4.4.6. Conclusions,269
+	4.5. Case 2: Team of Binary Learning Automata,269
+		4.5.1. Stochastic Learning Automata,271
+		4.5.2. Optimization Algorithm,272
+		4.5.3. Asymptotic Properties,279
+		4.5.4. Numerical Example,285
+		4.5.5. Conclusions,287
+	4.6. Convergence Rate,288
+		4.6.1. Convergence with Probability 1,290
+		4.6.2. Normalized Deviation,293
+		4.6.3. Rate of Mean Squares Convergence,295
+		4.6.4. Asymptotic Normality and Rate of Convergence in Distribution Sense,296
+		4.6.5. Rate of Almost Sure Convergence,298
+		4.6.6. Optimization of the Convergence Rate on the Basis of the Gain Matrix Selection,298
+		4.6.7. Feasible Realization of the Optimal Gain Matrix,301
+	4.7. Summary,305
+Appendix A: Inequalities, Lemmas and Theorems,315
+	A.1. Inequalities,315
+	A.2. Lemmas,320
+	A.3. Theorems,323
+Appendix B: Matlab Program,327
+Index,329

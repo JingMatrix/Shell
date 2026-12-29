@@ -1,0 +1,69 @@
+d=0
+Foreword,8
+Contents,10
+d=13
+1. Smooth Manifolds,1
+	1. Smooth Manifolds,1
+	2. Smooth Manifolds,4
+	3. Open Submanifolds. Property E,6
+	4. Vector Fields,12
+	5. Vector Fields on Coordinate Neighborhoods,14
+	6. Vectors,18
+	7. Linear Differential Forms,22
+	8. Covectors,24
+	9. Tensor Fields,26
+	10. Tensors. The Multiplications of Tensors and Tensor Fields,29
+	11. The Contraction of Tensors and Tensor Fields,32
+	12. Curves and Surfaces,34
+	13. The Extension of Tensor Fields,38
+	14. Submanifolds,41
+	15. Products of Manifolds,46
+2. Spaces of Affine Connection,49
+	1. Affine Connections,49
+	2. The Curvature and Torsion Tensors,51
+	3. Covariant Differentiation Along a Curve,53
+	4. Parallel Translation Along a Curve,58
+	5. Covariant Differentiation of Tensor Fields,60
+	6. Geodesics,66
+	7. Normal Neighborhoods,68
+	8. Whitehead’s Theorem,73
+	9. Differential Connection Forms,75
+	10. Cartan’s Equations,77
+3. Riemannian Spaces,80
+	1. Existence and Uniqueness of a Riemannian Connection,80
+	2. The Riemannian Curvature Tensor,83
+	3. Differential Connection Forms and the Metric Tensor,85
+	4. Arc Length,87
+	5. The Interior Metric,90
+	6. Minimizing Curves,92
+	7. Normal Convex Neighborhoods,95
+	8. A Lemma on Convergence,96
+	9. Complete Riemannian Spaces,98
+	10. Conditions for Completeness of Riemannian Spaces,102
+4. The Variational Properties of Geodesics,105
+	1. Geodesics as Curves of Stationary Length,105
+	2. The Second Variation of Arc Length of a Geodesic,110
+	3. Jacobi Variations and Jacobi Fields,113
+	4. Conjugate Points,117
+	5. Piecewise-Smooth and Discontinuous Vector Fields,122
+	6. Minimal Vector Fields,125
+	7. The Existence of Minimal Fields,128
+	8. Broken Jacobi Fields,131
+	9. A Theorem on Isomorphism,136
+	10. Morse’s Quadratic Form,138
+	11. Evaluation of the Index of a Point With the Aid of Morse’s Form,142
+	12. Evaluation of the Index of an Interval With the Aid of Morse’s Form,144
+	13. Bott’s Quadratic Form. The Final Formulation of the Theorems on Indices,150
+Appendix. Focal Points,157
+	1. The Second Quadratic Form of a Submanifold,157
+	2. Focal Points,161
+	3. Evaluation of the Index λ_N,166
+	4. Proof of Inequality (4),172
+5. A Reduction Theorem,177
+	1. Formulation of the Theorem,177
+	2. Remarks on the Formulation of the Reduction Theorem,180
+	3. Continuity of the Mappings α and β,183
+	4. Completion of the Proof of the Reduction Theorem,188
+	5. A Generalized Reduction Theorem,192
+	6. Comparison of the Space Ω̂ With the Space Ω,194
+Index,199

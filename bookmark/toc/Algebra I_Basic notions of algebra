@@ -1,0 +1,50 @@
+d=0
+Contents,4
+d=3
+Preface,4
+§1. What is Algebra?,6
+§2. Fields,11
+§3. Commutative Rings,17
+§4. Homomorphisms and Ideals,24
+§5. Modules,33
+§6. Algebraic Aspects of Dimension,41
+§7. The Algebraic View of Infinitesimal Notions,50
+§8. Noncommutative Rings,61
+§9. Modules over Noncommutative Rings,74
+§10. Semisimple Modules and Rings,79
+§11. Division Algebras of Finite Rank,90
+§12. The Notion of a Group,96
+§13. Examples of Groups: Finite Groups,108
+§14. Examples of Groups: Infinite Discrete Groups,124
+§15. Examples of Groups: Lie Groups and Algebraic Groups,140
+	A. Compact Lie Groups,143
+	B. Complex Analytic Lie Groups,147
+	C. Algebraic Groups,150
+§16. General Results of Group Theory,151
+§17. Group Representations,160
+	A. Representations of Finite Groups,163
+	B. Representations of Compact Lie Groups,167
+	C. Representations of the Classical Complex Lie Groups,175
+§18. Some Applications of Groups,177
+	A. Galois Theory,177
+	B. The Galois Theory of Linear Differential Equations (Picard-Vessiot Theory),181
+	C. Classification of Unramified Covers,182
+	D. Invariant Theory,183
+	E. Group Representations and the Classification of Elementary Particles,185
+§19. Lie Algebras and Nonassociative Algebra,188
+	A. Lie Algebras,188
+	B. Lie Theory,192
+	C. Applications of Lie Algebras,197
+	D. Other Nonassociative Algebras,199
+§20. Categories,202
+§21. Homological Algebra,213
+	A. Topological Origins of the Notions of Homological Algebra,213
+	B. Cohomology of Modules and Groups,219
+	C. Sheaf Cohomology,225
+§22. K-theory,230
+	A. Topological K-theory,230
+	B. Algebraic K-theory,234
+Comments on the Literature,239
+References,244
+Index of Names,249
+Subject Index,251

@@ -1,0 +1,112 @@
+d=0
+Contributors,6
+Preface,7
+Contents,9
+d=11
+Zhong Jia-Qing (1937–1987) — H. Wu,1
+d=10
+Publications of Zhong Jia-Qing,15
+d=9
+Part I: Surveys of Contemporary Geometry,19
+d=8
+	1. Applications of Eigenvalue Techniques to Geometry — Peter Li and Andrejs E. Treibergs,21
+		1.1. Eigenvalues of the Laplacian,22
+		1.2. Upper Bounds via Conformal Geometry,25
+		1.3. Upper Bounds Using Cheng's Comparison Theorem,29
+		1.4. Lower Bounds by Gradient Estimates,30
+		1.5. Isoperimetric Inequalities,37
+		1.6. A Lower Bound of Choi and Wang and Its Application to Minimal Surfaces,42
+		1.7. Nodal Domains and Multiplicity Bounds,44
+		1.8. Stability of Minimal Surfaces,45
+		References,48
+	2. The Theory of Functions of Several Complex Variables in China from 1949 to 1989 — Qi-Keng Lu,53
+		2.1. The Classical Domains,55
+		2.2. The Classical Manifolds,65
+		2.3. Homogeneous Manifolds,73
+		2.4. Integral Representations and Their Boundary Values,75
+		2.5. The Schwarz Lemma,76
+		2.6. Harmonic Analysis in Classical Domains and on Their Characteristic Manifolds,80
+		2.7. Pseudoconvex Domains,82
+		References,83
+d=7
+	3. Uniformization in Several Complex Variables — Yum-Tong Siu,95
+		3.1. Characterization of Compact Type by Topological Conditions,96
+		3.2. Characterization of Noncompact Type by Topological Conditions,104
+		3.3. Characterization of Compact Type by Curvature Conditions,115
+		3.4. Characterization of Noncompact Type by Curvature Conditions,117
+		3.5. Characterization of Euclidean Space by Curvature Conditions,119
+		3.6. Characterization of Noncompact Type by Compact Quotients,121
+		3.7. Metric Rigidity,124
+		References,126
+Part II: Selected Papers of Zhong Jia-Qing,131
+d=6
+	4. Harmonic Analysis on Rotation Groups: Abel Summability,133
+		4.1. Abel Summability on Rotation Groups,135
+		4.2. A Problem in Group Representations,148
+		References,152
+	5. Coxeter–Killing Transformations of Simple Lie Algebras,153
+		References,168
+	6. Dimensions of the Rings of Invariant Differential Operators on Bounded Homogeneous Domains,169
+d=5
+		References,186
+	7. On Prime Ideals of the Ring of Differential Operators,187
+		7.1. Euclidean Space and Its Unit Ball,189
+		7.2. A Criterion for Primality,200
+		7.3. Extension to Variable Coefficients,203
+		7.4. An Example,207
+		References,212
+	8. On the Sum of Class Functions of Weyl Groups,213
+		8.1. Preliminaries,214
+		8.2. Some Recursion Formulas,217
+		8.3. New Identities,225
+		References,238
+	9. The Trace Formula of the Weyl Group Representations of the Symmetric Group,239
+		9.1. The Trace Formula of Weyl Groups,240
+		9.2. The Symmetric Group,245
+d=4
+		References,262
+	10. Some Types of Nonsymmetric Homogeneous Domains (with Yin Wei-Ping),263
+		10.1. Non-Self-Dual Cones,264
+		10.2. New Types of Nonsymmetric Homogeneous Domains,287
+d=3
+		References,304
+	11. The Extension Spaces of Nonsymmetric Classical Domains (with Yin Wei-Ping),305
+		11.1. The Method of Lu,306
+		11.2. New Methods,310
+d=2
+		References,346
+	12. Cohomology of Extension Spaces for Classical Domains,347
+		12.1. Introduction,347
+		12.2. The Case of G_II(2n, n),349
+		12.3. The Case of G_III(2n, n),360
+		References,366
+	13. The Degree of Strong Nondegeneracy of the Bisectional Curvature of Exceptional Bounded Symmetric Domains,367
+d=1
+		References,376
+	14. On the Estimate of the First Eigenvalue of a Compact Riemannian Manifold (with Yang Hong-Cang),377
+		14.1. Introduction,377
+		14.2. Notations and Formulas,378
+		14.3. The Estimation of F(θ),380
+		14.4. Estimation of λ₁,387
+		References,388
+	15. Curvature Characterization of Compact Hermitian Symmetric Spaces (with N. Mok),389
+		15.1. Statement of Results,392
+		15.2. Background Material,393
+		15.3. Zero-Order Information on Curvature Terms Associated with a Global Maximal Direction,402
+		15.4. Structure of the Space of Maximal Directions on T^{1,0}(X),408
+		15.5. The Maximum Principle for Fourth-Order Radial Derivatives,413
+		15.6. The Maximum Principle for Sixth-Order Radial Derivatives and Computation of Δ³R_{αᾱαᾱ},422
+		15.7. Invariance of R along Integral Curves of Vector Fields of Maximal Directions,430
+		15.8. Totally Geodesic Hermitian Symmetric Integral Submanifolds and Isometric Decomposition of X,435
+		References,447
+	16. Schubert Calculus and Schur Functions,449
+		16.1. Introduction,449
+		16.2. Involution,453
+		16.3. Branching Formula and Schubert Calculus,455
+		References,462
+	17. An Expansion in Schur Functions and Its Applications in Enumerative Geometry,463
+		17.1. Introduction,463
+		17.2. An Expansion,464
+		17.3. Some Problems Concerning Enumerative Geometry,470
+		References,479
+Index,481

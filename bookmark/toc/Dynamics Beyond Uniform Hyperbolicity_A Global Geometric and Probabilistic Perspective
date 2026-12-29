@@ -1,0 +1,215 @@
+d=0
+Title Page,3
+Preface,6
+Contents,12
+d=17
+1 Hyperbolicity and Beyond,1
+	1.1 Spectral decomposition,1
+	1.2 Structural stability,3
+	1.3 Sinai-Ruelle-Bowen theory,4
+	1.4 Heterodimensional cycles,6
+	1.5 Homoclinic tangencies,6
+	1.6 Attractors and physical measures,7
+	1.7 A conjecture on finitude of attractors,9
+d=16
+2 One-Dimensional Dynamics,13
+	2.1 Hyperbolicity,13
+	2.2 Non-critical behavior,16
+	2.3 Density of hyperbolicity,18
+	2.4 Chaotic behavior,18
+	2.5 The renormalization theorem,20
+	2.6 Statistical properties of unimodal maps,21
+3 Homoclinic Tangencies,25
+	3.1 Homoclinic tangencies and Cantor sets,26
+	3.2 Persistent tangencies, coexistence of attractors,27
+		3.2.1 Open sets with persistent tangencies,32
+	3.3 Hyperbolicity and fractal dimensions,34
+	3.4 Stable intersections of regular Cantor sets,38
+		3.4.1 Renormalization and pattern recurrence,39
+		3.4.2 The scale recurrence lemma,41
+		3.4.3 The probabilistic argument,43
+	3.5 Homoclinic tangencies in higher dimensions,44
+		3.5.1 Intrinsic differentiability of foliations,45
+		3.5.2 Frequency of hyperbolicity,47
+	3.6 On the boundary of hyperbolic systems,50
+4 Hénon-like Dynamics,55
+	4.1 Hénon-like families,56
+		4.1.1 Identifying the attractor,58
+		4.1.2 Hyperbolicity outside the critical regions,59
+	4.2 Abundance of strange attractors,61
+		4.2.1 The theorem of Benedicks-Carleson,61
+		4.2.2 Critical points of dissipative diffeomorphisms,62
+		4.2.3 Some conjectures and open questions,65
+	4.3 Sinai-Ruelle-Bowen measures,69
+		4.3.1 Existence and uniqueness,69
+		4.3.2 Solution of the basin problem,74
+	4.4 Decay of correlations and central limit theorem,79
+	4.5 Stochastic stability,83
+	4.6 Chaotic dynamics near homoclinic tangencies,87
+		4.6.1 Tangencies and strange attractors,87
+		4.6.2 Saddle-node cycles and strange attractors,90
+		4.6.3 Tangencies and non-uniform hyperbolicity,92
+d=15
+5 Non-Critical Dynamics and Hyperbolicity,97
+	5.1 Non-critical surface dynamics,97
+	5.2 Domination implies almost hyperbolicity,99
+	5.3 Homoclinic tangencies vs. Axiom A,100
+	5.4 Entropy and homoclinic points on surfaces,102
+	5.5 Non-critical behavior in higher dimensions,104
+6 Heterodimensional Cycles and Blenders,107
+	6.1 Heterodimensional cycles,108
+		6.1.1 Explosion of homoclinic classes,108
+		6.1.2 A simplified example,109
+		6.1.3 Unfolding heterodimensional cycles,113
+	6.2 Blenders,114
+		6.2.1 A simplified model,115
+		6.2.2 Relaxing the construction,117
+	6.3 Partially hyperbolic cycles,120
+d=14
+7 Robust Transitivity,123
+	7.1 Examples of robust transitivity,124
+		7.1.1 An example of Shub,125
+		7.1.2 An example of Mañé,125
+		7.1.3 A local criterium for robust transitivity,126
+		7.1.4 Robust transitivity without hyperbolic directions,127
+	7.2 Consequences of robust transitivity,128
+		7.2.1 Lack of domination and creation of sinks or sources,130
+		7.2.2 Dominated splittings vs. homothetic transformations,132
+		7.2.3 On the dynamics of robustly transitive sets,134
+		7.2.4 Manifolds supporting robustly transitive maps,136
+	7.3 Invariant foliations,138
+		7.3.1 Pathological central foliations,138
+		7.3.2 Density of accessibility,140
+		7.3.3 Minimality of the strong invariant foliations,142
+		7.3.4 Compact central leaves,144
+8 Stable Ergodicity,147
+	8.1 Examples of stably ergodic systems,148
+		8.1.1 Perturbations of time-1 maps of geodesic flows,148
+		8.1.2 Perturbations of skew-products,148
+		8.1.3 Stable ergodicity without partial hyperbolicity,149
+	8.2 Accessibility and ergodicity,150
+	8.3 The theorem of Pugh-Shub,151
+	8.4 Stable ergodicity of torus automorphisms,152
+	8.5 Stable ergodicity and robust transitivity,153
+	8.6 Lyapunov exponents and stable ergodicity,154
+d=13
+9 Robust Singular Dynamics,157
+	9.1 Singular invariant sets,158
+		9.1.1 Geometric Lorenz attractors,158
+		9.1.2 Singular horseshoes,161
+		9.1.3 Multidimensional Lorenz attractors,163
+	9.2 Singular cycles,164
+		9.2.1 Explosions of singular cycles,165
+		9.2.2 Expanding and contracting singular cycles,166
+		9.2.3 Singular attractors arising from singular cycles,168
+	9.3 Robust transitivity and singular hyperbolicity,169
+		9.3.1 Robust globally transitive flows,170
+		9.3.2 Robustness and singular hyperbolicity,173
+	9.4 Consequences of singular hyperbolicity,178
+		9.4.1 Singularities attached to regular orbits,178
+		9.4.2 Ergodic properties of singular hyperbolic attractors,179
+		9.4.3 From singular hyperbolicity back to robustness,180
+	9.5 Singular Axiom A flows,183
+	9.6 Persistent singular attractors,186
+10 Generic Diffeomorphisms,189
+	10.1 A quick overview,189
+	10.2 Notions of recurrence,192
+	10.3 Decomposing the dynamics to elementary pieces,193
+		10.3.1 Chain recurrence classes and filtrations,195
+		10.3.2 Maximal weakly transitive sets,196
+		10.3.3 A generic dynamical decomposition theorem,197
+	10.4 Homoclinic classes and elementary pieces,199
+		10.4.1 Homoclinic classes and maximal transitive sets,199
+		10.4.2 Homoclinic classes and chain recurrence classes,202
+		10.4.3 Isolated homoclinic classes,202
+	10.5 Wild behavior vs. tame behavior,204
+		10.5.1 Finiteness of homoclinic classes,204
+		10.5.2 Dynamics of tame diffeomorphisms,205
+	10.6 A sample of wild dynamics,207
+		10.6.1 Coexistence of infinitely many periodic attractors,207
+		10.6.2 C¹ coexistence phenomenon in higher dimensions,208
+		10.6.3 Generic coexistence of aperiodic pieces,208
+11 SRB Measures and Gibbs States,213
+	11.1 SRB measures for certain non-hyperbolic maps,214
+		11.1.1 Intermingled basins of attraction,214
+		11.1.2 A transitive map with two SRB measures,216
+		11.1.3 Robust multidimensional attractors,217
+		11.1.4 Open sets of non-uniformly hyperbolic maps,219
+	11.2 Gibbs u-states for Eᵘ ⊕ Eᶜˢ systems,221
+		11.2.1 Existence of Gibbs u-states,221
+		11.2.2 Structure of Gibbs u-states,223
+		11.2.3 Every SRB measure is a Gibbs u-state,225
+		11.2.4 Mostly contracting central direction,231
+		11.2.5 Differentiability of Gibbs u-states,232
+	11.3 SRB measures for dominated dynamics,233
+		11.3.1 Non-uniformly expanding maps,234
+		11.3.2 Existence of Gibbs cu-states,236
+		11.3.3 Simultaneous hyperbolic times,237
+		11.3.4 Stability of cu-Gibbs states,239
+	11.4 Generic existence of SRB measures,240
+		11.4.1 A piecewise affine model,241
+		11.4.2 Transfer operators,243
+		11.4.3 Absolutely continuous invariant measure,245
+	11.5 Extensions and related results,247
+		11.5.1 Zero-noise limit and the entropy formula,247
+		11.5.2 Equilibrium states of non-hyperbolic maps,249
+d=12
+12 Lyapunov Exponents,253
+	12.1 Continuity of Lyapunov exponents,254
+	12.2 A dichotomy for conservative systems,258
+	12.3 Deterministic products of matrices,261
+	12.4 Abundance of non-zero exponents,264
+		12.4.1 Bundle-free cocycles,266
+		12.4.2 A geometric criterium for non-zero exponents,267
+		12.4.3 Conclusion and an application,267
+	12.5 Looking for non-zero Lyapunov exponents,269
+		12.5.1 Removing zero Lyapunov exponents,269
+		12.5.2 Lower bounds for Lyapunov exponents,270
+		12.5.3 Genericity of non-uniform hyperbolicity,272
+	12.6 Hyperbolic measures are exact dimensional,274
+d=11
+A Perturbation Lemmas,277
+	A.1 Closing lemmas,278
+	A.2 Ergodic closing lemma,279
+	A.3 Connecting lemmas,279
+	A.4 Some ideas of the proofs,281
+	A.5 A connecting lemma for pseudo-orbits,284
+	A.6 Realizing perturbations of the derivative,285
+B Normal Hyperbolicity and Foliations,287
+	B.1 Dominated splittings,287
+		B.1.1 Definition and elementary properties,287
+		B.1.2 Proofs of the elementary properties,290
+	B.2 Invariant foliations,293
+	B.3 Linear Poincaré flows,295
+d=10
+C Non-Uniformly Hyperbolic Theory,299
+	C.1 The linear theory,299
+	C.2 Stable manifold theorem,301
+	C.3 Absolute continuity of foliations,302
+	C.4 Conditional measures along invariant foliations,303
+	C.5 Local product structure,304
+	C.6 The disintegration theorem,305
+D Random Perturbations,311
+	D.1 Markov chain model,311
+	D.2 Iterations of random maps,313
+	D.3 Stochastic stability,314
+	D.4 Realizing Markov chains by random maps,317
+	D.5 Shadowing versus stochastic stability,319
+	D.6 Random perturbations of flows,320
+d=9
+E Decay of Correlations,323
+	E.1 Transfer operators: spectral gap property,324
+	E.2 Expanding and piecewise expanding maps,325
+	E.3 Invariant cones and projective metrics,326
+	E.4 Uniformly hyperbolic diffeomorphisms,328
+	E.5 Uniformly hyperbolic flows,329
+	E.6 Non-uniformly hyperbolic systems,331
+	E.7 Non-exponential convergence,336
+	E.8 Maps with neutral fixed points,342
+	E.9 Central limit theorem,344
+d=8
+Conclusion,349
+d=7
+References,353
+d=6
+Index,375

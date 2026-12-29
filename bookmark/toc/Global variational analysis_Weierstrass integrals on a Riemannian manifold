@@ -1,0 +1,53 @@
+d=0
+Preface,5
+Contents,9
+Introduction,12
+Part I. The Weierstrass integral J,15
+	Chapter 1. A Riemannian manifold,15
+		§1. A differentiable manifold Mₙ,16
+		§2. Mₙ as Riemannian manifold,21
+	Chapter 2. Local Weierstrass integrals,30
+		§3. Weierstrass preintegrands,30
+		§4. The homogeneity of preintegrands,36
+		§5. The compatibility of preintegrands,40
+Part II. The Euler equations,48
+	Chapter 3. The Euler-Riemann equations,48
+		§6. The Weierstrass nonsingularity condition,49
+		§7. Euler-Riemann equations,57
+		§8. From Weierstrass F(u,r) to Euler f(x,y,p),73
+	Chapter 4. Conjugate points,80
+		§9. Proper polar families of extremal arcs,80
+		§10. Conjugate points and their multiplicities,91
+		§11. The measure of degenerate extremal joins,102
+Part III. Minimizing arcs,106
+	Chapter 5. Necessary conditions,106
+		§12. Necessity of the Euler condition,107
+		§13. The Weierstrass necessary condition,109
+		§14. Weak minima and positive regularity,112
+		§15. The positive regularity of W-preintegrands,117
+		§16. The necessity of the Jacobi condition,121
+	Chapter 6. Sufficient conditions,123
+		§17. A Hilbert integral H_F,123
+		§18. Three conditions sufficient for a relative minimum,131
+Part IV. Preparation for Global Theorems,139
+	Chapter 7. Elementary extremals,139
+		§19. Field radii and elementary extremals,140
+		§20. J-distances Δ(p,q),154
+		§21. Broken extremals joining A₁ to A₂,163
+	Chapter 8. Non-simple extremals,176
+		§22. Tubular mappings π into Mₙ,176
+		§23. W-preintegrands F^π, π a regular tubular mapping,180
+Part V. Global Theorems,187
+	Chapter 9. Simplifying concepts,187
+		§24. I. Extremal nondegeneracy; II. Singleton extremals,188
+		§25. Theorem on index functions,197
+	Chapter 10. Reduction to critical point theory,211
+		§26. Extremal homology relations under a finite J level,211
+		§27. Fréchet numbers Rᵢ and related global theorems,220
+		§28. Introduction to proof of Global Theorem 27.1,226
+Appendix I. The existence of regular tubular mappings,231
+Appendix II. Minimizing extremals, phasewise near a minimizing extremal,235
+Appendix III. The differentiable product manifold (Mₙ)^ν,238
+Appendix IV. The existence of the tractions Tᵢ of §26,242
+Bibliography,258
+Index of Terms,266

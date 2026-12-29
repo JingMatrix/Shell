@@ -1,0 +1,101 @@
+d=0
+Preface,6
+Contents,8
+Acronyms,12
+d=13
+1 Fundamentals of Functional Analysis,1
+	1.1 Convexity in Topological Linear Spaces,1
+		1.1.1 Classes of Topological Linear Spaces,1
+		1.1.2 Convex Sets,6
+		1.1.3 Separation of Convex Sets,13
+		1.1.4 Closedness of the Sum of Two Sets,20
+	1.2 Duality in Linear Normed Spaces,23
+		1.2.1 The Dual Systems of Linear Spaces,24
+		1.2.2 Weak Topologies on Linear Normed Spaces,26
+		1.2.3 Reflexive Banach Spaces,31
+		1.2.4 Duality Mapping,34
+	1.3 Vector-Valued Functions and Distributions,40
+		1.3.1 The Bochner Integral,41
+		1.3.2 Bounded Variation Vector Functions,42
+		1.3.3 Vector Measures and Distributions on Real Intervals,44
+		1.3.4 Sobolev Spaces,50
+	1.4 Maximal Monotone Operators and Evolution Systems in Banach Spaces,52
+		1.4.1 Definitions and Fundamental Results,52
+		1.4.2 Linear Evolution Equations in Banach Spaces,58
+	1.5 Problems,63
+	References,64
+2 Convex Functions,67
+	2.1 General Properties of Convex Functions,67
+		2.1.1 Definitions and Basic Properties,67
+		2.1.2 Lower-Semicontinuous Functions,69
+		2.1.3 Lower-Semicontinuous Convex Functions,71
+		2.1.4 Conjugate Functions,75
+	2.2 The Subdifferential of a Convex Function,82
+		2.2.1 Definition and Fundamental Results,82
+		2.2.2 Further Properties of Subdifferential Mappings,88
+		2.2.3 Regularization of the Convex Functions,97
+		2.2.4 Perturbation of Cyclically Monotone Operators and Subdifferential Calculus,100
+		2.2.5 Variational Inequalities,107
+		2.2.6 ε-Subdifferentials of Convex Functions,114
+		2.2.7 Subdifferentiability in the Quasi-convex Case,121
+		2.2.8 Generalized Gradients,124
+	2.3 Concave–Convex Functions,126
+		2.3.1 Saddle Points and Mini-max Equality,126
+		2.3.2 Saddle Functions,127
+		2.3.3 Mini-max Theorems,136
+	2.4 Problems,144
+	2.5 Bibliographical Notes,148
+	References,149
+3 Convex Programming,153
+	3.1 Optimality Conditions,153
+		3.1.1 The Case of a Finite Number of Constraints,153
+		3.1.2 Operatorial Convex Constraints,158
+		3.1.3 Nonlinear Programming in the Case of Fréchet Differentiability,164
+	3.2 Duality in Convex Programming,172
+		3.2.1 Dual Convex Minimization Problems,173
+		3.2.2 Fenchel Duality Theorem,179
+		3.2.3 Optimality Through Closedness,184
+		3.2.4 Non-convex Optimization and the Ekeland Variational Principle,192
+		3.2.5 Examples,195
+	3.3 Applications of the Duality Theory,203
+		3.3.1 Linear Programming,204
+		3.3.2 The Best Approximation Problem,208
+		3.3.3 Additivity Criteria for Subdifferentials of Convex Functions,214
+		3.3.4 Toland Duality Theorem,216
+		3.3.5 The Farthest Point Problem,219
+	3.4 Problems,223
+	3.5 Bibliographical Notes,225
+	References,228
+4 Convex Control Problems in Banach Spaces,233
+	4.1 Distributed Optimal Control Problems,233
+		4.1.1 Formulation of the Problem and Basic Assumptions,233
+		4.1.2 Existence of Optimal Arcs,239
+		4.1.3 The Maximum Principle,242
+		4.1.4 Proof of Theorem 4.5,245
+		4.1.5 Proof of Theorem 4.6,258
+		4.1.6 Further Remarks on Optimality Theorems,261
+		4.1.7 A Finite-Dimensional Version of Problem (P),265
+		4.1.8 The Dual Control Problem,275
+		4.1.9 Some Examples,280
+		4.1.10 The Optimal Control Problem in a Duality Pair V ⊂ H ⊂ V′,287
+	4.2 Synthesis of Optimal Control,296
+		4.2.1 Optimal Value Function and Existence of Optimal Synthesis,297
+		4.2.2 Hamilton–Jacobi Equations,301
+		4.2.3 The Dual Hamilton–Jacobi Equation,313
+	4.3 Boundary Optimal Control Problems,316
+		4.3.1 Abstract Boundary Control Systems,316
+		4.3.2 The Boundary Optimal Control Problem,324
+		4.3.3 Proof of Theorem 4.41,326
+	4.4 Optimal Control Problems on Half-Axis,329
+		4.4.1 Formulation of the Problem,329
+		4.4.2 Optimal Feedback Controllers for (P∞),332
+		4.4.3 The Hamiltonian System on Half-Axis,336
+		4.4.4 The Linear Quadratic Regulator Problem,342
+	4.5 Optimal Control of Linear Periodic Resonant Systems,344
+		4.5.1 Weak Solutions and the Closed Range Property,345
+		4.5.2 Existence and the Maximum Principle,349
+		4.5.3 The Optimal Control of the Wave Equation,356
+	4.6 Problems,359
+	4.7 Bibliographical Notes,361
+	References,362
+Index,365

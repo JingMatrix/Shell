@@ -1,0 +1,47 @@
+d=0
+Contents,7
+Preface,9
+d=10
+1 Introduction and overview,1
+2 The Common Cause Principle,11
+	2.1 Reichenbach's notion of common cause,11
+	2.2 Reichenbach's Common Cause Principle,13
+	2.3 Notes and bibliographic remarks,17
+3 Common cause extendability of probability spaces,18
+	3.1 Common cause (in)completeness and extendability,18
+	3.2 Classical probability spaces are common cause extendable,24
+	3.3 Notes and bibliographic remarks,28
+4 Causally closed probability theories,29
+	4.1 Causal closedness and common cause closedness,29
+	4.2 Atomicity and common cause closedness,34
+	4.3 Notes and bibliographic remarks,50
+5 Common common causes,51
+	5.1 Common causes and common common causes,51
+	5.2 Common causes are not common common causes,52
+	5.3 Notes and bibliographic remarks,59
+6 Common cause extendability of nonclassical probability spaces,60
+	6.1 Quantum probability spaces are common cause extendable,62
+	6.2 Atomicity and common cause closedness in nonclassical probability theory,69
+	6.3 Notes and bibliographic remarks,79
+7 Reichenbachian common cause systems,80
+	7.1 Common cause partitions,80
+	7.2 Existence and properties of common cause systems,82
+	7.3 Notes and bibliographic remarks,95
+d=9
+8 Causal closedness of quantum field theory,97
+	8.1 The Common Cause Principle in algebraic relativistic quantum field theory,97
+	8.2 The Common Cause Principle in lattice quantum field theory,116
+	8.3 Notes and bibliographic remarks,132
+9 Reichenbach's Common Cause Principle and EPR correlations,134
+	9.1 Einstein–Podolsky–Rosen (EPR) correlations,134
+	9.2 Local and nonconspiratorial common cause systems,139
+	9.3 Notes and bibliographic remarks,171
+10 Where do we stand?,173
+Appendix,180
+	A.1 Boolean algebras,180
+	A.2 Classical probability measure spaces,182
+	A.3 Measure theoretic atomicity,184
+	A.4 Orthocomplemented lattices,185
+	A.5 von Neumann algebras,188
+References,193
+Index,201

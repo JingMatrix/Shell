@@ -1,0 +1,56 @@
+d=0
+Prefaces,5
+	Preface to the English Edition,5
+	Preface to First Ten Chapters,5
+	Preface to Chapters 11–16,6
+	Translator's Preface,6
+Contents,7
+d=8
+Lecture 1. Probability Spaces and Random Variables,1
+	1.1 Probability Spaces and Random Variables,1
+	1.2 Expectation and Variance for Discrete Random Variables,9
+Lecture 2. Independent Identical Trials and the Law of Large Numbers,15
+	2.1 Algebras and σ-algebras; Borel σ-algebras,15
+	2.2 Heuristic Approach to the Construction of "Continuous" Random Variables,16
+	2.3 Sequences of Independent Trials,18
+	2.4 Law of Large Numbers for Sequences of Independent Identical Trials,21
+	2.5 Generalizations,22
+	2.6 Applications,22
+		2.6.1 Probabilistic Proof of Weierstrass's Theorem,22
+		2.6.2 Application to Number Theory,23
+		2.6.3 Monte Carlo Methods,24
+		2.6.4 Entropy of a Sequence of Independent Trials and Macmillan's Theorem,25
+		2.6.5 Random Walks,27
+Lecture 3. De Moivre–Laplace and Poisson Limit Theorems,30
+	3.1 De Moivre–Laplace Theorems,30
+		3.1.1 Local and Integral De Moivre–Laplace Theorems,30
+		3.1.2 Application to Symmetric Random Walks,34
+		3.1.3 A Problem in Mathematical Statistics,34
+		3.1.4 Generalizations of the De Moivre–Laplace Theorem,36
+	3.2 The Poisson Distribution and the Poisson Limit Theorem,40
+		3.2.1 Poisson Limit Theorem,40
+		3.2.2 Application to Statistical Mechanics,41
+Lecture 4. Conditional Probability and Independence,43
+	4.1 Conditional Probability and Independence of Events,43
+	4.2 Independent σ-algebras and sequences of independent trials,45
+	4.3 The Gambler's Ruin Problem,47
+Lecture 5. Markov Chains,54
+	5.1 Stochastic Matrices,54
+	5.2 Markov Chains,55
+	5.3 Non-Ergodic Markov Chains,58
+	5.4 The Law of Large Numbers and the Entropy of a Markov Chain,61
+	5.5 Application to Products of Positive Matrices,64
+Lecture 6. Random Walks on the Lattice ℤᵈ,67
+Lecture 7. Branching Processes,73
+Lecture 8. Conditional Probabilities and Expectations,78
+Lecture 9. Multivariate Normal Distributions,83
+Lecture 10. The Problem of Percolation,89
+Lecture 11. Distribution Functions, Lebesgue Integrals and Mathematical Expectation,95
+	11.1 Introduction,95
+	11.2 Properties of Distribution Functions,96
+	11.3 Types of Distribution Functions,97
+Lecture 12. General Definition of Independent Random Variables and Laws of Large Numbers,104
+Lecture 13. Weak Convergence of Probability Measures on the Line and Helly's Theorems,113
+Lecture 14. Characteristic Functions,120
+Lecture 15. Central Limit Theorem for Sums of Independent Random Variables,127
+Lecture 16. Probabilities of Large Deviations,134

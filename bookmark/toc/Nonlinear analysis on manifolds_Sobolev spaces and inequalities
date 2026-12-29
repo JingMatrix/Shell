@@ -1,0 +1,59 @@
+d=0
+Contents,8
+Preface,10
+d=11
+Chapter 1. Elements of Riemannian Geometry,1
+	1.1. Smooth Manifolds,1
+	1.2. Riemannian Manifolds,7
+	1.3. Curvature and Topology,10
+	1.4. From Local to Global Analysis,11
+	1.5. Special Coordinates,13
+Chapter 2. Sobolev Spaces: The Compact Setting,19
+	2.1. Background Material,19
+	2.2. Sobolev Spaces on Riemannian Manifolds,21
+	2.3. Sobolev Embeddings: General Results,25
+	2.4. The Case of the Euclidean Space,30
+	2.5. Sobolev Embeddings I,32
+	2.6. Sobolev Embeddings II,33
+	2.7. Compact Embeddings,37
+	2.8. Poincaré and Sobolev-Poincaré Inequalities,40
+	2.9. A Finiteness Theorem,44
+Chapter 3. Sobolev Spaces: The Noncompact Setting,47
+	3.1. Density Problems,47
+	3.2. Sobolev Embeddings I,52
+	3.3. Sobolev Embeddings II,63
+	3.4. Disturbed Sobolev Inequalities,67
+Chapter 4. Best Constants in the Compact Setting I,75
+	4.1. Program ℬ, Part I,76
+	4.2. The Role of α_q(M),84
+	4.3. Program 𝒜, Part I,91
+	4.4. On the Scale of Optimal Inequalities,114
+Chapter 5. Best Constants in the Compact Setting II,119
+	5.1. The Case of the Standard Unit Sphere,120
+	5.2. Program ℬ, Part II,124
+	5.3. Program 𝒜, Part II,132
+	5.4. The Role of B₀(g),150
+	5.5. One More Question,155
+Chapter 6. Optimal Inequalities with Constraints,161
+	6.1. The Case of an Arbitrary Compact Manifold,161
+	6.2. The Case of the Sphere,166
+	6.3. Applications to the Nirenberg Problem,170
+Chapter 7. Best Constants in the Noncompact Setting,181
+	7.1. Questions 1 and 2,182
+	7.2. Questions 3 and 4,186
+	7.3. Proof of Theorem 7.2,191
+	7.4. Explicit Inequalities,222
+Chapter 8. Euclidean-Type Sobolev Inequalities,225
+	8.1. Euclidean-Type Generic Sobolev Inequalities,226
+	8.2. Euclidean-Type Optimal Sobolev Inequalities,235
+	8.3. Nash's Inequality,244
+Chapter 9. The Influence of Symmetries,249
+	9.1. Geometric Preliminaries,249
+	9.2. Compact Manifolds,251
+	9.3. Optimal Inequalities for Compact Manifolds,253
+	9.4. Compactness for Radially Symmetric Functions,260
+	9.5. A Main Lemma for Complete Manifolds,263
+	9.6. The Codimension 1 Case,266
+	9.7. The General Case,271
+Chapter 10. Manifolds with Boundary,279
+Bibliography,283

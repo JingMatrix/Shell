@@ -1,0 +1,70 @@
+d=0
+Table of Contents,3
+1 Why Machine Learning Strategy,6
+2 How to use this book to help your team,8
+3 Prerequisites and Notation,9
+4 Scale drives machine learning progress,10
+Setting up development and test sets,13
+	5 Your development and test sets,14
+	6 Your dev and test sets should come from the same distribution,17
+	7 How large do the dev/test sets need to be?,19
+	8 Establish a single-number evaluation metric for your team to optimize,20
+	9 Optimizing and satisficing metrics,22
+	10 Having a dev set and metric speeds up iterations,24
+	11 When to change dev/test sets and metrics,25
+	12 Takeaways: Setting up development and test sets,27
+Basic Error Analysis,28
+	13 Build your first system quickly, then iterate,29
+	14 Error analysis: Look at dev set examples to evaluate ideas,30
+	15 Evaluating multiple ideas in parallel during error analysis,32
+	16 Cleaning up mislabeled dev and test set examples,34
+	17 If you have a large dev set, split it into two subsets, only one of which you look at,36
+	18 How big should the Eyeball and Blackbox dev sets be?,38
+	19 Takeaways: Basic error analysis,40
+Bias and Variance,41
+	20 Bias and Variance: The two big sources of error,42
+	21 Examples of Bias and Variance,44
+	22 Comparing to the optimal error rate,46
+	23 Addressing Bias and Variance,49
+	24 Bias vs. Variance tradeoff,50
+	25 Techniques for reducing avoidable bias,51
+	26 Error analysis on the training set,52
+	27 Techniques for reducing variance,53
+Learning curves,55
+	28 Diagnosing bias and variance: Learning curves,56
+	29 Plotting training error,59
+	30 Interpreting learning curves: High bias,60
+	31 Interpreting learning curves: Other cases,62
+	32 Plotting learning curves,63
+Comparing to human-level performance,65
+	33 Why we compare to human-level performance,66
+	34 How to define human-level performance,68
+	35 Surpassing human-level performance,69
+Training and testing on different distributions,70
+	36 When you should train and test on different distributions,71
+	37 How to decide whether to use all your data,73
+	38 How to decide whether to include inconsistent data,75
+	39 Weighting data,76
+	40 Generalizing from the training set to the dev set,77
+	41 Identifying Bias, Variance, and Data Mismatch Errors,79
+	42 Addressing data mismatch,81
+	43 Artificial data synthesis,82
+Debugging inference algorithms,84
+	44 The Optimization Verification test,85
+	45 General form of Optimization Verification test,87
+	46 Reinforcement learning example,88
+End-to-end deep learning,90
+	47 The rise of end-to-end learning,91
+	48 More end-to-end learning examples,93
+	49 Pros and cons of end-to-end learning,95
+	50 Choosing pipeline components: Data availability,97
+	51 Choosing pipeline components: Task simplicity,99
+	52 Directly learning rich outputs,103
+Error analysis by parts,105
+	53 Error analysis by parts,106
+	54 Attributing error to one part,109
+	55 General case of error attribution,111
+	56 Error analysis by parts and comparison to human-level performance,113
+	57 Spotting a flawed ML pipeline,115
+Conclusion,117
+	58 Building a superhero team - Get your teammates to read this,118

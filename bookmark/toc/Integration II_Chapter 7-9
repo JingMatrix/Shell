@@ -1,0 +1,155 @@
+d=0
+To the Reader,5
+d=7
+Chapter VII. Haar measure,1
+	§1. Construction of a Haar measure,1
+		1. Definitions and notations,1
+		2. The existence and uniqueness theorem,6
+		3. Modulus,10
+		4. Modulus of an automorphism,13
+		5. Haar measure of a product,14
+		6. Haar measure of an inverse limit,15
+		7. Local definition of a Haar measure,18
+		8. Relatively invariant measures,19
+		9. Quasi-invariant measures,20
+		10. Locally compact fields,21
+		11. Finite-dimensional algebras over a locally compact field,25
+	§2. Quotient of a space by a group; homogeneous spaces,27
+		1. General results,27
+		2. The case χ = 1,29
+		3. Another interpretation of λ♯,32
+		4. The case that X/H is paracompact,36
+		5. Quasi-invariant measures on a homogeneous space,38
+		6. Relatively invariant measures on a homogeneous space,43
+		7. Haar measure on a quotient group,44
+		8. A transitivity property,45
+		9. Construction of the Haar measure of a group from the Haar measures of certain subgroups,48
+		10. Integration on a fundamental domain,50
+	§3. Applications and examples,53
+		1. Compact groups of linear mappings,53
+		2. Triviality of fibered spaces and of group extensions,55
+		3. Examples,60
+			1. General linear group,60
+			2. Affine group,61
+			3. Strict triangular group,62
+			4. Large triangular group,63
+			5. Special triangular group,66
+			6. Special linear group,67
+			7. Iwasawa decomposition of GL(n, K),69
+			8. Spaces of hermitian forms,72
+	Appendix I,74
+	Appendix II,76
+	Exercises for §1,78
+	Exercises for §2,87
+	Exercises for §3,91
+d=101
+Chapter VIII. Convolution and representations,1
+	§1. Convolution,1
+		1. Definition and examples,1
+		2. Associativity,3
+		3. The case of bounded measures,6
+		4. Properties concerning supports,6
+		5. Vectorial expression of the convolution product,7
+	§2. Linear representations of groups,8
+		1. Continuous linear representations,8
+		2. Contragredient representation,10
+		3. Example: linear representations in spaces of continuous functions,11
+		4. Example: linear representations in spaces of measures,12
+		5. Example: linear representations in the spaces Lᵖ,13
+		6. Extension of a linear representation of G to the measures on G,15
+		7. Relations between the endomorphisms U(μ) and the endomorphisms U(s),16
+	§3. Convolution of measures on groups,18
+		1. Algebras of measures,18
+		2. The case of a group operating on a space,21
+		3. Convolution and linear representations,22
+	§4. Convolution of measures and functions,24
+		1. Convolution of a measure and a function,24
+		2. Examples of convolvable measures and functions,28
+		3. Convolution and transposition,34
+		4. Convolution of a measure and a function on a group,37
+		5. Convolution of functions on a group,38
+		6. Applications,42
+		7. Regularization,44
+	§5. The space of closed subgroups,46
+		1. The space of Haar measures on the closed subgroups of G,46
+		2. Semi-continuity of the volume of the homogeneous space,48
+		3. The space of closed subgroups of G,51
+		4. The case of groups without arbitrarily small finite subgroups,53
+		5. The case of abelian groups,55
+		6. Another interpretation of the topology of the space of closed subgroups,56
+	Exercises for §1,59
+	Exercises for §2,59
+	Exercises for §3,61
+	Exercises for §4,65
+	Exercises for §5,73
+	Historical Note (Chapters VII and VIII),75
+	Bibliography,81
+d=183
+Chapter IX. Measures on Hausdorff topological spaces,1
+	§1. Premeasures and measures on a topological space,1
+		1. Encumbrances,1
+		2. Premeasures and measures,3
+		3. Examples of measures,6
+		4. Locally negligible sets and functions,8
+		5. Measurable sets and functions,9
+		6. Directed families; support of a measure,11
+		7. Upper envelopes and sums of measures,12
+		8. Crushings,13
+		9. Upper integral,17
+		10. Integration theory,20
+	§2. Operations on measures,22
+		1. Induced measure on a measurable subspace,22
+		2. Measures defined by numerical densities,24
+		3. Image of a measure,26
+		4. Lifting of measures,29
+		5. Product of two measures,31
+		6. Integration with respect to the product of two measures,33
+		7. A result on the disintegration of measures,37
+	§3. Measures and additive set functions,41
+		1. Measures and additive set functions of compact sets,41
+		2. Inner regular set functions,44
+		3. Radon spaces,46
+	§4. Inverse limits of measures,49
+		1. Complements on compact spaces and inverse limits,50
+		2. Inverse systems of measures,50
+		3. The case of countable inverse systems,54
+	§5. Measures on completely regular spaces,56
+		1. Measures and bounded continuous functions,56
+		2. Bounded measures and linear forms on 𝒞ᵇ(T),59
+		3. Tight convergence of bounded measures,60
+		4. Application: topological properties of the space ℳᵇ₊(T),63
+		5. Compactness criterion for tight convergence,64
+		6. Tight convergence of measures and compact convergence of functions,67
+		7. Application: The Laplace transformation,68
+	§6. Promeasures and measures on a locally convex space,72
+		1. Promeasures on a locally convex space,72
+		2. Image of a promeasure,74
+		3. Fourier transform of a promeasure,75
+		4. Calculation of Gaussian integrals,77
+		5. Gaussian promeasures and measures,78
+		6. Examples of Gaussian promeasures,82
+		7. Wiener measure,85
+		8. Continuity of the Fourier transform,92
+		9. Minlos's lemma,93
+		10. Measures on the dual of a nuclear space,96
+		11. Measures on a Hilbert space,97
+		12. Relations with functions of positive type,99
+	Annex: Complements on Hilbert spaces,102
+		1. Trace of a quadratic form with respect to another,102
+		2. Hilbert–Schmidt mappings,104
+	Exercises for §1,106
+	Exercises for §2,108
+	Exercises for §3,108
+	Exercises for §4,112
+	Exercises for §5,113
+	Exercises for §6,117
+	Exercises for the Annex,118
+	Historical Note,120
+	Bibliography,131
+d=7
+Index of notations,309
+Index of terminology,311
+Principal formulas of Chapter VII,318
+Conditions sufficient for the existence of the convolution product,320
+d=0
+Contents,329

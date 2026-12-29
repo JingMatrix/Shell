@@ -1,0 +1,81 @@
+d=1
+Avant-propos,3
+Table des matières,5
+Symboles,7
+d=11
+Chapitre premier. Famille d’ensembles,1
+	1. Ensembles : notations générales,1
+	2. Opérations élémentaires sur les ensembles,4
+	3. Famille d’ensembles,6
+	4. Opérations dans une famille d’ensembles,8
+	5. Partitions,9
+	6. Base de filtre,11
+	7. Fermetures d’un ensemble,13
+	8. Treillis d’ensembles*,16
+	9. Limites principales d’une famille d’ensembles,19
+Chapitre II. Applications d’un ensemble dans un autre,21
+	1. Applications univoques, semi-univoques, multivoques,21
+	2. Opérations sur les applications,24
+	3. Les inverses supérieur et inférieur d’une application,25
+	4. Graphes,29
+Chapitre III. Ensembles ordonnés,30
+	1. Ordre et équivalence,30
+	2. Ensembles infinis dénombrables et infinis continus,32
+	3. Nombres cardinaux transfinis*,34
+	4. Ensembles ordonnés,38
+	5. Notion de nombre ordinal transfini*,41
+	6. Les différentes formes de l’axiome de choix*,42
+Chapitre IV. Espaces topologiques,48
+	1. Espaces métriques,48
+	2. Espaces L* et L⁰*,52
+	3. Espaces topologiques,56
+	4. Suites et familles filtrées,62
+	5. Espaces séparés, quasi-séparés, réguliers, normaux,67
+	6. Ensembles compacts,70
+	7. Ensembles connexes,75
+	8. Fonctions numériques définies dans un espace topologique,78
+	9. Produit et somme d’espaces topologiques,81
+Chapitre V. Propriétés topologiques des espaces métriques,86
+	1. Topologie d’un espace métrique,86
+	2. Somme et produit d’espaces métriques,90
+	3. Suite d’éléments,92
+	4. Espaces totalement bornés et espaces complets,95
+	5. Ensembles séparables,97
+	6. Ensembles compacts,99
+	7. Ensembles connexes,101
+	8. Ensembles localement connexes ; courbes*,104
+	9. Applications univoques d’un espace métrique dans un autre,108
+Chapitre VI. Applications d’un espace topologique dans un autre,114
+	1. Semi-continuité d’une application,114
+	2. Propriétés des deux semi-continuités,119
+	3. Théorème du maximum,121
+	4. Points fixes d’une application de R dans R,123
+	5. Limites d’une famille d’ensembles*,124
+	6. Distance de Hausdorff*,132
+	7. Décompositions demi-continues supérieurement*,135
+Chapitre VII. Applications d’un espace vectoriel dans un autre,138
+	1. Espace vectoriel,138
+	2. Applications linéaires,142
+	3. Variétés linéaires, cônes, ensembles convexes,145
+	4. Dimension d’un ensemble convexe,153
+	5. Jauge,158
+Chapitre VIII. Ensembles convexes et fonctions convexes dans l’espace Rⁿ,167
+	1. Propriétés topologiques des ensembles convexes,167
+	2. Notions sur les simplexes ; théorème de Kakutani,175
+	3. Matrices (notions),183
+	4. Matrices bi-stochastiques,187
+	5. Fonctions convexes,196
+	6. Fonctions convexes et différentiables,202
+	7. Théorème de Helly et théorèmes minimax*,208
+	8. Fonctions quasi-convexes,216
+	9. Inégalité fondamentale de la convexité,220
+	10. Fonctions sub-Φ*,224
+	11. Fonctions S-convexes,227
+Chapitre IX. Espaces vectoriels topologiques,236
+	1. Espaces normés,236
+	2. Espaces vectoriels topologiques,241
+	3. Propriétés générales des ensembles convexes,248
+	4. Séparation par des fonctions convexes,252
+	5. Points fixes d’une application d’un espace localement convexe dans lui-même,259
+	6. Espaces de Banach : convergence forte,261
+	7. Espaces de Banach : convergence faible,268

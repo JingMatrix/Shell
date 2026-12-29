@@ -1,0 +1,118 @@
+d=0
+Preface,5
+Contents,7
+d=9
+Introduction,1
+Chapter 1. Structures on Manifolds,9
+	1.1. Sheaves and Sheaf Cohomology,9
+	1.2. Principal and Associated Bundles,14
+	1.3. Connections in Principal and Associated Vector Bundles,18
+	1.4. G-Structures,23
+	1.5. Pseudogroup Structures,36
+	1.6. Group Actions on Manifolds,38
+Chapter 2. Foliations,51
+	2.1. Examples of Foliations,51
+	2.2. Haefliger Structures,52
+	2.3. Leaf Holonomy and the Holonomy Groupoid,54
+	2.4. Basic Cohomology,59
+	2.5. Transverse Geometry,60
+	2.6. Riemannian Flows,69
+Chapter 3. Kähler Manifolds,75
+	3.1. Complex Manifolds and Kähler Metrics,76
+	3.2. Curvature of Kähler Manifolds,82
+	3.3. Hodge Theory on Kähler Manifolds,88
+	3.4. Complex Vector Bundles and Chern Classes,92
+	3.5. Line Bundles and Divisors,94
+	3.6. The Calabi Conjecture and the Calabi-Yau Theorem,102
+Chapter 4. Fundamentals of Orbifolds,105
+	4.1. Basic Definitions,105
+	4.2. Orbisheaves and orbibundles,108
+	4.3. Groupoids, Orbifold Invariants and Classifying Spaces,115
+	4.4. Complex Orbifolds,123
+	4.5. Weighted Projective Spaces,133
+	4.6. Hypersurfaces in Weighted Projective Spaces,138
+	4.7. Seifert Bundles,144
+Chapter 5. Kähler-Einstein Metrics,151
+	5.1. Some Elementary Considerations,152
+	5.2. The Monge-Ampère Problem and the Continuity Method,153
+	5.3. Obstructions in the Positive Case,160
+	5.4. Kähler-Einstein Metrics on Hypersurfaces in ℂℙ(w),162
+	5.5. Automorphisms and the Moduli Problem,173
+Chapter 6. Almost Contact and Contact Geometry,179
+	6.1. Contact Structures,180
+	6.2. Almost Contact Structures,190
+	6.3. Almost Contact Metric Structures,195
+	6.4. Contact Metric Structures,198
+	6.5. Structures on Cones,201
+Chapter 7. K-Contact and Sasakian Structures,207
+	7.1. Quasi-regularity and the Structure Theorems,207
+	7.2. The Transverse Geometry of the Characteristic Foliation,214
+	7.3. Curvature Properties of K-Contact and Sasakian Structures,219
+	7.4. Topology of K-Contact and Sasakian Manifolds,229
+	7.5. Sasakian Geometry and Algebraic Geometry,236
+	7.6. New Sasakian Structures from Old,250
+Chapter 8. Symmetries and Sasakian Structures,257
+	8.1. Automorphisms of Sasakian Structures and Isometries,257
+	8.2. Deformation Classes of Sasakian Structures,265
+	8.3. Homogeneous Sasakian Manifolds,272
+	8.4. Symmetry Reduction and Moment Maps,276
+	8.5. Contact and Sasakian Reduction,290
+Chapter 9. Links as Sasakian Manifolds,299
+	9.1. Preliminaries,299
+	9.2. Sasakian Structures and Weighted Homogeneous Polynomials,300
+	9.3. The Milnor Fibration and the Topology of Links,302
+	9.4. The Differential Topology of Links,312
+	9.5. Positive Sasakian Structures on Links,319
+	9.6. Links of Complete Intersections,326
+Chapter 10. Sasakian Geometry in Dimensions Three and Five,329
+	10.1. Sasakian Geometry in Dimension Three,329
+	10.2. Sasakian Structures and the Topology of 5-Manifolds,335
+	10.3. Sasakian Links in Dimension Five,352
+	10.4. Regular Sasakian Structures on 5-Manifolds,360
+Chapter 11. Sasaki-Einstein Geometry,369
+	11.1. Foundations of Sasaki-Einstein Geometry,370
+	11.2. Extremal Sasakian Metrics,378
+	11.3. Further Obstructions to Sasaki-Einstein Structures,382
+	11.4. Sasaki-Einstein Metrics in Dimensions Five,388
+	11.5. Sasaki-Einstein Metrics on Homotopy Spheres,403
+	11.6. The Sasaki-Einstein semi-group,407
+	11.7. Sasaki-Einstein Metrics in Dimensions Seven and Higher,409
+	11.8. Sasakian η-Einstein Metrics,417
+Chapter 12. Quaternionic Kähler and Hyperkähler Manifolds,421
+	12.1. Quaternionic Geometry of ℍⁿ and ℍℙⁿ,422
+	12.2. Quaternionic Kähler Metrics,428
+	12.3. Positive Quaternionic Kähler Manifolds and Symmetries,434
+	12.4. Quaternionic Kähler Reduction,438
+	12.5. Compact Quaternionic Kähler Orbifolds,443
+	12.6. Hypercomplex and Hyperhermitian Structures,453
+	12.7. Hyperkähler Manifolds,455
+	12.8. Hyperkähler Quotients,458
+	12.9. Toric Hyperkähler Metrics,461
+	12.10. ALE Spaces and Other Hyperkähler Quotients,465
+Chapter 13. 3-Sasakian Manifolds,473
+	13.1. Almost Hypercontact Manifolds and 3-Sasakian Structures,474
+	13.2. Basic Properties,478
+	13.3. The Fundamental Foliations ℱ_τ and ℱ_Q,480
+	13.4. Homogeneous 3-Sasakian Manifolds,491
+	13.5. 3-Sasakian Cohomology,494
+	13.6. Symmetry Reduction,499
+	13.7. Toric 3-Sasakian Manifolds,506
+	13.8. Cohomogeneity One 3-Sasakian 7-Manifolds,522
+	13.9. Non-Toric 3-Sasakian Manifolds in Dimension 11 and 15,525
+Chapter 14. Sasakian Structures, Killing Spinors, and Supersymmetry,529
+	14.1. The Dirac Operator and Killing Spinors,529
+	14.2. Real Killing Spinors, Holonomy and Bär's Correspondence,533
+	14.3. Geometries Associated with 3-Sasakian 7-manifolds,535
+	14.4. Geometries Associated with Sasaki-Einstein 5-manifolds,542
+	14.5. Geometric Structures on Manifolds and Supersymmetry,545
+Appendix A,551
+	A.1. Preliminaries on Groupoids,551
+	A.2. The Classifying Space of a Topological Groupoid,555
+Appendix B,559
+	B.1. Reid's List of K3 Surfaces as hypersurfaces in ℂℙ⁴(w),559
+	B.2. Differential topology of 2k(S³ × S⁴) and 2k(S⁵ × S⁶),560
+	B.3. Tables of Kähler-Einstein metrics on hypersurfaces ℂℙ(w),561
+	B.4. Positive Breiskorn-Pham Links in Dimension 5,564
+	B.5. The Yau-Yu Links in Dimensions 5,567
+Bibliography,569
+Index,607

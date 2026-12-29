@@ -1,0 +1,62 @@
+d=0
+Preface,5
+Table of Contents,8
+d=11
+Chapter 1. Background,1
+	§1. Vector measures and vector integration (the Bochner integral),2
+	§2. Expectations and conditional expectations,5
+	§3. Lévy's theorem on the continuity of the conditional expectation operator,8
+	§4. Banach valued martingales and their convergence: a preview,11
+Chapter 2. Basic Results,15
+	§1. The Radon-Nikodým Property, the Martingale Convergence Property, and subset s-dentability,15
+	§2. The equivalences of RNP, MCP and subset s-dentability for closed bounded convex sets,19
+	§3. Dentable, s-dentable and σ-dentable sets,27
+	§4. Bushes, trees and nonhorticultural applications,33
+Chapter 3. Extreme Points,38
+	§1. Preliminary discussion,38
+	§2. Exposed, strongly exposed and support points,40
+	§3. The density of support functionals. The RNP implies the KMP,45
+	§4. Points of continuity of the identity map,50
+	§5. Category and strongly exposed point characterizations of the RNP,53
+	§6. Weakly compact sets,59
+	§7. Sets which lack the RNP,61
+Chapter 4. Dual Spaces,71
+	§1. The Dunford-Pettis theorem,71
+	§2. The main results in a localized setting,79
+	§3. Measurable sets,98
+	§4. Global results,111
+Chapter 5. Asplund Spaces and the GSP,116
+	§1. Subdifferentials and the Asplund Property (AP),116
+	§2. A characterization of the Asplund Property: the Stegall Property (SP),120
+	§3. Operator results and factorization,132
+	§4. Weak metrizability,138
+	§5. The GSP,142
+	§6. Differentiable bump functions and Asplund spaces,148
+	§7. Duals of spaces with the RNP,159
+	§8. Stability,168
+	§9. Addendum,171
+Chapter 6. Integral Representations,173
+	§1. The separable extremal ordering,174
+	§2. Existence,178
+	§3. Partial orderings,183
+	§4. Uniqueness,204
+	§5. Examples,214
+	§6. The Integral Representation Property,224
+Chapter 7. Selected Topics,240
+	§1. A separable RNP space not isomorphic to a subspace of a separable dual,241
+	§2. A separable ℒ_∞ space which has the RNP,248
+	§3. A Banach space which both lacks the RNP and has no bounded δ-trees,265
+	§4. Pettis integration and the weak Radon-Nikodým Property,298
+	§5. Quasi-martingales and the theorem of Bourgain and Phelps revisited,314
+	§6. Approximations of trees, bushes and extreme points,331
+	§7. A long James space,346
+	§8. More on measurability and the RNP,364
+	§9. The partial orderings <_SE and <_D for integral representations,380
+	§10. The Bishop-Phelps Property for operators,387
+	§11. Bush structures,402
+	§12. The RNP in locally convex spaces and another look at integral representations,418
+	§13. Banach lattices,422
+Index of Common Notation,449
+Bibliography,451
+Citation Index,464
+Subject Index,470

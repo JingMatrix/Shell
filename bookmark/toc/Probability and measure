@@ -1,0 +1,269 @@
+d=1
+Preface,3
+Contents,5
+d=12
+CHAPTER 1. PROBABILITY,1
+	1. Borel's Normal Number Theorem,1
+		The Unit Interval,1
+		The Weak Law of Large Numbers,5
+		The Strong Law of Large Numbers,8
+		Strong Law Versus Weak,11
+		Length,11
+		The Measure Theory of Diophantine Approximation*,13
+	2. Probability Measures,17
+		Spaces,17
+		Assigning Probabilities,18
+		Classes of Sets,18
+		Probability Measures,22
+		Lebesgue Measure on the Unit Interval,25
+		Sequence Space*,27
+		Constructing σ-Fields*,30
+	3. Existence and Extension,36
+		Construction of the Extension,37
+		Uniqueness and the π-λ Theorem,41
+		Monotone Classes,43
+		Lebesgue Measure on the Unit Interval,43
+		Completeness,44
+		Nonmeasurable Sets,45
+		Two Impossibility Theorems*,45
+	4. Denumerable Probabilities,51
+		General Formulas,51
+		Limit Sets,52
+		Independent Events,53
+		Subfields,57
+		The Borel–Cantelli Lemmas,59
+		The Zero–One Law,62
+	5. Simple Random Variables,67
+		Definition,67
+		Convergence of Random Variables,70
+		Independence,71
+		Existence of Independent Sequences,73
+		Expected Value,76
+		Inequalities,80
+	6. The Law of Large Numbers,85
+		The Strong Law,85
+		The Weak Law,86
+		Bernstein's Theorem,86
+		A Refinement of the Second Borel–Cantelli Lemma,87
+	7. Gambling Systems,92
+		Gambler's Ruin,92
+		Selection Systems,95
+		Gambling Policies,98
+		Bold Play*,101
+		Timid Play*,108
+	8. Markov Chains,111
+		Definitions,111
+		Higher-Order Transitions,114
+		An Existence Theorem,115
+		Transience and Persistence,117
+		Another Criterion for Persistence,121
+		Stationary Distributions,124
+		Exponential Convergence*,131
+		Optimal Stopping*,133
+	9. Large Deviations and the Law of the Iterated Logarithm*,145
+		Moment Generating Functions,146
+		Large Deviations,148
+		Chernoff's Theorem,151
+		The Law of the Iterated Logarithm,153
+CHAPTER 2. MEASURE,158
+	10. General Measures,158
+		Classes of Sets,158
+		Conventions Involving ∞,160
+		Measures,160
+		Uniqueness,163
+	11. Outer Measure,165
+		Outer Measure,165
+		Extension,166
+		An Approximation Theorem,168
+	12. Measures in Euclidean Space,171
+		Lebesgue Measure,171
+		Regularity,174
+		Specifying Measures on the Line,175
+		Specifying Measures in Rᵏ,176
+		Strange Euclidean Sets*,179
+	13. Measurable Functions and Mappings,182
+		Measurable Mappings,182
+		Mappings into Rᵏ,183
+		Limits and Measurability,184
+		Transformations of Measures,185
+	14. Distribution Functions,187
+		Distribution Functions,187
+		Exponential Distributions,189
+		Weak Convergence,190
+		Convergence of Types*,193
+		Extremal Distributions*,195
+CHAPTER 3. INTEGRATION,199
+	15. The Integral,199
+		Definition,199
+		Nonnegative Functions,201
+		Uniqueness,203
+	16. Properties of the Integral,206
+		Equalities and Inequalities,206
+		Integration to the Limit,208
+		Integration over Sets,212
+		Densities,213
+		Change of Variable,215
+		Uniform Integrability,216
+		Complex Functions,218
+	17. The Integral with Respect to Lebesgue Measure,221
+		The Lebesgue Integral on the Line,221
+		The Riemann Integral,221
+		The Fundamental Theorem of Calculus,224
+		Change of Variable,224
+		The Lebesgue Integral in Rᵏ,225
+		Stieltjes Integrals,228
+	18. Product Measure and Fubini's Theorem,231
+		Product Spaces,231
+		Product Measure,232
+		Fubini's Theorem,233
+		Integration by Parts,236
+		Products of Higher Order,238
+	19. The Lᵖ Spaces*,241
+		Definitions,241
+		Completeness and Separability,243
+		Conjugate Spaces,244
+		Weak Compactness,246
+		Some Decision Theory,247
+		The Space L²,249
+		An Estimation Problem,251
+CHAPTER 4. RANDOM VARIABLES AND EXPECTED VALUES,254
+	20. Random Variables and Distributions,254
+		Random Variables and Vectors,254
+		Subfields,255
+		Distributions,256
+		Multidimensional Distributions,259
+		Independence,261
+		Sequences of Random Variables,265
+		Convolution,266
+		Convergence in Probability,268
+		The Glivenko–Cantelli Theorem*,268
+	21. Expected Values,273
+		Expected Value as Integral,273
+		Expected Values and Limits,273
+		Expected Values and Distributions,274
+		Moments,274
+		Inequalities,276
+		Joint Integrals,277
+		Independence and Expected Value,277
+		Moment Generating Functions,278
+	22. Sums of Independent Random Variables,282
+		The Strong Law of Large Numbers,282
+		The Weak Law and Moment Generating Functions,284
+		Kolmogorov's Zero–One Law,286
+		Maximal Inequalities,287
+		Convergence of Random Series,289
+		Random Taylor Series*,292
+	23. The Poisson Process,297
+		Characterization of the Exponential Distribution,297
+		The Poisson Process,297
+		The Poisson Approximation,302
+		Other Characterizations of the Poisson Process,303
+		Stochastic Processes,308
+	24. The Ergodic Theorem*,310
+		Measure-Preserving Transformations,311
+		Ergodicity,313
+		Ergodicity of Rotations,316
+		Proof of the Ergodic Theorem,317
+		The Continued-Fraction Transformation,319
+		Diophantine Approximation,324
+CHAPTER 5. CONVERGENCE OF DISTRIBUTIONS,327
+	25. Weak Convergence,327
+		Definitions,327
+		Uniform Distribution Modulo 1*,328
+		Convergence in Distribution,329
+		Convergence in Probability,330
+		Fundamental Theorems,333
+		Helly's Theorem,336
+		Integration to the Limit,338
+	26. Characteristic Functions,342
+		Definition,342
+		Moments and Derivatives,342
+		Independence,345
+		Inversion and the Uniqueness Theorem,346
+		The Continuity Theorem,349
+		Fourier Series*,351
+	27. The Central Limit Theorem,357
+		Identically Distributed Summands,357
+		The Lindeberg and Lyapounov Theorems,359
+		Dependent Variables*,363
+	28. Infinitely Divisible Distributions*,371
+		Vague Convergence,371
+		The Possible Limits,371
+		Characterizing the Limit,375
+	29. Limit Theorems in Rᵏ,378
+		The Basic Theorems,378
+		Characteristic Functions,381
+		Normal Distributions in Rᵏ,383
+		The Central Limit Theorem,385
+	30. The Method of Moments*,388
+		The Moment Problem,388
+		Moment Generating Functions,390
+		Central Limit Theorem by Moments,391
+		Application to Sampling Theory,392
+		Application to Number Theory,393
+CHAPTER 6. DERIVATIVES AND CONDITIONAL PROBABILITY,400
+	31. Derivatives on the Line*,400
+		The Fundamental Theorem of Calculus,400
+		Derivatives of Integrals,402
+		Singular Functions,407
+		Integrals of Derivatives,412
+		Functions of Bounded Variation,415
+	32. The Radon–Nikodym Theorem,419
+		Additive Set Functions,419
+		The Hahn Decomposition,420
+		Absolute Continuity and Singularity,421
+		The Main Theorem,422
+	33. Conditional Probability,427
+		The Discrete Case,427
+		The General Case,429
+		Properties of Conditional Probability,436
+		Difficulties and Curiosities,437
+		Conditional Probability Distributions,439
+	34. Conditional Expectation,445
+		Definition,445
+		Properties of Conditional Expectation,446
+		Conditional Distributions and Expectations,449
+		Sufficient Subfields*,450
+		Minimum-Variance Estimation*,454
+	35. Martingales,458
+		Definition,458
+		Submartingales,462
+		Gambling,463
+		Functions of Martingales,465
+		Stopping Times,465
+		Inequalities,466
+		Convergence Theorems,468
+		Applications: Derivatives,470
+		Likelihood Ratios,471
+		Reversed Martingales,472
+		Applications: de Finetti's Theorem,473
+		Bayes Estimation,475
+		A Central Limit Theorem*,475
+CHAPTER 7. STOCHASTIC PROCESSES,482
+	36. Kolmogorov's Existence Theorem,482
+		Stochastic Processes,482
+		Finite-Dimensional Distributions,482
+		Product Spaces,484
+		Kolmogorov's Existence Theorem,486
+		The Inadequacy of ℛ^T,492
+		A Return to Ergodic Theory*,494
+		The Hewitt–Savage Theorem*,496
+	37. Brownian Motion,498
+		Definition,498
+		Continuity of Paths,500
+		Measurable Processes,503
+		Irregularity of Brownian Motion Paths,504
+		The Strong Markov Property,508
+		The Reflection Principle,511
+		Skorohod Embedding*,513
+		Invariance*,520
+	38. Nondenumerable Probabilities*,526
+		Introduction,526
+		Definitions,526
+		Existence Theorems,529
+		Consequences of Separability,532
+APPENDIX,536
+NOTES ON THE PROBLEMS,552
+BIBLIOGRAPHY,581
+LIST OF SYMBOLS,585
+INDEX,587

@@ -1,0 +1,225 @@
+d=0
+Title Page,4
+To the reader,6
+Introduction,9
+d=15
+Chapter I. Inequalities of convexity,1
+	1. The fundamental inequality of convexity,1
+	2. The inequalities of Hölder and Minkowski,3
+	3. The semi-norms N_p,4
+	Exercises for Ch. I,6
+	Historical note,8
+d=24
+Chapter II. Riesz spaces,1
+	§1. Riesz spaces and fully lattice-ordered spaces,1
+		1. Definition of Riesz spaces,1
+		2. Generation of a Riesz space by its positive elements,3
+		3. Fully lattice-ordered spaces,4
+		4. Subspaces and product spaces of fully lattice-ordered spaces,5
+		5. Bands in a fully lattice-ordered space,6
+	§2. Linear forms on a Riesz space,9
+		1. Positive linear forms on a Riesz space,9
+		2. Relatively bounded linear forms,10
+	Exercises for §1,15
+	Exercises for §2,19
+d=45
+Chapter III. Measures on locally compact spaces,1
+	§1. Measures on a locally compact space,1
+		1. Continuous functions with compact support,1
+		2. Approximation properties,4
+		3. Definition of a measure,7
+		4. Product of a measure by a continuous function,10
+		5. Real measures. Positive measures,11
+		6. Absolute value of a complex measure,13
+		7. Definition of a measure by extension,15
+		8. Bounded measures,16
+		9. Vague topology on the space of measures,18
+		10. Compact convergence in 𝓜(X; ℂ),21
+	§2. Support of a measure,23
+		1. Restriction of a measure to an open set. Definition of a measure by means of local data,23
+		2. Support of a measure,25
+		3. Characterization of the support of a measure,27
+		4. Point measures. Measures with finite support,29
+		5. Discrete measures,31
+	§3. Integrals of continuous vector-valued functions,32
+		1. Definition of the integral of a vector-valued function,32
+		2. Properties of the vectorial integral,34
+		3. Criteria for the integral to belong to E,37
+		4. Continuity properties of the integral,39
+	§4. Products of measures,40
+		1. The product of two measures,40
+		2. Properties of product measures,44
+		3. Continuity of product measures,47
+		4. Product of a finite number of measures,48
+		5. Inverse limits of measures,50
+		6. Infinite products of measures,53
+	Exercises for §1,55
+	Exercises for §2,59
+	Exercises for §3,60
+	Exercises for §4,60
+d=107
+Chapter IV. Extension of a measure. Lᵖ spaces,1
+	§1. Upper integral of a positive function,1
+		1. Upper integral of a lower semi-continuous positive function,1
+		2. Outer measure of an open set,4
+		3. Upper integral of a positive function,6
+		4. Outer measure of an arbitrary set,10
+	§2. Negligible functions and sets,11
+		1. Negligible positive functions,11
+		2. Negligible sets,12
+		3. Properties true almost everywhere,12
+		4. Classes of equivalent functions,13
+		5. Functions defined almost everywhere,15
+		6. Equivalence classes of functions with values in ℝ̄,16
+	§3. Lᵖ spaces,18
+		1. Minkowski's inequality,18
+		2. The semi-norms N_p,19
+		3. The spaces 𝓕ᵖ_F,20
+		4. p-th power integrable functions,23
+		5. Properties of p-th power integrable functions,25
+		6. Directed sets in Lᵖ and increasing sequences in 𝓛ᵖ,27
+		7. Lebesgue's theorem,30
+		8. Relations between the spaces 𝓛ᵖ_F (1 ≤ p < +∞),31
+	§4. Integrable functions and sets,32
+		1. Extension of the integral,32
+		2. Properties of the integral,34
+		3. Passage to the limit in integrals,36
+		4. Characterizations of integrable numerical functions,37
+		5. Integrable sets,41
+		6. Criteria for the integrability of a set,43
+		7. Characterizations of bounded measures,46
+		8. Integration with respect to a measure with compact support,47
+		9. Clans and additive set functions,50
+		10. Approximation of continuous functions by step functions,52
+		11. Extension of a measure defined on a family of sets,53
+	§5. Measurable functions and sets,59
+		1. Definition of measurable functions and sets,59
+		2. Principle of localization. Locally negligible sets,61
+		3. Elementary properties of measurable functions,63
+		4. Limits of measurable functions,64
+		5. Criteria for measurability,66
+		6. Criteria for integrability,71
+		7. Measure induced on a locally compact subspace,73
+		8. μ-dense families of compact sets,76
+		9. Locally countable partitions,77
+		10. Measurable functions defined on a measurable subset,78
+		11. Convergence in measure,80
+		12. A property of vague convergence,86
+	§6. Convexity inequalities,89
+		1. The convexity theorem,89
+		2. Inequality of the mean,90
+		3. The spaces L^∞_F,91
+		4. Hölder's inequality,93
+		5. Applications: relations between the spaces Lᵖ_F (1 ≤ p ≤ +∞),98
+	§7. Barycenters,101
+		1. Definition of barycenters,101
+		2. Extremal points and barycenters,102
+		3. Applications: I. Vector spaces of continuous real functions,106
+		4. Applications: II. Vector spaces of continuous complex functions,110
+		5. Applications: III. Algebras of continuous functions,111
+		6. Uniqueness of integral representations,115
+	Exercises for §1,118
+	Exercises for §3,120
+	Exercises for §4,120
+	Exercises for §5,127
+	Exercises for §6,134
+	Exercises for §7,142
+d=255
+Chapter V. Integration of measures,1
+	§1. Essential upper integral,2
+		1. Definition of the essential upper integral,2
+		2. Moderated functions and measures,4
+		3. Essentially integrable functions,7
+		4. A property special to the essential upper integral,10
+	§2. Summable families of positive measures,11
+		1. Definition of summable families of measures,11
+		2. Integration with respect to a sum of positive measures,12
+		3. Decomposition of a measure as a sum of measures with compact support,14
+	§3. Integration of positive measures,15
+		1. Functions with values in a space of measures,15
+		2. Superimposed integrals of positive functions,20
+		3. Superimposed integrals of functions with values in a Banach space,24
+		4. Universally measurable functions,25
+		5. Diffusions,26
+		6. Composition of bounded diffusions,29
+	§4. Integration of positive point measures,31
+		1. Families of point measures,31
+		2. Upper integrals of positive functions with respect to an integral of point measures,33
+		3. Measurability with respect to an integral of point measures,35
+		4. Integration of functions with values in a Banach space, with respect to an integral of point measures,37
+	§5. Measures defined by numerical densities,38
+		1. Locally integrable functions,38
+		2. Measures defined by numerical densities,40
+		3. Integration with respect to a measure defined by a density,42
+		4. Behavior of the product with respect to the usual operations,45
+		5. Characterization of measures with base μ,48
+		6. Equivalent measures,52
+		7. Alien measures,54
+		8. Applications: I. Duality of the spaces Lᵖ,56
+		9. Applications: II. Functions of measures,60
+		10. Diffuse measures; atomic measures,61
+	§6. Images of a measure,62
+		1. Image of a positive measure,62
+		2. Integration with respect to the image of a positive measure,64
+		3. Properties of the image of a positive measure,65
+		4. Image of a complex measure,68
+		5. Application: change of variable in the Lebesgue integral,69
+		6. Decomposition into slices. Inverse image of a measure under a local homeomorphism,71
+	§7. Integration with respect to an induced measure,74
+		1. Integration with respect to an induced measure,74
+		2. Properties of induced measures,77
+	§8. Products of measures,79
+		1. Interpretation of the product measure as an integral of measures,79
+		2. Functions measurable with respect to a product of two measures,81
+		3. Integration of positive functions,83
+		4. Integration of functions with values in a Banach space,87
+		5. Operations on the product of two measures,89
+		6. Integration with respect to a finite product of measures,91
+		7. Application: Measure of the Euclidean ball in ℝⁿ,93
+	Exercises for §1,94
+	Exercises for §2,95
+	Exercises for §3,96
+	Exercises for §4,99
+	Exercises for §5,99
+	Exercises for §6,107
+	Exercises for §7,112
+	Exercises for §8,114
+	Historical note,123
+d=391
+Chapter VI. Vectorial integration,1
+	§1. Integration of vector-valued functions,1
+		1. Scalarly essentially integrable functions,2
+		2. Properties of the integral of a scalarly essentially integrable function,5
+		3. Integrals of operators,7
+		4. The property (GDF),9
+		5. Measurable mappings and scalarly measurable mappings,12
+		6. Applications: I. Extension of a continuous function to a space of measures,13
+		7. Applications: II. Extension, to a space of measures, of a continuous function with values in a space of operators,15
+	§2. Vectorial measures,18
+		1. Definition of a vectorial measure,18
+		2. Integration with respect to a vectorial measure,20
+		3. Majorizable vectorial measures,22
+		4. Vectorial measures with base μ,25
+		5. The Dunford–Pettis theorem,27
+		6. Dual of the space L¹_F (F a separable Banach space),32
+		7. Integration of a vector-valued function with respect to a vectorial measure,33
+		8. Complex measures,34
+		9. Bounded complex measures,37
+		10. Image of a complex measure; induced complex measure; product of complex measures,39
+	§3. Disintegration of measures,40
+		1. Disintegration of a measure μ relative to a μ-proper mapping,40
+		2. Pseudo-image measures,44
+		3. Disintegration of a measure μ relative to a pseudo-image of μ,45
+		4. Measurable equivalence relations,46
+		5. Disintegration of a measure by a measurable equivalence relation,50
+	Appendix: Complements on topological vector spaces,52
+		1. Bilinear forms and linear mappings,52
+		2. Some types of spaces having the property (GDF),54
+	Exercises for §1,56
+	Exercises for §2,62
+	Exercises for §3,69
+	Historical note,72
+d=15
+Index of notations,451
+Index of terminology,455
+Contents,466

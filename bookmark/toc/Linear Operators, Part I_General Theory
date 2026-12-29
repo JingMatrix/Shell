@@ -1,0 +1,115 @@
+d=1
+Preface,5
+Contents,11
+d=15
+I. Preliminary Concepts,1
+	A. Set-theoretic Preliminaries,1
+		1. Notation and Elementary Notions,1
+		2. Partially Ordered Systems,4
+		3. Exercises,8
+	B. Topological Preliminaries,10
+		4. Definitions and Basic Properties,10
+		5. Normal and Compact Spaces,14
+		6. Metric Spaces,18
+		7. Convergence and Uniform Convergence of Generalized Sequences,26
+		8. Product Spaces,31
+		9. Exercises,33
+	C. Algebraic Preliminaries,34
+		10. Groups,34
+		11. Linear Spaces,35
+		12. Algebras,38
+		13. Determinants,44
+		14. Exercises,46
+		15. References,47
+II. Three Basic Principles of Linear Analysis,49
+	1. The Principle of Uniform Boundedness,49
+	2. The Interior Mapping Principle,55
+	3. The Hahn-Banach Theorem,58
+	4. Exercises,70
+	5. Notes and Remarks,79
+III. Integration and Set Functions,95
+	1. Finitely Additive Set Functions,95
+	2. Integration,101
+	3. The Lebesgue Spaces,119
+	4. Countably Additive Set Functions,126
+	5. Extensions of Set Functions,132
+	6. Integration with Respect to a Countably Additive Measure,144
+	7. The Vitali-Hahn-Saks Theorem and Spaces of Measures,155
+	8. Relativization of Set Functions,164
+	9. Exercises,168
+	10. The Radon-Nikodým Theorem,174
+	11. Product Measures,183
+	12. Differentiation,210
+	13. Exercises,222
+	14. Functions of a Complex Variable,224
+	15. Notes and Remarks,232
+IV. Special Spaces,237
+	1. Introduction,237
+	2. A List of Special Spaces,238
+	3. Finite Dimensional Spaces,244
+	4. Hilbert Space,247
+	5. The Spaces B(S, Σ) and B(S),257
+	6. The Space C(S),261
+	7. The Space AP,281
+	8. The Spaces Lₚ(S, Σ, μ),285
+	9. Spaces of Set Functions,305
+	10. Vector Valued Measures,318
+	11. The Space TM(S, Σ, μ),329
+	12. Functions of Bounded Variation,337
+	13. Exercises,338
+	14. Exercises on Orthogonal Series and Analytic Functions,357
+	15. Tabulation of Results,372
+	16. Notes and Remarks,372
+V. Convex Sets and Weak Topologies,409
+	1. Convex Sets in Linear Spaces,409
+	2. Linear Topological Spaces,413
+	3. Weak Topologies. Definitions and Fundamental Properties,418
+	4. Weak Topologies. Compactness and Reflexivity,423
+	5. Weak Topologies. Metrizability. Unbounded Sets,425
+	6. Weak Topologies. Weak Compactness,430
+	7. Exercises,436
+	8. Extremal Points,439
+	9. Tangent Functionals,445
+	10. Fixed Point Theorems,453
+	11. Exercises,457
+	12. Notes and Remarks,460
+VI. Operators and Their Adjoints,475
+	1. The Space B(𝔛, 𝔜),475
+	2. Adjoints,478
+	3. Projections,480
+	4. Weakly Compact Operators,482
+	5. Compact Operators,485
+	6. Operators with Closed Range,487
+	7. Representation of Operators in C(S),489
+	8. The Representation of Operators in a Lebesgue Space,498
+	9. Exercises,511
+	10. The Riesz Convexity Theorem,520
+	11. Exercises on Inequalities,526
+	12. Notes and Remarks,538
+VII. General Spectral Theory,555
+	1. Spectral Theory in a Finite Dimensional Space,556
+	2. Exercises,561
+	3. Functions of an Operator,566
+	4. Spectral Theory of Compact Operators,577
+	5. Exercises,580
+	6. Perturbation Theory,584
+	7. Tauberian Theory,593
+	8. Exercises,597
+	9. An Operational Calculus for Unbounded Closed Operators,599
+	10. Exercises,604
+	11. Notes and Remarks,606
+VIII. Applications,613
+	1. Semi-groups of Operators,613
+	2. Functions of an Infinitesimal Generator,641
+	3. Exercises,653
+	4. Ergodic Theory,657
+	5. Mean Ergodic Theorems,660
+	6. Pointwise Ergodic Theorems,668
+	7. The Ergodic Theory of Continuous Flows,684
+	8. Uniform Ergodic Theory,708
+	9. Exercises on Ergodic Theory,717
+	10. Notes and Remarks,726
+References,731
+Notation Index,827
+Author Index,829
+Subject Index,837

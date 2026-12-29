@@ -1,0 +1,200 @@
+d=0
+Preface,6
+Contents,12
+d=17
+Problems,1
+	Chapter 1. Combinatorics,1
+		1 A. Tennis matches,1
+		1 B. Friends and strangers,2
+		1 C. Symmetric matrices,3
+		1 D. The marriage problem,4
+		1 E. Marital infidelity,5
+		1 F. Monotone subsequences,6
+		1 G. Increasing rows,7
+		1 H. Handshakes,8
+		1 I. Seating,8
+		1 J. Unending chess,9
+		1 K. Surgical gloves,10
+	Chapter 2. Calculus,11
+		2 A. Cosine iterated,11
+		2 B. Square root limits,13
+		2 C. Irrational multiples,14
+		2 D. Square roots as limits,14
+		2 E. A maximum,15
+		2 F. Double integral,15
+		2 G. Product rule,17
+		2 H. Exponential inequality,17
+		2 I. Railroad track,19
+		2 J. Acceleration,19
+	Chapter 3. Puzzles,21
+		3 A. Cucumbers,21
+		3 B. Irrational exponents,22
+		3 C. Million factorial,22
+		3 D. Coconuts,22
+		3 E. Three 2’s,22
+		3 F. Magic squares,23
+		3 G. Consecutive integers,24
+	Chapter 4. Numbers,25
+		4 A. Powers and primes,25
+		4 B. Primes of 1’s and 0’s,25
+		4 C. Chinese remainder theorem,26
+		4 D. Non-square-free sequences,27
+		4 E. Sums of digits,28
+		4 F. Non-divisibility,29
+		4 G. Blockless sequences,29
+		4 H. Maximum product,30
+		4 I. Towers of fives and tens,31
+		4 J. Towers of threes,31
+		4 K. Irrational punch,32
+	Chapter 5. Geometry,33
+		5 A. Pyramid and tetrahedron,33
+		5 B. Join closed finite sets,34
+		5 C. Maximal triangle,34
+		5 D. Minimal triangle,34
+		5 E. Minimal roads,34
+		5 F. Short straightedge,35
+		5 G. Disjoint triangles,35
+		5 H. Maximal rectangle,37
+		5 I. Bisection of triangles,37
+		5 J. Cavalieri congruence,37
+		5 K. Extreme points, two-dimensional,38
+		5 L. Extreme points, three-dimensional,40
+		5 M. Extreme points, finite-dimensional,40
+		5 N. Closed convex hulls,40
+	Chapter 6. Tilings,43
+		6 A. Chomp, square,43
+		6 B. Chomp, thin,45
+		6 C. Chomp, infinite,45
+		6 D. Chomp, finite,46
+		6 E. Plane, three colors,46
+		6 F. Plane, ten colors,46
+		6 G. Domino tiling,46
+		6 H. Domino tiling, other,49
+		6 I. Dominoes, long,49
+		6 J. Dominoes, corner,50
+		6 K. Integer rectangles,50
+	Chapter 7. Probability,53
+		7 A. Loaded dice,53
+		7 B. Honestly loaded dice,54
+		7 C. Renumbered dice,54
+		7 D. Transitive probability,54
+		7 E. Best horse loses,55
+		7 F. Odd man out,56
+		7 G. Odd one of four,57
+		7 H. Probability 1/3,57
+		7 I. Probability answers,57
+		7 J. Balls in boxes,58
+		7 K. Expectation of sums,58
+		7 L. Numbers in a hat,58
+	Chapter 8. Analysis,61
+		8 A. Towers of roots,61
+		8 B. The L¹ norm of a derivative,61
+		8 C. The boundedness of a derivative,63
+		8 D. Log square integrability,63
+		8 E. Log over square integrability,64
+		8 F. Universal chords,64
+		8 G. Cesàro continuity,66
+		8 H. Cantor function,67
+		8 I. Fixed points of entire functions,70
+		8 J. Monic polynomials,72
+		8 K. Semiuniversal chords,72
+		8 L. Bounded polynomials,73
+		8 M. Polynomial limits,73
+		8 N. Harmonic series, primes,73
+		8 O. Rational exponentials,75
+		8 P. Harmonic series, values,75
+		8 Q. Harmonic series, gaps,75
+	Chapter 9. Matrices,77
+		9 A. Unions of subspaces,77
+		9 B. Simultaneous complements,78
+		9 C. Square roots of matrices,79
+		9 D. Inverses and polynomials,81
+		9 E. Extra eigenvectors,81
+		9 F. Even matrices,82
+		9 G. Null power matrices,82
+		9 H. Moving averages,82
+		9 I. Square roots and polynomials,83
+		9 J. Linear isometries,84
+		9 K. Perturbation of the identity,85
+		9 L. Commuting normal transformations,86
+		9 M. Norms of normal products,87
+		9 N. Law of exponents,87
+		9 O. Necessary commutativity,88
+		9 P. Hermitian law of exponents,88
+		9 Q. Exponential inequality,88
+	Chapter 10. Algebra,91
+		10 A. Reals mod 1,91
+		10 B. Groups in fields,92
+		10 C. Elementary symmetric functions,93
+		10 D. Polynomial divisibility,93
+		10 E. Non-isomorphic fields,93
+		10 F. Polynomial values,94
+		10 G. Left inverses,95
+		10 H. Total product,96
+		10 I. Cosets,96
+		10 J. Non-trivial automorphisms,97
+		10 K. Automorphisms, ¾,97
+		10 L. Automorphisms, ⅘,98
+		10 M. Semigroup embedding,98
+		10 N. Unions of subgroups,98
+		10 O. Maximal subgroups,99
+		10 P. Schröder-Bernstein groups,99
+	Chapter 11. Sets,101
+		11 A. Lines in the plane,101
+		11 B. Almost disjoint sets,101
+		11 C. Boundedly almost disjoint sets,102
+		11 D. Complex real vector space,102
+		11 E. Rational irrational functions,103
+		11 F. Real semigroups,103
+		11 G. Closures and complements,103
+		11 H. Sums of sets,104
+		11 I. Cantor plus Cantor,105
+		11 J. Decreasing balls,105
+		11 K. Decreasing convex,106
+	Chapter 12. Spaces,107
+		12 A. Cocountable connected,107
+		12 B. Countable connected,107
+		12 C. Decreasing connected,108
+		12 D. Plane filling circles, honest,109
+		12 E. Plane filling circles, topological,109
+		12 F. Space filling circles, topological,110
+		12 G. Space filling circles, honest,110
+		12 H. Closed versus open intervals,110
+		12 I. Unions of closed intervals,111
+		12 J. Unions of open intervals,111
+		12 K. Interval as product,112
+		12 L. Convex metrics,112
+		12 M. Circular maps,113
+	Chapter 13. Mappings,117
+		13 A. Simultaneous fixed points,117
+		13 B. Maps in maps,118
+		13 C. Incompressible transformations,118
+		13 D. Non-isomorphic topological groups,118
+		13 E. Connected groups,119
+		13 F. Inverse mapping theorem for groups,119
+	Chapter 14. Measures,121
+		14 A. Cake problem—wrong,121
+		14 B. Cake problem—right,122
+		14 C. Integrals of variable size,123
+		14 D. Measure zero covers,123
+		14 E. Unbounded functions,123
+		14 F. Measures of fixed size,124
+		14 G. Intersections of positive measure,124
+		14 H. Uncountable intersections,125
+		14 I. Intersections, non-empty,126
+Hints,127
+Solutions,145
+	Chapter 1. Combinatorics,145
+	Chapter 2. Calculus,159
+	Chapter 3. Puzzles,170
+	Chapter 4. Numbers,179
+	Chapter 5. Geometry,191
+	Chapter 6. Tilings,212
+	Chapter 7. Probability,225
+	Chapter 8. Analysis,240
+	Chapter 9. Matrices,258
+	Chapter 10. Algebra,274
+	Chapter 11. Sets,286
+	Chapter 12. Spaces,294
+	Chapter 13. Mappings,305
+	Chapter 14. Measures,309

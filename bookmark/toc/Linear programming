@@ -1,0 +1,42 @@
+d=1
+Contents,7
+Preface,9
+Part I. Basic Theory,14
+d=13
+	1 Introduction,3
+	2 How the Simplex Method Works,13
+	3 Pitfalls and How to Avoid Them,27
+	4 How Fast Is the Simplex Method?,45
+	5 The Duality Theorem,54
+	6 Gaussian Elimination and Matrices,71
+	7 The Revised Simplex Method,97
+	8 General LP Problems: Solutions by the Simplex Method,118
+	9 General LP Problems: Theorems on Duality and Infeasibility,137
+	10 Sensitivity Analysis,148
+Part II. Selected Applications,169
+d=12
+	11 Efficient Allocation of Scarce Resources,171
+	12 Scheduling Production and Inventory,188
+	13 The Cutting-Stock Problem,195
+	14 Approximating Data by Linear Functions,213
+	15 Matrix Games,228
+	16 Systems of Linear Inequalities,240
+	17 Connections with Geometry,250
+	18 Finding All Vertices of a Polyhedron,271
+Part III. Network Flow Problems,289
+d=11
+	19 The Network Simplex Method,291
+d=9
+	20 Applications of the Network Simplex Method,320
+	21 Upper-Bounded Transshipment Problems,353
+	22 Maximum Flows Through Networks,367
+	23 The Primal-Dual Method,390
+Part IV. Advanced Techniques,403
+d=8
+	24 Updating a Triangular Factorization of the Basis,405
+	25 Generalized Upper Bounding,415
+	26 The Dantzig–Wolfe Decomposition Principle,425
+Appendix: The Ellipsoid Method,443
+Bibliography,455
+Solutions to Selected Problems,465
+Index,469

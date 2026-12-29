@@ -1,0 +1,348 @@
+d=0
+Contents,10
+Preface,16
+d=21
+0. Introduction,1
+	1. Principal branches of dynamics,1
+	2. Flows, vector fields, differential equations,6
+	3. Time-one map, section, suspension,8
+	4. Linearization and localization,10
+Part 1. Examples and fundamental concepts,13
+	1. First examples,15
+		1. Maps with stable asymptotic behavior,15
+			a. Contracting maps,15
+			b. Stability of contractions,17
+			c. Increasing interval maps,18
+		2. Linear maps,19
+		3. Rotations of the circle,26
+		4. Translations on the torus,28
+		5. Linear flow on the torus and completely integrable systems,32
+		6. Gradient flows,35
+		7. Expanding maps,39
+		8. Hyperbolic toral automorphisms,42
+		9. Symbolic dynamical systems,47
+			a. Sequence spaces,47
+			b. The shift transformation,48
+			c. Topological Markov chains,50
+			d. The Perron-Frobenius operator for positive matrices,52
+	2. Equivalence, classification, and invariants,57
+		1. Smooth conjugacy and moduli for maps,57
+			a. Equivalence and moduli,57
+			b. Local analytic linearization,58
+			c. Various types of moduli,60
+		2. Smooth conjugacy and time change for flows,64
+		3. Topological conjugacy, factors, and structural stability,68
+		4. Topological classification of expanding maps on a circle,71
+			a. Expanding maps,71
+			b. Conjugacy via coding,73
+			c. The fixed-point method,77
+		5. Coding, horseshoes, and Markov partitions,79
+			a. Markov partitions,79
+			b. Quadratic maps,80
+			c. Horseshoes,81
+			d. Coding of the toral automorphism,84
+		6. Stability of hyperbolic toral automorphisms,87
+		7. The fast-converging iteration method (Newton method) for the conjugacy problem,90
+			a. Methods for finding conjugacies,90
+			b. Construction of the iteration process,92
+		8. The Poincaré-Siegel Theorem,94
+		9. Cocycles and cohomological equations,100
+	3. Principal classes of asymptotic topological invariants,105
+		1. Growth of orbits,105
+			a. Periodic orbits and the ζ-function,105
+			b. Topological entropy,108
+			c. Volume growth,113
+			d. Topological complexity: Growth in the fundamental group,113
+			e. Homological growth,116
+		2. Examples of calculation of topological entropy,119
+			a. Isometries,119
+			b. Gradient flows,119
+			c. Expanding maps,120
+			d. Shifts and topological Markov chains,120
+			e. The hyperbolic toral automorphism,121
+			f. Finiteness of entropy of Lipschitz maps,123
+			g. Expansive maps,125
+		3. Recurrence properties,128
+	4. Statistical behavior of orbits and introduction to ergodic theory,133
+		1. Asymptotic distribution and statistical behavior of orbits,133
+			a. Asymptotic distribution, invariant measures,133
+			b. Existence of invariant measures,135
+			c. The Birkhoff Ergodic Theorem,136
+			d. Existence of asymptotic distribution,137
+			e. Ergodicity and unique ergodicity,137
+			f. Statistical behavior and recurrence,141
+			g. Measure-theoretic isomorphism and factors,143
+		2. Examples of ergodicity; mixing,146
+			a. Rotations,146
+			b. Extensions of rotations,149
+			c. Expanding maps,150
+			d. Mixing,151
+			e. Hyperbolic toral automorphisms,153
+			f. Symbolic systems,156
+		3. Measure-theoretic entropy,161
+			a. Entropy and conditional entropy of partitions,161
+			b. Entropy of a measure-preserving transformation,168
+			c. Properties of entropy,169
+		4. Examples of calculation of measure-theoretic entropy,173
+			a. Rotations and translations,173
+			b. Expanding maps,174
+			c. Bernoulli and Markov measures,174
+			d. Hyperbolic toral automorphisms,177
+		5. The Variational Principle,179
+	5. Systems with smooth invariant measures and more examples,183
+		1. Existence of smooth invariant measures,183
+			a. The smooth measure class,183
+			b. The Perron-Frobenius operator and divergence,185
+			c. Criteria for existence of smooth invariant measures,188
+			d. Absolutely continuous invariant measures for expanding maps,191
+			e. The Moser Theorem,194
+		2. Examples of Newtonian systems,196
+			a. The Newton equation,196
+			b. Free particle motion on the torus,197
+			c. The mathematical pendulum,197
+			d. Central forces,198
+		3. Lagrangian mechanics,200
+			a. Uniqueness in the configuration space,200
+			b. The Lagrange equation,200
+			c. Lagrangian systems,201
+			d. Geodesic flows,202
+			e. The Legendre transform,203
+		4. Examples of geodesic flows,205
+			a. Manifolds with many symmetries,205
+			b. The sphere and the torus,206
+			c. Isometries of the hyperbolic plane,207
+			d. Geodesics of the hyperbolic plane,209
+			e. Compact factors,212
+			f. The dynamics of the geodesic flow on compact hyperbolic surfaces,214
+		5. Hamiltonian systems,219
+			a. Symplectic geometry,219
+			b. Cotangent bundles,222
+			c. Hamiltonian vector fields and flows,223
+			d. Poisson brackets,224
+			e. Integrable systems,226
+		6. Contact systems,229
+			a. Hamiltonian systems preserving a 1-form,229
+			b. Contact forms,231
+Part 2. Local analysis and orbit growth,235
+	6. Local hyperbolic theory and its applications,237
+		1. Introduction,237
+		2. Stable and unstable manifolds,239
+			a. Hyperbolic periodic orbits,239
+			b. Exponential splitting,241
+			c. The Hadamard-Perron Theorem,242
+			d. Proof of the Hadamard-Perron Theorem,244
+			e. The Inclination Lemma,257
+		3. Local stability of a hyperbolic periodic point,260
+			a. The Hartman-Grobman Theorem,260
+			b. Local structural stability,262
+		4. Hyperbolic sets,263
+			a. Definition and invariant cones,263
+			b. Stable and unstable manifolds,266
+			c. Closing Lemma and periodic orbits,269
+			d. Locally maximal hyperbolic sets,271
+		5. Homoclinic points and horseshoes,273
+			a. General horseshoes,274
+			b. Homoclinic points,274
+			c. Horseshoes near homoclinic points,276
+		6. Local smooth linearization and normal forms,278
+			a. Jets, formal power series, and smooth equivalence,278
+			b. General formal analysis,280
+			c. The hyperbolic smooth case,282
+	7. Transversality and genericity,287
+		1. Generic properties of dynamical systems,287
+			a. Residual sets and sets of first category,287
+			b. Hyperbolicity and genericity,289
+		2. Genericity of systems with hyperbolic periodic points,290
+			a. Transverse fixed points,290
+			b. The Kupka-Smale Theorem,291
+		3. Nontransversality and bifurcations,298
+			a. Structurally stable bifurcations,298
+			b. Hopf bifurcations,302
+		4. The theorem of Artin and Mazur,304
+	8. Orbit growth arising from topology,307
+		1. Topological and fundamental-group entropies,308
+		2. A survey of degree theory,310
+			a. Motivation,310
+			b. The degree of circle maps,310
+			c. Two definitions of degree for smooth maps,311
+			d. The topological definition of degree,315
+		3. Degree and topological entropy,316
+		4. Index theory for an isolated fixed point,318
+		5. The role of smoothness: The Shub-Sullivan Theorem,323
+		6. The Lefschetz Fixed-Point Formula and applications,326
+		7. Nielsen theory and periodic points for toral maps,330
+	9. Variational aspects of dynamics,335
+		1. Critical points of functions, Morse theory, and dynamics,336
+		2. The billiard problem,339
+		3. Twist maps,349
+			a. Definition and examples,349
+			b. The generating function,352
+			c. Extensions,354
+			d. Birkhoff periodic orbits,355
+			e. Global minimality of Birkhoff periodic orbits,361
+		4. Variational description of Lagrangian systems,365
+		5. Local theory and the exponential map,367
+		6. Minimal geodesics,372
+		7. Minimal geodesics on compact surfaces,376
+Part 3. Low-dimensional phenomena,379
+	10. Introduction: What is low-dimensional dynamics?,381
+		a. Motivation,381
+		b. The intermediate value property and conformality,382
+		c. Very low-dimensional and low-dimensional systems,384
+		d. Areas of low-dimensional dynamics,385
+	11. Homeomorphisms of the circle,387
+		1. Rotation number,387
+		2. The Poincaré classification,393
+			a. Rational rotation number,393
+			b. Irrational rotation number,395
+			c. Orbit types and measurable classification,398
+	12. Circle diffeomorphisms,401
+		1. The Denjoy Theorem,401
+		2. The Denjoy example,403
+		3. Local analytic conjugacies for Diophantine rotation number,405
+		4. Invariant measures and regularity of conjugacies,410
+		5. An example with singular conjugacy,412
+		6. Fast-approximation methods,415
+			a. Conjugacies of intermediate regularity: Smooth cocycles with wild coboundaries,415
+		7. Ergodicity with respect to Lebesgue measure,419
+	13. Twist maps,423
+		1. The Regularity Lemma,423
+		2. Existence of Aubry-Mather sets and homoclinic orbits,425
+			a. Aubry-Mather sets,425
+			b. Invariant circles and regions of instability,430
+		3. Action functional, minimal and ordered, orbits,434
+			a. Minimal action,434
+			b. Minimal orbits,436
+			c. Average action and minimal measures,439
+			d. Stable sets for Aubry-Mather sets,440
+		4. Orbits homoclinic to Aubry-Mather sets,441
+		5. Nonexistence of invariant circles and localization of Aubry-Mather sets,447
+	14. Flows on surfaces and related dynamical systems,451
+		1. Poincaré-Bendixson theory,452
+			a. The Poincaré-Bendixson Theorem,452
+			b. Existence of transversals,453
+		2. Fixed-point-free flows on the torus,457
+			a. Global transversals,457
+			b. Area-preserving flows,458
+		3. Minimal sets,460
+		4. New phenomena,464
+			a. The Cherry flow,464
+			b. Linear flow on the octagon,465
+		5. Interval exchange transformations,470
+			a. Definitions and rigid intervals,470
+			b. Coding,472
+			c. Structure of orbit closures,473
+			d. Invariant measures,475
+			e. Minimal nonuniquely ergodic interval exchanges,476
+		6. Application to flows and billiards,479
+			a. Classification of orbits,479
+			b. Parallel flows and billiards in polygons,480
+		7. Generalizations of rotation number,483
+			a. Rotation vectors for flows on the torus,483
+			b. Asymptotic cycles,484
+			c. Fundamental class and smooth classification of area-preserving flows,486
+	15. Continuous maps of the interval,489
+		1. Markov covers and partitions,489
+		2. Entropy, periodic orbits, and horseshoes,493
+		3. The Sharkovsky Theorem,500
+		4. Maps with zero topological entropy,505
+		5. The kneading theory,511
+		6. The tent model,514
+	16. Smooth maps of the interval,519
+		1. The structure of hyperbolic repellers,519
+		2. Hyperbolic sets for smooth maps,520
+		3. Continuity of entropy,525
+		4. Full families of unimodal maps,526
+Part 4. Hyperbolic dynamical systems,529
+	17. Survey of examples,531
+		1. The Smale attractor,532
+		2. The DA (derived from Anosov) map and the Plykin attractor,537
+			a. The DA map,537
+			b. The Plykin attractor,540
+		3. Expanding maps and Anosov automorphisms of nilmanifolds,541
+		4. Definitions and basic properties of hyperbolic sets for flows,544
+		5. Geodesic flows on surfaces of constant negative curvature,549
+		6. Geodesic flows on compact Riemannian manifolds with negative sectional curvature,551
+		7. Geodesic flows on rank-one symmetric spaces,555
+		8. Hyperbolic Julia sets in the complex plane,559
+	18. Topological properties of hyperbolic sets,565
+		1. Shadowing of pseudo-orbits,565
+		2. Stability of hyperbolic sets and Markov approximation,571
+		3. Spectral decomposition and specification,574
+			a. Spectral decomposition for maps,574
+			b. Spectral decomposition for flows,576
+			c. Specification,577
+		4. Local product structure,581
+		5. Density and growth of periodic orbits,583
+		6. Global classification of Anosov diffeomorphisms on tori,587
+		7. Markov partitions,591
+	19. Metric structure of hyperbolic sets,597
+		1. Hölder structures,597
+			a. The invariant class of Hölder-continuous functions,597
+			b. Hölder continuity of conjugacies,598
+			c. Hölder continuity of orbit equivalence for flows,600
+			d. Hölder continuity and differentiability of the unstable distribution,601
+			e. Hölder continuity of the Jacobian,607
+		2. Cohomological equations over hyperbolic dynamical systems,608
+			a. The Livschitz Theorem,608
+			b. Smooth invariant measures for Anosov diffeomorphisms,611
+			c. Time change and orbit equivalence for hyperbolic flows,612
+			d. Equivalence of torus extensions,612
+	20. Equilibrium states and smooth invariant measures,615
+		1. Bowen measure,615
+		2. Pressure and the variational principle,623
+		3. Uniqueness and classification of equilibrium states,628
+			a. Uniqueness of equilibrium states,628
+			b. Classification of equilibrium states,636
+		4. Smooth invariant measures,637
+			a. Properties of smooth invariant measures,638
+			b. Smooth classification of Anosov diffeomorphisms on the torus,640
+			c. Smooth classification of contact Anosov flows on 3-manifolds,642
+		5. Margulis measure,643
+		6. Multiplicative asymptotic for growth of periodic points,651
+			a. Local product flow boxes,651
+			b. The multiplicative asymptotic of orbit growth,654
+Supplement. Dynamical systems with nonuniformly hyperbolic behavior by Anatole Katok and Leonardo Mendoza,659
+	1. Introduction,659
+	2. Lyapunov exponents,660
+		a. Cocycles over dynamical systems,660
+		b. Examples of cocycles,663
+		c. The Multiplicative Ergodic Theorem,665
+		d. Osedelec-Pesin ε-Reduction Theorem,666
+		e. The Ruelle inequality,669
+	3. Regular neighborhoods,672
+		a. Existence of regular neighborhoods,673
+		b. Hyperbolic points, admissible manifolds, and the graph transform,675
+	4. Hyperbolic measures,678
+		a. Preliminaries,679
+		b. The Closing Lemma,683
+		c. The Shadowing Lemma,689
+		d. Pseudo-Markov covers,690
+		e. The Livschitz Theorem,692
+	5. Entropy and dynamics of hyperbolic measures,693
+		a. Hyperbolic measures and hyperbolic periodic points,693
+		b. Continuous measures and transverse homoclinic points,694
+		c. The Spectral Decomposition Theorem,697
+		d. Entropy, horseshoes, and periodic points for hyperbolic measures,698
+Appendix. Background Material,703
+	1. Basic topology,703
+		a. Topological spaces,703
+		b. Homotopy theory,707
+		c. Metric spaces,708
+	2. Functional analysis,711
+	3. Differentiable manifolds,715
+		a. Differentiable manifolds,715
+		b. Tensor bundles,721
+		c. Exterior calculus,723
+		d. Transversality,725
+	4. Differential geometry,727
+	5. Topology and geometry of surfaces,730
+	6. Measure theory,731
+		a. Basic notions,731
+		b. Measure and topology,734
+	7. Homology theory,735
+	8. Lie groups,738
+Notes,741
+Hints and answers to the exercises,765
+References,781
+Index,793

@@ -1,0 +1,151 @@
+d=0
+Title Page,5
+Contents,7
+	Contents Volume I,7
+	Contents Volume II,14
+d=18
+Chapter 12 General Theory of Unbounded Operators in Hilbert Spaces,1
+	1 Definition of an Unbounded Operator. The Graph of an Operator,1
+		1.1 Definitions,1
+		1.2 Graphs of Operators,2
+	2 Closed and Closable Operators. Differential Operators,5
+		2.1 Closed Operators,5
+		2.2 Closable Operators,6
+		2.3 Differential Operators,8
+	3 The Adjoint Operator,11
+		3.1 Definition and Properties of the Adjoint Operator,11
+		3.2 The Second Adjoint Operator,15
+		3.3 The Closed Graph Theorem,16
+	4 Defect Numbers of General Operators,18
+		4.1 Deficient Subspaces,18
+		4.2 Defect Numbers,20
+	5 Hermitian and Selfadjoint Operators. General Theory,22
+		5.1 Hermitian Operators,23
+		5.2 Criterion of Selfadjointness,24
+		5.3 Semibounded Operators,25
+	6 Isometric and Unitary Operators. Cayley Transformation,29
+		6.1 Defect Numbers of Isometric Operators,29
+		6.2 Direct Cayley Transformation,30
+		6.3 Inverse Cayley Transformation,32
+	7 Extensions of Hermitian Operators to Selfadjoint Operators,34
+		7.1 The Construction of Extensions,35
+		7.2 Von Neumann Formulas,37
+Chapter 13 Spectral Decompositions of Selfadjoint, Unitary, and Normal Operators. Criteria of Selfadjointness,41
+	1 The Resolution of the Identity and Its Properties,42
+		1.1 The Resolution of the Identity,42
+		1.2 Theorem on Extension,46
+	2 The Construction of Spectral Integrals,48
+		2.1 Integrals of Simple Functions,48
+		2.2 Integrals of Bounded Measurable Functions,51
+		2.3 Integrals of Unbounded Measurable Functions,52
+		2.4 Other Properties of Spectral Integrals,54
+	3 Image of a Resolution of the Identity. Change of Variables in Spectral Integrals. Product of Resolutions of the Identity,58
+		3.1 Image of a Resolution of the Identity,58
+		3.2 Product of Resolutions of the Identity,60
+	4 Spectral Decomposition of Bounded Selfadjoint Operators,63
+		4.1 The Spectral Theorem,63
+		4.2 Functions of Operators and Their Spectrum,70
+	5 Spectral Decompositions for Unitary and Bounded Normal Operators,73
+		5.1 Spectral Theorem for Unitary Operators,73
+		5.2 Spectral Theorem for Normal Operators,78
+	6 Spectral Decompositions of Unbounded Operators,82
+		6.1 Selfadjoint Operators,82
+		6.2 Stone's Formula,86
+		6.3 Commuting Operators,87
+		6.4 The Function E_λ,88
+		6.5 The Case of Normal Operators,89
+	7 Spectral Representation of One-Parameter Unitary Groups and Operator Differential Equations,95
+		7.1 Stone's Theorem,95
+		7.2 Operator Differential Equations,100
+	8 Evolutionary Criteria of Selfadjointness,102
+		8.1 The Schrödinger Criterion of Selfadjointness,102
+		8.2 The Hyperbolic Criterion of Selfadjointness,106
+		8.3 The Parabolic Criterion of Selfadjointness,107
+	9 Quasianalytic Criteria of Selfadjointness and Commutability,108
+		9.1 The Quasianalytic Criterion of Selfadjointness,108
+		9.2 Other Criteria of Selfadjointness,111
+		9.3 Commutability of Operators,113
+	10 Selfadjointness of Perturbed Operators,114
+Chapter 14 Rigged Spaces,117
+	1 Hilbert Riggings,117
+		1.1 Positive and Negative Norms,117
+		1.2 Operators in Chains,123
+	2 Rigging of Hilbert Spaces by Linear Topological Spaces,125
+		2.1 Topological Spaces,125
+		2.2 Projective Limits of Spaces,127
+		2.3 Riggings Constructed by Using Projective Limits,130
+	3 Sobolev Spaces in Bounded Domains,135
+		3.1 The δ-Function,135
+		3.2 Embeddings of Sobolev Spaces,137
+	4 Sobolev Spaces in Unbounded Domains. Classical Spaces of Test Functions,141
+		4.1 The δ-Function,141
+		4.2 Embeddings of Weighted Sobolev Spaces,145
+		4.3 The Classical Spaces of Test Functions,147
+	5 Tensor Products of Spaces,152
+		5.1 Tensor Products of Spaces,152
+		5.2 Tensor Products of Operators,154
+		5.3 Tensor Products of Chains,156
+		5.4 Projective Limits,157
+	6 The Kernel Theorem,158
+		6.1 Hilbert Riggings,159
+		6.2 Nuclear Riggings,163
+		6.3 Bilinear Forms,165
+		6.4 One More Kernel Theorem,167
+	7 Completions of a Space with Respect to Two Different Norms,169
+		7.1 Completions with Respect to Two Different Norms,169
+		7.2 Examples,170
+	8 Semibounded Bilinear Forms,172
+		8.1 Lemma on Hilbert Riggings,173
+		8.2 Positive Forms,173
+		8.3 Semibounded Forms,176
+		8.4 Form Sums of Operators,181
+Chapter 15 Expansion in Generalized Eigenvectors,185
+	1 Differentiation of Operator-Valued Measures and Resolutions of the Identity,186
+		1.1 Differentiation of Operator-Valued Measures,186
+		1.2 Differentiation of a Resolution of the Identity,190
+		1.3 The Case of a Nuclear Rigging,191
+	2 Generalized Eigenvectors and the Projection Spectral Theorem,192
+		2.1 The Case of a Selfadjoint Operator,192
+		2.2 The Case of a Normal Operator,196
+		2.3 Families of Commuting Operators,198
+		2.4 Cyclic Vectors,200
+	3 Fourier Transformation in Generalized Eigenvectors and the Direct Integral of Hilbert Spaces,200
+		3.1 Fourier Transformation,200
+		3.2 The Direct Integral of Hilbert Spaces,202
+	4 Expansion in Eigenfunctions of Carleman Operators,205
+		4.1 The Inverse Theorem,205
+		4.2 Nonquasinuclear Riggings,206
+		4.3 Carleman Operators,208
+Chapter 16 Differential Operators,211
+	1 Theorem on Isomorphisms for Elliptic Operators,211
+		1.1 Preliminary Information,211
+		1.2 The Principal Result,214
+	2 Local Smoothing of Generalized Solutions of Elliptic Equations,222
+		2.1 Generalized Solutions Inside a Domain,222
+		2.2 Smoothing Inside a Domain,224
+		2.3 Smoothing up to the Boundary,230
+	3 Elliptic Differential Operators in a Domain with Boundary,233
+		3.1 The Case of a Bounded Domain,233
+		3.2 The Case of an Unbounded Domain,237
+	4 Differential Operators in ℝᴺ,239
+		4.1 The Operator of Multiplication,239
+		4.2 Perturbation of an Operator,240
+		4.3 Expressions with Constant Coefficients,240
+		4.4 Semibounded Expressions,242
+		4.5 Nonsmooth Potentials,243
+		4.6 The Schrödinger Operator as a Form Sum,246
+	5 Expansion in Eigenfunctions and Green's Function of Elliptic Differential Operators,248
+		5.1 Generalized Eigenfunctions of Differential Operators,248
+		5.2 Green's Function (Kernel of the Resolvent),251
+		5.3 The Carleman Property of Elliptic Operators,257
+		5.4 The Laplace Operator,263
+	6 Ordinary Differential Operators,264
+		6.1 Theorem on Smoothing of Solutions,264
+		6.2 Selfadjointness of Differential Operators,269
+		6.3 Green's Function,273
+		6.4 Expansion in Generalized Eigenfunctions,275
+		6.5 The Spectral Matrix,276
+		6.6 Classical Fourier Transformation,278
+Bibliographical Notes,281
+References,283
+Index,289

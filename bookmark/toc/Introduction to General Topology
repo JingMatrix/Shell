@@ -1,0 +1,78 @@
+d=1
+Preface to the Revised Edition,5
+Preface,7
+Contents,11
+d=13
+1. Logical Warm-up,1
+	1. Statements and Their Truth Values,1
+	2. Negation, Conjunction, Disjunction and Truth Tables,4
+	3. Logical Implications,9
+	4. Deductions and Logical Precision,15
+2. Preliminaries,26
+	1. Sets and Functions,26
+	2. Sets with Additional Structures,41
+	3. Preliminaries from Analysis,50
+3. Motivation for Topology,61
+	1. What is Topology?,61
+	2. Geometry and Topology,65
+	3. From Geometry to Metric Spaces,73
+4. Topological Spaces,80
+	1. Definition of a Topological Space,80
+	2. Examples of Topological Spaces,85
+	3. Bases and Sub-bases,92
+	4. Subspaces,99
+5. Basic Concepts,104
+	1. Closed Sets and Closure,104
+	2. Neighbourhoods, Interior and Accumulation Points,110
+	3. Continuity and Related Concepts,117
+	4. Making Functions Continuous, Quotient Spaces,124
+6. Spaces with Special Properties,132
+	1. Smallness Conditions on a Space,132
+	2. Connectedness,141
+	3. Local Connectedness and Paths,149
+7. Separation Axioms,159
+	1. Hierarchy of Separation Axioms,159
+	2. Compactness and Separation Axioms,168
+	3. The Urysohn Characterisation of Normality,177
+	4. Tietze Characterisation of Normality,182
+8. Products and Coproducts,189
+	1. Cartesian Products of Families of Sets,189
+	2. The Product Topology,196
+	3. Productive Properties,203
+	4. Countably Productive Properties,209
+9. Embedding and Metrisation,217
+	1. Evaluation Functions into Products,217
+	2. Embedding Lemma and Tychonoff Embedding,221
+	3. The Urysohn Metrisation Theorem,224
+10. Nets and Filters,228
+	1. Definition and Convergence of Nets,228
+	2. Topology and Convergence of Nets,237
+	3. Filters and Their Convergence,241
+	4. Ultrafilters and Compactness,248
+11. Compactness,254
+	1. Variations of Compactness,254
+	2. The Alexander Sub-base Theorem,261
+	3. Local Compactness,266
+	4. Compactifications,269
+12. Complete Metric Spaces,281
+	1. Complete Metrics,281
+	2. Consequences of Completeness,287
+	3. Some Applications,295
+	4. Completions of a Metric,302
+13. Category Theory,309
+	1. Basic Definitions and Examples,309
+	2. Functors and Natural Transformations,315
+	3. Adjoint Functors,324
+	4. Universal Objects and Categorical Notions,331
+14. Uniform Spaces,339
+	1. Uniformities and Basic Definitions,339
+	2. Metrisation,347
+	3. Completeness and Compactness,356
+15. Selected Topics,364
+	1. Function Spaces,364
+	2. Paracompactness,371
+	3. Use of Ordinal Numbers,380
+	4. Topological Groups,387
+Miscellaneous Exercises,394
+References,401
+Index,405

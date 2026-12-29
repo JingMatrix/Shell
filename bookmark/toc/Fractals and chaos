@@ -1,0 +1,199 @@
+d=0
+List of Chapters,8
+Foreword by Peter W. Jones (2003),10
+d=13
+Preface (2003),1
+Part I. Quadratic Julia and Mandelbrot Sets,9
+	C1. Introduction to papers on quadratic dynamics: a progression from seeing to discovering (2003),9
+		1. The progression from seeing to discovering,10
+			1.1 Definition and a key quotation from Adrien Douady,10
+			1.2 Motivation for investigating the Mandelbrot set and a sketch of key observations,11
+				1.2.1 Orbits, their limit points or cycles, and the “filled-in” Julia sets,11
+				1.2.2 M⁰ versus M,12
+				1.2.3 A structure made of “atoms” combined in a big “molecule”,12
+				1.2.4 The “satellites” or “offshore islands.” Pearls in the pigsty,14
+				1.2.5 The web-like structures linking the islands to create a connected set M,17
+				1.2.6 “Stellate structures” and uncanny resemblances between Julia sets and the “corresponding” corners of the Mandelbrot set,19
+				1.2.7 The conjecture that the Hausdorff–Besicovitch dimension of the boundary of M is 2,20
+		2. An inconsequential issue examined closely: which were the “first pictures” of the Mandelbrot set?,20
+			2.1 In mathematics, a picture cannot be interesting in itself, but only for the descriptions and investigations that it triggers,20
+			2.2 Computing at Harvard in 1980,21
+			2.3 How the main picture of M 1980n{C3} became the tack of the town,21
+		3. The discovery of the Mandelbrot set contributed to the rebirth of experimental mathematics,23
+			3.1 A key fact that is perennially misunderstood and misinterpreted: many sciences, especially early on, encounter periods during which a well-trained and skillful eye is essential,23
+			3.2 The culture of mathematics during the 1960s and 1970s,25
+			3.3 A changed mood in mathematics?,26
+		4. Summary,26
+	C2. Acknowledgments related to quadratic dynamics (2003),27
+		1. Szolem Mandelbrojt (1899–1983),27
+		2. First encounter with Nicolas Bourbaki,28
+		3. Two days at Normale and the continuing fallout,30
+		4. Early encounter with Fatou–Julia,31
+		5. How Hadamard (posthumously) triggered my return to iteration,32
+		6. The Julia–Fatou theory, revived and brought to fuller glory,33
+		7. First encounters with Adrien Douady and John H. Hubbard,34
+		8. Change of mood and “fracas”,36
+		9. Postscript,36
+	C3. Fractal aspects of the iteration of z → λz(1−z) for complex λ and z (M1980n),37
+		1. Introduction,38
+		2. The λ-fractal Q,39
+			2.1. The domain of confluence ℒ, and its fractal boundary,39
+			2.2. The transformed domain ℳ using the often-invoked transformed variable w = (2z−1)λ/2,41
+			2.3. The domains of non confluent, or K-confluent, stable cycles,41
+			2.4. The radial patterns in the distribution of the domains of non confluence,42
+		3. The z-fractal ℱ(λ),42
+			3.1. Definition,42
+			3.2. Exceptional values of λ for which ℱ(λ) is a standard shape,43
+			3.3. The shape of ℱ(λ) when λ ∈ ℒ,43
+			3.4. The shape of ℱ(λ) when λ ∈ Q−ℒ,46
+			3.5. The shape of ℱ(λ) when (λ) is an irrational boundary point of ℒ,46
+			3.6. The shape of ℱ(λ) when λ ∉ Q,47
+		4. The z-fractal ℱ(λ) as fractal attractor,47
+		5. Digression concerning “strange attractors”,48
+			5.1. First point,48
+			5.2. Second point,49
+	C4. Cantor and Fatou dusts; self-squared dragons (M1982F),52
+	C5. The complex quadratic map and its M-set (M1983p),73
+		1. Discussion of Figures 1a to 1e. Illustration of the action of z → f(z, μ) = z² − μ on a large complex circle. Sequences of algebraic curves approximating the repeller (Julia) sets ℱ*(μ),74
+		2. Discussions of Figures 2a to 2f. Classification of the values of μ by the topology of ℱ(μ). The sets ℳ₀ and ℳ. Sequences of algebraic curves approximating ℳ₀ and ℳ. The continent, islands, stellate structures, devil's causeways,76
+			2.1. Construction of the ℳ₀ and ℳ sets,76
+			2.2. The continental subset of ℳ₀,77
+			2.3. The shape of the ℳ-set near the value μ_∞ at the rightmost tip of the continental subset,79
+			2.4. The big island to the right of the continent. Other islands,79
+			2.5. The inverse of bifurcation: the notion of confluence,82
+			2.6. The atoms' and the islands' intrinsic coordinates. Homologous points,82
+			2.7. “Universality class” argument to explain why the islands are alike,83
+			2.8. “Universality class” argument to explain the shape of ℱ*(μ) when μ* lies in an island,83
+			2.9. Rough estimates of the counterparts of the ratio δ for bifurcations of order > 2,84
+		3. Discussion of Figures 7 to 10. The repeller stack for real μ and complex z. Illustrations of the influence of the value of μ on the shape and the topology of the repeller (Julia) set ℱ*(μ),87
+			3.1. Computation of the stack,87
+			3.2. The ribs and veils,87
+			3.3. Superstable μs,88
+			3.4. Chaotic μs,88
+			3.5. Stable but not superstable μs,89
+			3.6. The shell,92
+			3.7. Basic observations,94
+			3.8. Interpretation of the bottom portion of the inside view of the shell. Bifurcations,94
+			3.9. Interpretation of the top portions of the inside and outside views of the shell. The Myrberg intervals of μ,95
+			3.10. Interpretation of some horizontal or vertical sections of the stack,95
+	C6. Bifurcation points and the “n squared” approximation and conjecture (M1985g), illustrated by M.L. Frame and K. Mitchell,96
+		1. Empirical observations on the radicals of M_λ,98
+		2. A mathematical conjecture whose validity would account for the above observations,98
+	C7. The “normalized radical” of the M-set (M1985g),100
+		1. Introduction,101
+		2. The normalized ℛ. Definition, absence of self-overlap,101
+		3. Circles that osculate ℛ, and proof that the complement of ℛ can be covered by a σ-lune,105
+		4. Euler's number-theoretical function φ(n) and kin,107
+		5. Value of the fractal dimension D of the boundary of ℛ,108
+		6. Rank-size probability distributions suggested by the subradicals of ℛ,108
+		7. The number-theoretical function ν(n),109
+	C8. The boundary of the M-set is of dimension 2 (M1985g),110
+	C9. Certain Julia sets include smooth components (M1985g),114
+	C10. Domain-filling sequences of Julia sets, and intuitive rationale for the Siegel discs (M1985g),117
+		1. Introduction,117
+		2. Background: Peano curves,118
+		3. Siegel discs,118
+		4. Approximation of the golden parameter λ = exp(2πiσ) by a sequence of “bonds” or finite bifurcation values of λ,122
+		5. Approximation of the golden parameter λ = exp(2πiσ) by a sequence of superstable λ,122
+		6. A mathematical question,122
+		7. Siegel discs as limit of fractal dusts,124
+		8. History,124
+	C11. Continuous interpolation of the quadratic map and intrinsic tiling of the interiors of Julia sets (M1985n),125
+		Introduction,126
+		2. The Schröder function,127
+		3. The intrinsic tiling,128
+		4. Schröder interpolation of z² − μ to continuous time, in the fundamental tile,129
+		5. Dependence of the intrinsic tiling on λ,130
+		6. The backward attractor ℬ, intersection of the 𝒥-set with the boundary of the fundamental tile, and the leaves of the fundamental tile,130
+		7. Observations relative to the limit |λ| → 1, when approached radially,134
+		8. Case when λ ∈ ℳ⁰ but |λ| > 1 and |λ−2| > 1,135
+		9. The superstable case,135
+Part II. Nonquadratic Rational Dynamics,137
+	C12. Introduction to chaos in nonquadratic dynamics: rational functions devised from doubling formulas (2003),137
+		1. Examples of maps of the form z → λz(1−z^k),138
+		2. Three chaotic maps studied by Lattès based on functions for which the doubling formula is a rational function,139
+			2.1 Background,139
+			2.1. Lattès,139
+			2.2 The map g(z) = (1/2)(z + 1/z),141
+				2.2.1 Motivation following Lattès, via the doubling formula for the function z = cotan θ,141
+				2.2.2 Original motivation of the map g(z), following Cayley, via the solution of the equation z² − 1 = 0 by the Newton–Raphson method,141
+			2.3 The doubling formula for the Weierstrass elliptic function ℘(z) and the resulting rational maps,142
+				2.3.1 The map W₁(z) = (1/4)(1+z²)²/[z(z²−1)] and the original Lattès chaos on the plane,142
+				2.3.2 Weierstrass elliptic functions ℘(z) and their doubling formula,142
+				2.3.3 Variant chaotic map,144
+		3. A multiplying factor λ creates the one-parameter families of maps λg(z), λW₁(z), and λW₂(z), each of which includes as special case a map known to be chaotic,144
+	C13. The map z → λ(z + 1/z) and roughening of chaos from linear to planar (computer-assisted homage to K. Hokusai) (M1984k),146
+		1. Summary. Relativity of the notion of chaos,148
+		2. When λ is real, and |λ| > 1, iteration is orderly except on ℱ*,149
+		3. Non-real λs that satisfy |λ| < 1,149
+		4. From a flat sea to a Great Wave: computer-assisted homage to Katsushika Hokusai (1760–1849) (Figure 2),150
+		5. First path beyond the Great Wave. The Myrberg scenario of bifurcations,151
+		6. Second path beyond the Great Wave. A scenario of spiraling towards chaos (Figure 4),152
+	C14. Two nonquadratic rational maps, devised from Weierstrass doubling formulas (1979–2003),157
+		1. The Lattès function W₁(z) and the map z → λW₁(z),158
+			1.1 Real parameter λ Julia sets whose “elements” are “San Marco dragons”,158
+			1.2 Julia set element bounded by self-avoiding “Jordan curves”,158
+			1.3 Julia sets for real values λ close to the chaos value λ = 1,159
+			1.4 “Advance shadows” of the Mandelbrot-set-to-be,161
+			1.5 Preimage of the quadrant {Re z, Im z} under iterations of λW₁(z),168
+		2. The variant function W₂(z) and the map z → λW₂(z),169
+			2.1 A Julia set for a parameter λ not close to the chaos value λ = 1,169
+			2.2 “Advance shadows” of the Mandelbrot-set-to-be,169
+Part III. Iterated Nonlinear Function Systems and the Fractal Limit Sets of Kleinian Groups,171
+	C15. Introduction to papers on Kleinian groups, their fractal limit sets, and IFS: history, recollections, and acknowledgments (2003),171
+		1. The early history of Poincaré's great innovation, one he chose to call “Kleinian” groups,172
+		2. The study of Kleinian groups and their limit sets is filled with fractals-to-be; they did not arise only as counterexamples but also as “inevitable developments of the theories of analytic functions and of differential equations”,172
+		3. Algorithms for constructing the fractal limit sets of Kleinian groups, more precisely, of groups based on inversions,174
+		4. An unexpected and probably meaningful hundred year delay,175
+		5. Was the progress from pictures for their own sake, to pictures that open new mathematical vistas pre-ordained?,176
+		6. The notion of IFS (iterated function system or schemes) or decomposable dynamical systems,176
+		7. Multifractal invariant measures on Kleinian groups,177
+	C16. Self-inverse fractals, Apollonian nets, and soap (M1982F),178
+	C17. Symmetry by dilation or reduction, fractals, roughness (M2002w),193
+	C18. Self-inverse fractals osculated by sigma-discs and limit sets of inversion (“Kleinian”) groups (M1983m),205
+Part IV. Multifractal Invariant Measures,221
+	C19. Introduction to measures that vanish exponentially almost everywhere: DLA and Minkowski (2003),221
+		1. Between mathematical esoterica and physics,221
+		2. Multifractal/Hölder spectrum: for small and large α; zeros and exponential zeros,223
+			2.1 The barest sketch of multifractals (M1969b, M1972j and M1974f),223
+			2.2 The α_max = ∞ “anomaly”,223
+			2.3 Measures with exponential zeros almost everywhere: definition,224
+		3. Placing the Minkowski measure among other multifractal invariant measures generated by some special Kleinian groups,225
+			3.1 A basic construction: three equal and equally spaced circles,225
+			3.2 Noncritical cases; multifractality of the invariant measure and Hölder analysis,226
+			3.3 The “critical case” when the common radius ρ of C₁, C₂, and C₃ takes the value ρ_crit = √3,226
+		4. Sketch of the diffusion-limited aggregates,226
+			4.1 Construction of DLA,226
+			4.2 An ironic story: accepting certain “anomalies” in the harmonic measure around DLA as “real” spurred the search for analogous anomalies in mathematical structures and led to Minkowski's casual plaything,229
+			4.2 The physical validity of the motivation from DLA has been questioned,229
+			4.3 DLA is a very difficult but fascinating topic,230
+	C20. Invariant multifractal measures in chaotic Hamiltonian systems and related structures (Gutzwiller & M 1988),231
+		1. Introduction,231
+		2. First example: a simple problem from arithmetic,231
+		3. Second example, motivated by Fuchsian groups,233
+		4. Third example, motivated by a Hamiltonian system,235
+	C21. The Minkowski measure and multifractal anomalies in invariant measures of parabolic dynamic systems (M1993s),239
+		1. The Minkowski measure on the interval [0, 1],241
+		2. The functions f(α) and f_ε(α) of the Minkowski measure,242
+			2.1. The theoretical function f(α),242
+			2.2. The problem of inferring the shape of f(α) from data,244
+			2.4. The method of moments as applied to the Minkowski distribution,244
+			2.5. The method of distributions,245
+			2.6. The method of distributions as applied to the Minkowski measure,246
+			2.7. Is f(α) a useful notion in the case of the Minkowski μ?,248
+		3. Remarks,248
+			3.1. On continuous models as approximations and on “thermodynamics”,248
+			3.2. Parabolic versus hyperbolic dynamical systems,250
+			3.3. In lieu of conclusion,250
+		4. Acknowledgements,250
+	C22. Harmonic measure on DLA and extended self-similarity (M & Evertsz 1991),251
+Part V. Background and History,259
+	C23. The inexhaustible function z squared plus c (1982–2003),259
+	C24. The Fatou and Julia stories (2003),268
+		1. Pierre Fatou (1878–1929),268
+		2. Gaston Julia (1893–1978),271
+		3. The Fatou–Julia story,272
+		3. Fatou and Julia after 1917,275
+	C25. Mathematical analysis while in the wilderness (2003),276
+Cumulative Bibliography,281
+Index,299

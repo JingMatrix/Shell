@@ -1,0 +1,70 @@
+d=1
+Contents,4
+Preface,7
+1 Introduction,11
+d=12
+	1.1 The Spectrum of Applications,1
+	1.2 Brief Historical Perspective,3
+	1.3 Local Averages and Their Extremes,7
+	1.4 Synopsis of New Results,10
+2 Fundamentals of Analysis of Random Fields,20
+	2.1 Types of Random Fields,21
+	2.2 Basic Probabilistic Description,25
+	2.3 Expectation and Conditional Expectation,37
+	2.4 Characteristic Functions,44
+	2.5 Gaussian and Related Distributions,48
+	2.6 Optimal Linear Prediction and Updating,56
+	2.7 Purely Random Fields and Markov Processes,62
+	2.8 Poisson and Related Random Fields,73
+3 Second-Order Analysis of Homogeneous Random Fields,78
+	3.1 Correlation Function of a Homogeneous Random Field,79
+	3.2 Spectral Representation of Random Processes on the Line,84
+	3.3 Spectral Analysis of Random Fields on the Plane,92
+	3.4 Spectral Analysis for General Homogeneous Random Fields,99
+	3.5 Input-Output Relations for Invariant Linear Systems,105
+	3.6 Derivatives and Local Integrals of Random Fields,110
+	3.7 Moving Average and Autoregressive Models,119
+	3.8 Space-Time Correlation Structure: Basic Relations,128
+4 Spectral Parameters, Level Excursions, and Extremes,138
+	4.1 Spectral Moments and Related Parameters,139
+	4.2 Directional Derivatives of a Random Field,148
+	4.3 Basic Envelope Statistics,150
+	4.4 Threshold Crossing Statistics and Extremes,155
+	4.5 Expected Size of Regions of Excursion,165
+	4.6 Statistics of Level Excursions and Extremes,170
+	4.7 Spectral Parameters of Common Correlation Models,174
+	4.8 Some Extensions to Nonhomogeneous Random Fields,182
+5 Local Average Processes on the Line,184
+	5.1 Variance Function and Scale of Fluctuation,185
+	5.2 Covariance of Local Averages,195
+	5.3 Analytical Models for the Variance Function,202
+	5.4 Mean Square Derivative and Spectral Moments,208
+	5.5 Level Crossing Statistics and Maximum Value Distribution,213
+	5.6 Invariant and Regenerative Properties,217
+	5.7 Composite Random Processes and Fractional Noise,221
+	5.8 Parallel Results for Random Series and Point Processes,229
+6 Two-Dimensional Local Average Processes,234
+	6.1 Variance Function and Measure of Correlation,235
+	6.2 Important Special Cases,240
+	6.3 Conditional Variance Functions and Scales of Fluctuation,245
+	6.4 Covariance of Local Averages,253
+	6.5 Statistics of Level Excursions and Extremes,257
+	6.6 Derived Two-Dimensional Fields,262
+	6.7 Space-Time Processes: Frequency-Dependent Scale of Fluctuation,266
+	6.8 Effect of Spatial Averaging on Frequency Content,275
+7 Multidimensional Local Average Processes,284
+	7.1 Variance Function and Correlation Measures,285
+	7.2 Conditional Variance Functions and Measures of Correlation,291
+	7.3 Space-Time Processes: Frequency-Dependent Variance Function,296
+	7.4 Some Space-Time Correlation Models,303
+	7.5 Covariance of Local Averages,305
+	7.6 Partial Derivatives of the Random Field of Local Averages,309
+	7.7 Statistics of Excursions and Extremes,313
+	7.8 Further Interpretations and Extensions,319
+8 New Perspectives on Analysis and Synthesis,326
+	8.1 Parameter Estimation in the Space-Time Domain,327
+	8.2 Estimation in the Frequency Domain,339
+	8.3 Analysis, Prediction, and Optimal Sampling,347
+	8.4 Review Oriented toward Applications,353
+References,364
+Index,373

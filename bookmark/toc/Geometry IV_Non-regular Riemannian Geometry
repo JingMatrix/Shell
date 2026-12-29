@@ -1,0 +1,143 @@
+d=0
+Contents,4
+d=5
+Preface,1
+I. Two-Dimensional Manifolds of Bounded Curvature (Yu.G. Reshetnyak),3
+	Contents,3
+	Chapter 1. Preliminary Information,6
+		§1. Introduction,6
+			1.1. General Information about the Subject of Research and a Survey of Results,6
+			1.2. Some Notation and Terminology,10
+		§2. The Concept of a Space with Intrinsic Metric,11
+			2.1. The Concept of the Length of a Parametrized Curve,11
+			2.2. A Space with Intrinsic Metric. The Induced Metric,13
+			2.3. The Concept of a Shortest Curve,16
+			2.4. The Operation of Cutting of a Space with Intrinsic Metric,16
+		§3. Two-Dimensional Manifolds with Intrinsic Metric,18
+			3.1. Definition. Triangulation of a Manifold,18
+			3.2. Pasting of Two-Dimensional Manifolds with Intrinsic Metric,22
+			3.3. Cutting of Manifolds,30
+			3.4. A Side of a Simple Arc in a Two-Dimensional Manifold,31
+		§4. Two-Dimensional Riemannian Geometry,36
+			4.1. Differentiable Two-Dimensional Manifolds,36
+			4.2. The Concept of a Two-Dimensional Riemannian Manifold,37
+			4.3. The Curvature of a Curve in a Riemannian Manifold. Integral Curvature. The Gauss-Bonnet Formula,43
+			4.4. Isothermal Coordinates in Two-Dimensional Riemannian Manifolds of Bounded Curvature,48
+		§5. Manifolds with Polyhedral Metric,49
+			5.1. Cone and Angular Domain,49
+			5.2. Definition of a Manifold with Polyhedral Metric,53
+			5.3. Curvature of a Set on a Polyhedron. Turn of the Boundary. The Gauss-Bonnet Theorem,58
+			5.4. A Turn of a Polygonal Line on a Polyhedron,61
+			5.5. Characterization of the Intrinsic Geometry of Convex Polyhedra,63
+			5.6. An Extremal Property of a Convex Cone. The Method of Cutting and Pasting as a Means of Solving Extremal Problems for Polyhedra,64
+			5.7. The Concept of a K-Polyhedron,68
+	Chapter 2. Different Ways of Defining Two-Dimensional Manifolds of Bounded Curvature,71
+		§6. Axioms of a Two-Dimensional Manifold of Bounded Curvature. Characterization of such Manifolds by Means of Approximation by Polyhedra,71
+			6.1. Axioms of a Two-Dimensional Manifold of Bounded Curvature,71
+			6.2. Theorems on the Approximation of Two-Dimensional Manifolds of Bounded Curvature by Manifolds with Polyhedral and Riemannian Metric,76
+			6.3. Proof of the First Theorem on Approximation,77
+			6.4. Proof of Lemma 6.3.1,90
+			6.5. Proof of the Second Theorem on Approximation,94
+		§7. Analytic Characterization of Two-Dimensional Manifolds of Bounded Curvature,97
+			7.1. Theorems on Isothermal Coordinates in a Two-Dimensional Manifold of Bounded Curvature,97
+			7.2. Some Information about Curves on a Plane and in a Riemannian Manifold,105
+			7.3. Proofs of Theorems 7.1.1, 7.1.2, 7.1.3,112
+			7.4. On the Proof of Theorem 7.3.1,119
+	Chapter 3. Basic Facts of the Theory of Manifolds of Bounded Curvature,123
+		§8. Basic Results of the Theory of Two-Dimensional Manifolds of Bounded Curvature,123
+			8.1. A Turn of a Curve and the Integral Curvature of a Set,123
+			8.2. A Theorem on the Contraction of a Cone. Angle between Curves. Comparison Theorems,135
+			8.3. A Theorem on Pasting Together Two-Dimensional Manifolds of Bounded Curvature,141
+			8.4. Theorems on Passage to the Limit for Two-Dimensional Manifolds of Bounded Curvature,142
+			8.5. Some Inequalities and Estimates. Extremal Problems for Two-Dimensional Manifolds of Bounded Curvature,147
+		§9. Further Results. Some Additional Remarks,151
+	References,159
+II. Multidimensional Generalized Riemannian Spaces (V.N. Berestovskij and I.G. Nikolaev),165
+	Contents,165
+	Introduction,168
+		0.1. Riemannian Spaces,168
+		0.2. Generalized Riemannian Spaces,168
+		0.3. Riemannian Geometry and Generalized Riemannian Spaces,170
+		0.4. A Brief Characterization of the Article by Chapters,172
+		0.5. In What Sense Do the Stated Results Have Multidimensional Character?,174
+		0.6. Final Remarks on the Text,174
+	Chapter 1. Basic Concepts Connected with the Intrinsic Metric,175
+		§1. Intrinsic Metric, Shortest Curve, Triangle, Angle, Excess of a Triangle,175
+			1.1. Intrinsic Metric,175
+			1.2. Shortest Curve,176
+			1.3. Triangle,176
+			1.4. Angle,176
+			1.5. Excess,178
+		§2. General Propositions about Upper Angles,178
+		§3. The Space of Directions at a Point. K-Cone. Tangent Space,179
+			3.1. Direction,180
+			3.2. K-Cone,180
+			3.3. Tangent Space,181
+		§4. Remarks, Examples,181
+			4.1. Intrinsic Metric, Shortest Curve, Angles,181
+			4.2. An Assertion Completely Dual to Theorem 2.1, that is, the Corresponding Lower Bound for the Lower Angle Does not Hold,183
+			4.3. Tangent Space, Space of Directions,183
+	Chapter 2. Spaces of Curvature ⩽ K (and ⩾ K′),185
+		§5. Spaces of Curvature ⩽ K. The Domain R_K and its Basic Properties,185
+			5.1. Definition of a Space of Curvature ⩽ K,185
+			5.2. Basic Properties of the Domain R_K,186
+			5.3. The Domain P_K,188
+		§6. The Operation of Gluing,188
+			6.1. Gluing of Metric Spaces with Intrinsic Metric,188
+		§7. Equivalent Definitions of Upper Boundedness of the Curvature,189
+			7.1. Conditions under which a Space of Curvature ⩽ K is the Domain R_K,190
+			7.2. Connection with the Riemannian Definition of Curvature,191
+			7.3. Definition of Upper Boundedness of Curvature,192
+			7.4. Non-Expanding Maps in Spaces of Curvature ⩽ K,192
+			7.5. Boundedness of the Curvature from the Viewpoint of Distance Geometry,193
+		§8. Space of Directions, Tangent Space at a Point of a Space of Curvature ⩽ K,193
+			8.1. Conditions under which a Shortest Curve Goes out in each Direction,194
+			8.2. Intrinsic Metric in Ω_P,195
+			8.3. Tangent Space,196
+		§9. Surfaces and their Areas,196
+			9.1. The Definition of the Area of a Surface,196
+			9.2. Properties of Area,197
+			9.3. Ruled Surfaces in R_K,197
+			9.4. Isoperimetric Inequality,198
+			9.5. Plateau's Problem,198
+		§10. Spaces of Curvature both ⩽ K and ⩾ K′,198
+			10.1. Definition of a Space of Curvature both ⩽ K and ⩾ K′,199
+			10.2. Basic Properties of a Domain R_{K′,K},199
+			10.3. Equivalent Definitions of Boundedness of Curvature,201
+		§11. Remarks, Examples,201
+			11.1. Spaces of Curvature ⩽ K as a Generalization of Riemannian Spaces,201
+			11.2. Polyhedral Metrics,204
+			11.3. Spaces of Curvature ⩾ K′,205
+	Chapter 3. Spaces with Bounded Curvature,206
+		§12. C⁰-Riemannian Structure in Spaces with Bounded Curvature,207
+			12.1. Definition of a Space with Bounded Curvature,207
+			12.2. The Tangent Space at a Point of a Space with Bounded Curvature,208
+			12.3. Introduction of C⁰-Smooth Riemannian Structure,209
+		§13. Parallel Translation in Spaces with Bounded Curvature,210
+			13.1. Construction of a Parallel Translation,210
+			13.2. Statement of the Main Results,211
+			13.3. Plan of the Proof of the Main Results of §13,213
+		§14. Smoothness of the Metric of Spaces with Bounded Curvature,216
+			14.1. Statement of the Main Result,216
+			14.2. Plan of the Proof of Theorem 14.1,218
+		§15. Spaces with Bounded Curvature and Limits of Smooth Riemannian Metrics,220
+			15.1. Approximation of the Metric of a Space with Bounded Curvature by Smooth Riemannian Metrics,220
+			15.2. A Space of Riemannian Manifolds with Sectional Curvatures Bounded in Aggregate,222
+	Chapter 4. Existence of the Curvature of a Metric Space at a Point and the Axioms of Riemannian Geometry,225
+		§16. The Space of Directions of an Arbitrary Metric Space,226
+			16.1. Distance between Directions,226
+			16.2. Space of Directions,230
+		§17. Curvature of a Metric Space,230
+			17.1. Definition of Non-isotropic Riemannian Curvature,230
+			17.2. Existence of Curvature at a Point,231
+			17.3. Geometrical Meaning of Sectional Curvature,232
+			17.4. Isotropic Riemannian Curvature,235
+			17.5. Wald Curvature and its Connection with Isotropic Riemannian Curvature,235
+			17.6. Continuity of Curvature,236
+		§18. Axioms of Riemannian Geometry,237
+			18.1. Synthetic Description of C^{2,α}-Smooth Riemannian Manifolds,237
+			18.2. Synthetic Description of C^{m,α}-Smooth Riemannian Manifolds (m = 3, 4, ...),238
+			18.3. Isotropic Metric Spaces,240
+	References,241
+Author Index,245
+Subject Index,246

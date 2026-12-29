@@ -1,0 +1,120 @@
+d=0
+Preface,4
+Contents,6
+d=8
+Chapter I. Tensor analysis,1
+	1. Transformation of coördinates. The summation convention,1
+	2. Contravariant vectors. Congruences of curves,3
+	3. Invariants. Covariant vectors,6
+	4. Tensors. Symmetric and skew-symmetric tensors,9
+	5. Addition, subtraction and multiplication of tensors. Contraction,12
+	6. Conjugate symmetric tensors of the second order. Associate tensors,14
+	7. The Christoffel 3-index symbols and their relations,17
+	8. Riemann symbols and the Riemann tensor. The Ricci tensor,19
+	9. Quadratic differential forms,22
+	10. The equivalence of symmetric quadratic differential forms,23
+	11. Covariant differentiation with respect to a tensor gᵢⱼ,26
+Chapter II. Introduction of a metric,34
+	12. Definition of a metric. The fundamental tensor,34
+	13. Angle of two vectors. Orthogonality,37
+	14. Differential parameters. The normals to a hypersurface,41
+	15. N-tuply orthogonal systems of hypersurfaces in a Vₙ,43
+	16. Metric properties of a space Vₙ immersed in a Vₘ,44
+	17. Geodesics,48
+	18. Riemannian, normal and geodesic coördinates,53
+	19. Geodesic form of the linear element. Finite equations of geodesics,57
+	20. Curvature of a curve,60
+	21. Parallelism,62
+	22. Parallel displacement and the Riemann tensor,65
+	23. Fields of parallel vectors,67
+	24. Associate directions. Parallelism in a sub-space,72
+	25. Curvature of Vₙ at a point,79
+	26. The Bianchi identity. The theorem of Schur,82
+	27. Isometric correspondence of spaces of constant curvature. Motions in a Vₙ,84
+	28. Conformal spaces. Spaces conformal to a flat space,89
+Chapter III. Orthogonal ennuples,96
+	29. Determination of tensors by means of the components of an orthogonal ennuple and invariants,96
+	30. Coefficients of rotation. Geodesic congruences,97
+	31. Determinants and matrices,101
+	32. The orthogonal ennuple of Schmidt. Associate directions of higher orders. The Frenet formulas for a curve in a Vₙ,103
+	33. Principal directions determined by a symmetric covariant tensor of the second order,107
+	34. Geometrical interpretation of the Ricci tensor. The Ricci principal directions,113
+	35. Condition that a congruence of an orthogonal ennuple be normal,114
+	36. N-tuply orthogonal systems of hypersurfaces,117
+	37. N-tuply orthogonal systems of hypersurfaces in a space conformal to a flat space,119
+	38. Congruences canonical with respect to a given congruence,125
+	39. Spaces for which the equations of geodesics admit a first integral,128
+	40. Spaces with corresponding geodesics,131
+	41. Certain spaces with corresponding geodesics,135
+Chapter IV. The geometry of sub-spaces,143
+	42. The normals to a space Vₙ immersed in a space Vₘ,143
+	43. The Gauss and Codazzi equations for a hypersurface,146
+	44. Curvature of a curve in a hypersurface,150
+	45. Principal normal curvatures of a hypersurface and lines of curvature,152
+	46. Properties of the second fundamental form. Conjugate directions. Asymptotic directions,155
+	47. Equations of Gauss and Codazzi for a Vₙ immersed in a Vₘ,159
+	48. Normal and relative curvatures of a curve in a Vₙ immersed in a Vₘ,164
+	49. The second fundamental form of a Vₙ in a Vₘ. Conjugate and asymptotic directions,166
+	50. Lines of curvature and mean curvature,167
+	51. The fundamental equations of a Vₙ in a Vₘ in terms of invariants and an orthogonal ennuple,170
+	52. Minimal varieties,176
+	53. Hypersurfaces with indeterminate lines of curvature,179
+	54. Totally geodesic varieties in a space,183
+Chapter V. Sub-spaces of a flat space,187
+	55. The class of a space Vₙ,187
+	56. A space Vₙ of class p > 1,189
+	57. Evolutes of a Vₙ in an Sₙ₊ₚ,192
+	58. A subspace Vₙ of a Vₘ immersed in an Sₘ₊ₚ,195
+	59. Spaces Vₙ of class one,197
+	60. Applicability of hypersurfaces of a flat space,200
+	61. Spaces of constant curvature which are hypersurfaces of a flat space,201
+	62. Coördinates of Weierstrass. Motion in a space of constant curvature,204
+	63. Equations of geodesics in a space of constant curvature in terms of coördinates of Weierstrass,207
+	64. Equations of a space Vₙ immersed in a Vₘ of constant curvature,210
+	65. Spaces Vₙ conformal to an Sₙ,214
+Chapter VI. Groups of motions,221
+	66. Properties of continuous groups,221
+	67. Transitive and intransitive groups. Invariant varieties,225
+	68. Infinitesimal transformations which preserve geodesics,227
+	69. Infinitesimal conformal transformations,230
+	70. Infinitesimal motions. The equations of Killing,233
+	71. Conditions of integrability of the equations of Killing. Spaces of constant curvature,237
+	72. Infinitesimal translations,239
+	73. Geometrical properties of the paths of a motion,240
+	74. Spaces V₂ which admit a group of motions,241
+	75. Intransitive groups of motions,244
+	76. Spaces V₃ admitting a G₂ of motions. Complete groups of motions of order n(n+1)/2 − 1,245
+	77. Simply transitive groups as groups of motions,247
+Appendices,252
+	Appendix 1,252
+	Appendix 2,252
+	Appendix 3,252
+	Appendix 4,256
+	Appendix 5,256
+	Appendix 6,257
+	Appendix 7,257
+	Appendix 8,257
+	Appendix 9,257
+	Appendix 10,263
+	Appendix 11,263
+	Appendix 12,263
+	Appendix 13,264
+	Appendix 14,272
+	Appendix 15,272
+	Appendix 16,273
+	Appendix 17,273
+	Appendix 18,273
+	Appendix 19,274
+	Appendix 20,274
+	Appendix 21,276
+	Appendix 22,281
+	Appendix 23,282
+	Appendix 24,283
+	Appendix 25,284
+	Appendix 26,284
+	Appendix 27,284
+	Appendix 28,286
+	Appendix 29,286
+Bibliography,289
+	Additional Bibliography,293
+Index,301

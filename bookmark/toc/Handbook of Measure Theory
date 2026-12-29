@@ -1,0 +1,796 @@
+d=0
+Contents,3
+Preface,8
+List of Contributors,10
+d=11
+Part 1. Classical Measure Theory,1
+	1. History of Measure Theory (Djura Paunić),1
+		Introduction,3
+		1. Beginnings,3
+		2. The Greeks,4
+		3. Archimedes,6
+		4. Infinitesimal methods,8
+		5. Loss of measure,14
+		6. New beginning,18
+		7. Newly found measure,21
+		References,25
+	2. Some Elements of the Classical Measure Theory (Endre Pap),27
+		Introduction,29
+		1. Measurable functions,30
+			1.1. Classes of sets,30
+			1.2. Set functions,32
+			1.3. Step functions,34
+			1.4. Measurable functions,34
+		2. Measures,35
+			2.1. Positive measures,35
+			2.2. Measure spaces. Extension of measures,36
+			2.3. Completion of a measure space,38
+			2.4. Measures with finite variation,39
+			2.5. The variation of real-valued measures on a ring,40
+			2.6. Measurability with respect to a positive measure,41
+			2.7. Examples of measures,43
+			2.8. Lebesgue measure on ℝʳ,47
+		3. Integration,50
+			3.1. The immediate integral,51
+			3.2. Integral of positive step functions,53
+			3.3. Integral of positive functions,54
+			3.4. The classical integral,55
+			3.5. Lebesgue and Riemann integrals,59
+			3.6. Integration with respect to a real-valued measure,61
+			3.7. Density theorem,63
+			3.8. Absolutely continuous functions,63
+			3.9. Absolute continuity of measures,65
+			3.10. The Radon–Nikodým theorem,65
+			3.11. Conditional expectation,67
+			3.12. The Lebesgue–Stieltjes integral,68
+			3.13. Transformation of coordinates,68
+		4. Function spaces,69
+			4.1. Essentially bounded functions,69
+			4.2. The space Lᵖ(μ),70
+			4.3. Convergence of sequences of functions,71
+		5. Product measures and the convolution,72
+			5.1. Product measures,72
+			5.2. Repeated (iterated) integral,73
+			5.3. Infinite products,75
+			5.4. Convolution,77
+			5.5. Integral transforms,77
+		6. Regular measures,79
+			6.1. Topological measures,79
+			6.2. Convolution of measures,81
+		References,81
+	3. Paradoxes in Measure Theory (Miklós Laczkovich),83
+		Introduction,85
+		1. Paradoxical sets,86
+		2. Paradoxes in ℝⁿ for n ≥ 3 and in non-euclidean spaces,89
+		3. Invariant measures and amenable groups,92
+		4. Decompositions and perfect matchings,97
+		5. The type semigroup,98
+		6. Nonamenable actions and local commutativity,101
+		7. Marczewski's problem,108
+		8. Tarski's circle-squaring problem,110
+		9. The problem of equidecomposability with measurable pieces,115
+		10. Countable equidecomposability and countably additive invariant measures,117
+		11. The nonconstructive element in the paradoxes,119
+		References,120
+d=10
+	4. Convergence Theorems for Set Functions (Paolo de Lucia and Endre Pap),125
+		1. Introduction,127
+		2. Classical results,129
+			2.1. Exhaustive set functions,129
+			2.2. Cafiero uniform exhaustivity theorem,130
+			2.3. Nikodým convergence theorem,132
+			2.4. Vitali–Hahn–Saks theorem,133
+			2.5. Nikodým boundedness theorem,135
+			2.6. Drewnowski lemma,137
+			2.7. Cafiero theorem for additive set functions,138
+			2.8. Brooks–Jewett theorem and related results,139
+			2.9. Vitali–Hahn–Saks theorem for additive case,139
+			2.10. Counter-examples on algebras,143
+			2.11. Algebras with SCP and SIP,144
+		3. Related convergence theorems,146
+			3.1. Integration with respect to vector measures,146
+			3.2. Orlicz–Pettis theorem,146
+			3.3. Schur lemma and Phillips lemma,149
+			3.4. Rosenthal's lemma,150
+			3.5. Hewitt–Yosida theorem,152
+			3.6. Biting Lemma,153
+		4. The relation between boundedness and exhaustiveness,154
+		5. Diagonal theorem for triangular set function,156
+			5.1. α-boundedness,157
+			5.2. Diagonal theorems,160
+			5.3. SCP and SIP algebras,162
+		6. Dieudonné type theorems,163
+			6.1. Triangular set functions,164
+			6.2. Convergence theorem,168
+		7. Convergences of measures related to partial order,169
+			7.1. Nikodým type theorems for lattice-valued measures,169
+			7.2. Convergences of measures on orthomodular posets,170
+			7.3. General Nikodým type theorems,171
+		References,174
+	5. Differentiation (Brian S. Thomson),179
+		1. Preface,181
+		2. Introduction,181
+		3. Differentiation in ℝⁿ,183
+		4. Some motivation,184
+		5. Derivation bases,186
+			5.1. Covering relations,186
+			5.2. Derivation bases,187
+			5.3. The limit operation,188
+			5.4. The dual basis,190
+			5.5. Some properties of the dual,192
+			5.6. The variation,193
+			5.7. Growth estimates,194
+			5.8. Differentiation under strong Vitali assumptions,198
+			5.9. Topological considerations,200
+			5.10. Differential equivalence,202
+		6. Standard examples,203
+			6.1. A general construction,203
+			6.2. Derivation bases in a metric space,204
+			6.3. Measure contraction,204
+			6.4. Set contraction,205
+			6.5. Busemann–Feller bases,205
+			6.6. Federer's scheme,205
+			6.7. Net bases,206
+			6.8. Bases associated with a lifting,206
+			6.9. Self dual bases,207
+		7. Derivation bases in a metric space,207
+			7.1. Differentiation of the integral,208
+			7.2. The density property,212
+		8. Differentiation under strong Vitali assumptions,218
+		9. Strong Vitali conditions,222
+			9.1. Strong Vitali property,223
+			9.2. Classical proofs of the Vitali theorem,224
+			9.3. (Q)-Property,226
+			9.4. Besicovitch–Morse property,228
+		10. Weak Vitali covering properties,230
+			10.1. Weak halo properties,231
+		11. Derivation bases in ℝ,231
+			11.1. The ordinary derivative,232
+			11.2. The symmetric derivative,237
+			11.3. The sharp derivative,237
+			11.4. Density bases on ℝ,238
+			11.5. The approximate derivative,238
+		12. Derivation bases in ℝⁿ,239
+			12.1. The cube basis,239
+			12.2. The basis of centered balls,240
+			12.3. The interval basis,240
+			12.4. Rectangle basis,241
+			12.5. Regular bases,242
+			12.6. Star bases,242
+		13. De La Vallée Poussin theorem,243
+		14. The Radon–Nikodým theorem,244
+		15. Some further remarks,244
+		References,245
+d=9
+	6. Radon–Nikodým Theorems (Domenico Candeloro and Aljoša Volčič),249
+		1. Introduction,251
+		2. The σ-additive case,255
+		3. The finitely additive case,259
+		4. The Banach-valued case,265
+		5. Finitely additive Banach-valued measures,275
+		6. Further results,282
+		Appendix. Singularity and decomposition theorems,290
+		References,292
+	7. One-Dimensional Diffusions and Their Convergence in Distribution (James K. Brooks),295
+		Introduction,297
+		1. Brownian motion,297
+			Introduction,297
+			1.1. Definitions,298
+			1.2. Mappings of Brownian motion,298
+			1.3. Markov times and the strong Markov property,300
+			1.4. Further properties of Brownian motion,301
+		2. One dimensional diffusions,304
+			Introduction,304
+			2.1. The setting,304
+			2.2. Definitions and properties,305
+			2.3. The scale function,306
+			2.4. Speed measure,307
+			2.5. Local time for Brownian motion,309
+			2.6. Time changing Brownian motion,310
+		3. Weak convergence of diffusions,313
+			Introduction,313
+			3.1. Preliminaries,313
+			3.2. The general convergence theorem,314
+			3.3. Convergence of diffusions,321
+		4. Diffusions as a limit of stretched Brownian motions and stretched random walks,330
+			Introduction,330
+			4.1. Stretched Brownian motion,330
+			4.2. Diffusions as a limit of stretched random walks,335
+			4.3. Natural time,340
+		References,342
+d=8
+Part 2. Vector Measures,345
+	8. Vector Integration in Banach Spaces and Application to Stochastic Integration (Nicolae Dinculeanu),345
+		Introduction,347
+		1. Preliminaries,348
+			1.1. Banach spaces,348
+			1.2. Measurable functions,348
+			1.3. Integral of step functions,349
+			1.4. Measurability with respect to a positive measure,350
+		2. The Bochner integral,351
+			2.1. The seminorm,351
+			2.2. Bochner integrability,352
+			2.3. The Bochner integral,353
+			2.4. The spaces Lᵖ_F(μ),354
+		3. Integration with respect to measures with finite variation,356
+			3.1. Measures with finite variation,356
+			3.2. Integration with respect to a measure with finite variation,357
+			3.3. The indefinite integral,359
+			3.4. The Radon–Nikodým theorem,361
+		4. Semivariation of vector measures,364
+			4.1. The semivariation,364
+			4.2. Semivariation and norming spaces,365
+			4.3. Semivariation of σ-additive measures,366
+			4.4. The family m_{F,Z} of measures,367
+			4.5. Extension of measures,367
+			4.6. Extension of positive measures,368
+			4.7. Extension of σ-additive measures,369
+			4.8. Canonical extensions,369
+			4.9. Canonical extension of additive measures,370
+		5. Integration with respect to a measure with finite semivariation,371
+			5.1. Measurability with respect to a vector measure,371
+			5.2. The seminorm m̃_{F,G}(f),372
+			5.3. The space 𝓕_D(m̃_{F,G}),374
+			5.4. The integral,375
+			5.5. Convergence theorems,376
+			5.6. The indefinite integral of measures with finite semivariation,377
+			5.7. Integral representation of linear operations on Lᵖ-spaces,378
+			5.8. The Riesz representation theorem,379
+		6. The Stieltjes integral,379
+			6.1. The variation and the semivariation of a function,380
+			6.2. Semivariation and norming spaces,381
+			6.3. The measure associated to a function,382
+			6.4. The Stieltjes integral,383
+		7. The stochastic integral,386
+			7.1. Notations and definitions,386
+			7.2. The measure I_X. Summable processes,387
+			7.3. The stochastic integral,388
+			7.4. Convergence theorems,390
+			7.5. Summability of the stochastic integral,391
+			7.6. Local summability and local integrability,391
+		8. Processes with integrable variation or integrable semivariation,392
+			8.1. Processes with finite variation or semivariation,392
+			8.2. Optional and predictable stochastic measures,393
+			8.3. The measure μ_X,394
+			8.4. Summability of processes with integrable variation or integrable semivariation,395
+		9. Martingales,396
+		References,398
+d=7
+	9. The Riesz Theorem (Joe Diestel and Johan Swart),401
+		Introduction,403
+		1. .The classical Riesz Theorem,404
+			1.1. A brief historical discussion,404
+			1.2. The abstract characterization of C(K) as a Banach lattice,406
+			1.3. The abstract characterization of C(K) as a Banach algebra,406
+			1.4. The Josefson–Nissenzweig Theorem,408
+		2. The Riesz Theorem and the Hahn–Banach theorem,411
+			2.1. The dual of the injective tensor product of two Banach spaces,411
+			2.2. Choquet's representation theorem,413
+			2.3. The Stone–Weierstrass theorem,417
+			2.4. The Pietsch domination theorem,419
+		3. The Riesz Theorem for operators,421
+			3.1. Weakly compact operators on C(K),421
+			3.2. The Dunford–Pettis property and property V,422
+			3.3. Absolutely summing, integral and nuclear operators on C(K),424
+		4. The Riesz theorem for vector-valued continuous function spaces,430
+		5. Notes and remarks,435
+			5.1. Notes and remarks to Section 1,436
+			5.2. Notes and remarks to Section 2,437
+			5.3. Notes and remarks to Section 3,439
+			5.4. Notes and remarks to Section 4,440
+			5.5. Notes and remarks on tensor products,441
+		References,444
+d=6
+	10. Stochastic Processes and Stochastic Integration in Banach Spaces (James K. Brooks),449
+		Introduction,451
+		1. Stochastic integration in Banach spaces,451
+			Introduction,451
+			1.1. Notation and definitions,452
+			1.2. The stochastic measure,453
+			1.3. The summability question,454
+			1.4. The stochastic integral,458
+			1.5. Closures of subsets in 𝓕_{F,G}(X),461
+			1.6. Completeness of the space L¹_{F,G}(X),462
+			1.7. Stopping the stochastic integral,464
+			1.8. Convergence theorems in L¹_{F,G}(X),466
+			1.9. Weak completeness and compactness of L¹_{F,G}(𝓑, X),467
+			1.10. Local summability and local integrability,468
+			1.11. Itô's formula,469
+			1.12. Further extensions of the stochastic integral,477
+		2. Regularity and the Doob–Meyer decomposition of abstract quasimartingales,478
+			Introduction,478
+			2.1. Notation,479
+			2.2. The Doléans function,480
+			2.3. The mean variation of X and quasimartingales,480
+			2.4. Regularity of quasimartingales,481
+			2.5. Cadlag modification without RNP,493
+			2.6. The Doob–Meyer decomposition of quasimartingales,496
+		Appendix A,497
+			A.1. The Doléans function,497
+			A.2. Mean variation,498
+			A.3. Quasimartingales,499
+			A.4. Right continuous quasimartingales,500
+		References,501
+Part 3. Integration Theory,503
+	11. Daniell Integral and Related Topics (M. Díaz Carrillo),503
+		Introduction,505
+		1. Daniell integral extension,505
+			1.1. Daniell systems of functions and their first extensions,505
+			1.2. Daniell upper and lower integrals. Summable functions,506
+			1.3. Characterisations and extensions of integrable functions,508
+			1.4. Generalisations and related topics,511
+		2. Integral representations for linear functionals,514
+			2.1. Measures induced by integrals. Daniell–Stone theorem,514
+			2.2. Related results and applications,516
+			2.3. The interplay between measure and topology. Riesz representation theorem,519
+		3. The abstract Fubini theorem,521
+		4. The Radon–Nikodým theorem,522
+		5. Integral norms. Local integral metrics and Daniell–Loomis integrals,524
+		Acknowledgements,526
+		References,526
+	12. Pettis Integral (Kazimierz Musiał),531
+		Introduction,533
+		1. Preliminaries,534
+		2. Measurable functions,535
+		3. Scalar integrals, basic properties,538
+		4. Pettis integral,541
+		5. Limit theorems,550
+		6. The range of the Pettis integral,553
+		7. Universal integrability,557
+		8. Pettis integral property,558
+		9. Weak Radon–Nikodým property and related properties,560
+		10. Conditional expectation,568
+		11. Differentiation,570
+		12. Fubini theorem,572
+		13. Spaces of Pettis integrable functions,573
+			13.1. Space of all Pettis integrable functions,573
+			13.2. Functions satisfying the strong law of large numbers,575
+			13.3. Functions with integrals of bounded variation,577
+			13.4. LLN(μ, X) equipped with the variation norm of integrals,578
+			13.5. Bounded Pettis integrable functions,579
+		References,580
+	13. The Henstock–Kurzweil Integral (Benedetto Bongiorno),587
+		Introduction,589
+		1. Partitions and Riemann sums,589
+		2. The Henstock–Kurzweil integral on the real line,590
+			2.1. The primitives,592
+			2.2. Convergence theorems,593
+		3. Further Riemann-type integrals on the real line,596
+			3.1. The McShane integral,596
+			3.2. The C-integral,596
+			3.3. Integrals induced by differentiation bases,597
+		4. Multidimensional Riemann-type integrals,599
+			4.1. The Henstock–Kurzweil integral,600
+			4.2. The α-regular Henstock–Kurzweil integral,601
+			4.3. The regular Henstock–Kurzweil integral,602
+			4.4. The ρ-integral,602
+			4.5. The divergence theorem,603
+			4.6. Fubini's theorem,608
+		5. The Henstock–Kurzweil integral of vector valued functions,608
+		6. The Henstock–Kurzweil integral on general spaces,609
+		References,610
+d=5
+	14. Set-Valued Integration and Set-Valued Probability Theory: An Overview (Christian Hess),617
+		1. Introduction,619
+		2. Notations and preliminaries,620
+		3. Integration of strongly measurable multifunctions,622
+		4. Weakly measurable multifunctions and graph-measurable multifunctions,629
+		5. The Aumann integral,634
+		6. The set-valued conditional expectation of closed valued multifunctions,639
+		7. Set-valued measures,643
+		8. The probability distribution of a measurable multifunction,647
+		9. Set-valued strong laws of large numbers,652
+			9.1. Convergence in the Hausdorff metric topology,652
+			9.2. Convergence in the sense of Painlevé–Kuratowski,654
+		10. Set-valued martingales,658
+		11. Gaussian multifunctions. The set-valued Central Limit Theorem,660
+		12. Set-valued versions of the Fatou Lemma,662
+		13. Epigraphical convergence,663
+		14. Concluding remarks,665
+		References,666
+d=4
+Part 4. Topological Aspects of Measure Theory,675
+	15. Density Topologies (Władysław Wilczyński),675
+		Introduction,677
+		1. Points of density of linear sets,678
+		2. Density topology,682
+		3. Approximately continuous functions,686
+		4. Density topology in Euclidean space,691
+		5. Ψ-density topologies on the real line,693
+		6. Another local property of measurable sets,700
+		References,700
+	16. FN-Topologies and Group-Valued Measures (Hans Weber),703
+		Introduction,705
+		1. Definition and generation of FN-topologies,706
+		2. Exhaustivity,709
+		3. σ-submeasures and completeness,713
+		4. σ-order continuity and order continuity,716
+		5. Extension of FN-topologies and of measures,719
+			5.1. Extension of σ-order continuous FN-topologies and σ-additive measures,719
+			5.2. Extension of exhaustive FN-topologies and exhaustive measures,724
+		6. The completion of topological Boolean rings and the system FNₑ(R) of exhaustive FN-topologies,726
+		7. More on the μ-topology,732
+		8. Decomposition of exhaustive measures,734
+		9. Connectedness,738
+		10. Vitali–Hahn–Saks and Nikodým theorems,739
+		References,741
+d=3
+	17. On Products of Topological Measure Spaces (Stratos Grekas),745
+		Introduction,747
+		1. A central problem in topological measure theory,747
+			1.1. Review of terminology,748
+			1.2. On product measures,748
+			1.3. Fremlin's example and related results,751
+		2. On the 'product-like' structure of the Haar measure on a compact group,752
+		3. Topological liftings for product measures,755
+			3.1. Baire, Borel and Strong liftings,756
+			3.2. On the existence of Baire strong liftings,757
+		Acknowledgements,762
+		References,762
+	18. Perfect Measures and Related Topics (Doraiswamy Ramachandran),765
+		Introduction,767
+		0. Preliminaries,767
+		1. Compact measures,769
+		2. Perfect measures,771
+		3. Measures on product spaces,773
+		4. The marginal problem,775
+		5. Monge–Kantorovich duality spaces,776
+		6. Regular conditional probabilities,778
+		7. Independence and Blackwell spaces,779
+		8. Standard measure spaces,780
+		9. Mixtures of perfect measures,781
+		10. Disintegrations,781
+		References,783
+Part 5. Order and Measure Theory,787
+	19. Riesz Spaces and Ideals of Measurable Functions (Martin Väth),787
+		1. Preliminaries,789
+		2. Riesz spaces of measurable functions,790
+			2.1. Riesz spaces,790
+			2.2. Dedekind completeness and support,792
+			2.3. Order convergence and topology,796
+			2.4. Bibliographical remarks,797
+		3. Locally solid ideals of measurable functions,798
+			3.1. Ideals and bands in Riesz spaces,798
+			3.2. Ideals of measurable functions,800
+			3.3. Comparison of various sorts of convergence,803
+			3.4. Bibliographical remarks,805
+		4. Ideal spaces,805
+			4.1. Preideal spaces,805
+			4.2. Fatou property and perfectness,808
+			4.3. Completeness,810
+			4.4. Convergence theorems,811
+			4.5. Bibliographical remarks,813
+		5. Order duals,815
+			5.1. The associate space,815
+			5.2. Applications to ideal spaces on product measures,817
+			5.3. Order duals of a Riesz space,818
+			5.4. Duals of ideals of measurable functions,820
+			5.5. Bibliographical remarks,822
+		References,822
+d=2
+	20. Measures on Quantum Structures (Anatolij Dvurečenskij),827
+		1. Introduction,829
+		2. States on quantum logics,831
+			2.1. Orthomodular lattices and orthomodular posets,831
+			2.2. Orthoalgebras and effect algebras,833
+			2.3. Decompositions of states,836
+		3. Gleason's measures,840
+			3.1. Introduction,840
+			3.2. Generalizations of Gleason's theorem,842
+			3.3. Gleason's theorem and completeness criteria of inner product spaces,848
+		4. States on MV-algebras,853
+		5. Measures on BCK-algebras,856
+			5.1. Commutative BCK-algebras with the relative cancellation property,856
+			5.2. Measures on commutative BCK-algebras with the relative cancellation property,858
+		6. States on pseudo MV-algebras,860
+			6.1. Pseudo MV-algebras,860
+			6.2. States and pseudo MV-algebras,863
+			6.3. Existence of states,865
+		7. Conclusion,866
+		References,866
+	21. Probability on MV-Algebras (Beloslav Riečan and Daniele Mundici),869
+		1. Background on MV-algebras,871
+			Prologue: Operator algebras and MV-algebras,871
+			1.1. MV-algebras: basic notions,872
+			1.2. Representation of semisimple MV-algebras,873
+			1.3. MV-algebras and ℓ-groups,874
+			1.4. Tribes and σ-complete MV-algebras,876
+			1.5. The Loomis–Sikorski theorem for MV-algebras,877
+			1.6. Bibliographical remarks,878
+		2. States and observables,879
+			2.1. States and observables in MV-algebras,879
+			2.2. Independence,883
+			2.3. Kolmogorov's construction,884
+			2.4. Functions of several observables,885
+			2.5. The MV-algebraic central limit theorem,886
+			2.6. MV-algebraic laws of large numbers,888
+			2.7. Bibliographical remarks,889
+		3. MV-algebras with product,890
+			3.1. Product and joint observables,891
+			3.2. Conditional expectation,893
+			3.3. Upper and lower limits,895
+			3.4. Individual ergodic theorem,897
+			3.5. Bibliographical remarks,898
+		4. Finitely additive measures,899
+			4.1. Basics,900
+			4.2. Entropy of dynamical systems,901
+			4.3. Entropy of full tribes,903
+			4.4. Bibliographical remarks,904
+		5. Open problems,905
+		References,906
+d=1
+	22. Measures on Clans and on MV-Algebras (Giuseppina Barbieri and Hans Weber),911
+		Introduction,913
+		1. MV-algebras and clans,914
+			1.1. Basic properties of MV-algebras,914
+			1.2. The centre of an MV-algebra,916
+			1.3. Representation of MV-algebras,918
+			1.4. Loomis–Sikorski theorem,919
+			1.5. Decomposition of complete MV-algebras,919
+		2. Submeasures on MV-algebras,921
+		3. Real-valued measures on MV-algebras,923
+			3.1. The space ba(L),923
+			3.2. Representation of real-valued measures,927
+		4. Uniform MV-algebras,927
+			4.1. The lattice 𝓛𝓤𝓐(L),927
+			4.2. Decomposition of order continuous uniform MV-algebras,930
+			4.3. The lattice 𝓛𝓤𝓐(L, w),933
+			4.4. The uniformity generated by a measure,934
+		5. Measures on MV-algebras with values in a locally convex space,936
+			5.1. Representation of measures,936
+			5.2. Decomposition theorems,938
+			5.3. Hammer–Sobczyk's decomposition theorem and Lyapunov's theorem,939
+			5.4. Vitali–Hahn–Saks–Nikodým theorem and Nikodým boundedness theorem,941
+			5.5. Extension of measures,943
+		References,944
+d=0
+	23. Triangular Norm-Based Measures (Dan Butnariu and Erich Peter Klement),947
+		1. Introduction,949
+		2. Triangular norms, fuzzy subsets,949
+		3. T-tribes,956
+		4. T-measures and their representation by Markov kernels,958
+		5. Integral representation of T_L-measures,964
+		6. Integral representation of monotone T_λ-measures,970
+		7. Decomposition of monotone T_λ-measures,973
+		8. Jordan decomposition of bounded T_L-measures,983
+		9. Jordan decomposition of finite T_L-measures,988
+		10. Absolute continuity of T_L-measures,991
+		11. Vector T_L-measures with Darboux property,992
+		12. Nonatomic T_L-measures,997
+		13. A Liapounoff type theorem for T_L-measures,1004
+		14. A Liapounoff type theorem for T_λ-measures,1006
+		References,1007
+Part 6. Geometric Measure Theory,1011
+	24. Geometric Measure Theory: Selected Concepts, Results and Problems (Miroslav Chlebík),1011
+		Introduction,1013
+		1. Preliminaries from measure theory,1013
+		2. Structure theory for integral dimensional sets,1017
+		3. Densities of measures and rectifiability,1020
+			3.1. Preiss's theorem,1020
+			3.2. Related results and problems,1022
+			3.3. Besicovitch ½-problem,1023
+		4. Sets of finite perimeter,1025
+		5. Measure-theoretic calculus of variations,1027
+			5.1. Normal and integral currents,1028
+			5.2. Closure and compactness theorem,1033
+			5.3. Regularity of minimal surfaces,1034
+		References,1035
+	25. Fractal Measures (Kenneth J. Falconer),1037
+		1. Introduction,1039
+		2. Hausdorff and packing measures and dimensions,1039
+			2.1. Hausdorff measures,1039
+			2.2. Packing measures,1041
+			2.3. Calculation of Hausdorff and packing measures and dimensions,1042
+			2.4. Geometric measure theory,1044
+			2.5. Geometry of Hausdorff measures and dimensions,1046
+			2.6. Subsets of finite measure,1047
+		3. Measures with a fractal structure,1047
+			3.1. Local dimensions,1047
+			3.2. Dimension decomposition,1048
+			3.3. Multifractal measures,1049
+			3.4. Geometry of multifractal measures,1051
+		References,1051
+Part 7. Relation to Transformation and Duality,1055
+	26. Positive and Complex Radon Measures in Locally Compact Hausdorff Spaces (T.V. Panchapagesan),1055
+		Introduction,1057
+		1. Preliminaries,1057
+		2. Regular extensions of (positive) measures,1059
+		3. Complex Radon measures and their properties,1062
+		4. Regular extensions of positive and complex measures,1068
+		5. Bounded complex Radon measures,1071
+		6. Characterizations of complex Radon measures,1073
+		7. Isomorphic representations of 𝓚(T)*, 𝓚(T, ℝ)*, 𝓚(T)*_b and 𝓚(T, ℝ)*_b,1077
+		8. Applications,1081
+		9. Generalization to Radon vector measures,1086
+		References,1090
+	27. Measures on Algebraic–Topological Structures (Piotr Zakrzewski),1091
+		Introduction,1093
+		1. Invariant measures on arbitrary G-spaces,1094
+		2. Nonmeasurable sets for invariant measures,1102
+		3. Extensions of invariant measures,1107
+		4. Invariant measures on Polish groups,1109
+		5. Invariant measures on Polish G-spaces,1114
+		6. Isometrically invariant measures on Euclidean spaces,1123
+		References,1127
+	28. Liftings (Werner Strauss, Nikolaos D. Macheras and Kazimierz Musiał),1131
+		Introduction,1133
+		1. Terminology,1133
+		2. Existence of liftings and densities,1135
+		3. Liftings for functions,1140
+		4. Liftings on topological spaces,1147
+		5. Liftings on topological groups,1154
+		6. Permanence of liftings,1157
+			6.1. Liftings in products,1157
+			6.2. Strong liftings in products,1161
+			6.3. Liftings on projective limits,1163
+			6.4. Various Fubini products,1166
+			6.5. Applications of Fubini products to stochastic processes,1168
+		7. Liftings for abstract valued functions,1170
+		8. Liftings and densities with respect to ideals of sets,1173
+		9. Beyond 𝓛^∞(μ),1174
+		10. Further applications,1175
+		References,1178
+	29. Ergodic Theory (Frank Blume),1185
+		Introduction,1187
+		1. Basic examples,1189
+		2. Ergodic theorems,1192
+		3. Ergodicity,1196
+		4. Recurrence,1200
+		5. Mixing,1203
+		6. More about convergence in ergodic theory,1210
+		7. Entropy and information,1214
+		8. Constructions in ergodic theory,1226
+		References,1231
+d=-1
+	30. Generalized Derivatives (Endre Pap and Arpad Takači),1237
+		Introduction,1239
+		1. Sobolev spaces and derivatives,1239
+			1.1. Introduction,1239
+			1.2. Sobolev spaces,1242
+			1.3. Imbedding theorems and traces of functions,1244
+		2. Distributional derivatives,1246
+			2.1. Introduction,1246
+			2.2. Distribution spaces,1248
+			2.3. Fundamental solutions,1251
+		3. The Mikusiński operational calculus,1254
+			3.1. Introduction,1254
+			3.2. Operators,1254
+		References,1259
+Part 8. Relation to the Foundations of Mathematics,1261
+	31. Real Valued Measurability, Some Set-Theoretic Aspects (Aleksandar Jovanović),1261
+		Introduction,1263
+		0. Notation,1264
+		1. RVM - first equiconsistency,1268
+		2. Cardinal monotony,1274
+		3. Nonregular ultrafilter,1277
+		4. Rudin–Keisler order,1279
+		5. Measures and normal Moore spaces,1281
+		6. Counting remarks,1283
+		7. Some complementary results,1286
+		8. Set-theoretic measure theory,1288
+		References,1290
+d=-2
+	32. Nonstandard Analysis and Measure Theory (Peter A. Loeb),1295
+		1. Introduction,1297
+		2. Extending the real number system,1297
+		3. Calculus,1300
+		4. Further principles,1303
+		5. Set-theoretic measure theory,1303
+		6. A lattice approach to measure theory,1305
+		7. Internal functionals on continuous functions,1312
+		8. Lebesgue measure,1314
+		9. Representing measures in potential theory,1314
+		10. Poisson process,1316
+		11. Anderson's Brownian motion,1317
+		12. The martingale convergence theorem,1319
+		13. On an infinite number of independent random variables,1322
+		14. Exact law of large numbers and independence,1326
+		References,1327
+Part 9. Non-Additive Measures,1329
+	33. Monotone Set Functions-Based Integrals (Pietro Benvenuti, Radko Mesiar and Doretta Vivona),1329
+		1. Introduction,1331
+		2. Choquet and Sugeno integrals,1333
+			2.1. Preliminaries,1333
+			2.2. Basic and simple functions,1334
+			2.3. Choquet integral,1336
+			2.4. Sugeno integral,1340
+			2.5. Similarity of Choquet and Sugeno integrals,1342
+		3. Pseudo-additions and pseudo-multiplications,1343
+			3.1. Pseudo-addition ⊕,1343
+			3.2. Pseudo-difference ⊖,1345
+			3.3. Pseudo-multiplication ⊙,1345
+			3.4. Additional conditions with pseudo-ring structures,1348
+		4. General fuzzy integral,1352
+			4.1. Integral of simple functions,1354
+			4.2. Integral of measurable functions,1358
+			4.3. Additional properties of integral with pseudo-ring operations,1361
+			4.4. Extension of the integral to [-F, F],1363
+		5. Examples,1364
+		6. Conclusions,1376
+		Acknowledgement,1377
+		References,1377
+d=-3
+	34. Set Functions over Finite Sets: Transformations and Integrals (Michel Grabisch),1381
+		1. Introduction,1383
+		2. Set functions over finite sets,1383
+		3. Transformations of set functions,1385
+		4. The Choquet and Šipoš integrals,1390
+		5. k-additive measures,1392
+		6. The ordinal case: the Sugeno integral,1395
+		References,1400
+d=-4
+	35. Pseudo-Additive Measures and Their Applications (Endre Pap),1403
+		Introduction,1405
+		1. Pseudo-additive measures and integrals based on them,1406
+			1.1. Pseudo operations,1406
+			1.2. Pseudo-additive measures,1408
+			1.3. Pseudo-integral,1413
+			1.4. Pseudo-convolution,1415
+			1.5. The Riesz type theorem,1422
+		2. Applications,1424
+			2.1. Probabilistic metric spaces,1424
+			2.2. Fuzzy numbers,1426
+			2.3. Information theory,1428
+			2.4. System theory,1430
+			2.5. Optimization and morphism with the probability,1430
+			2.6. Pseudo-linear operators,1433
+		3. Idempotent integral as limit of g-integrals,1436
+			3.1. Pseudo-operations,1436
+			3.2. Measures and integrals,1438
+		4. Applications on nonlinear PDE,1440
+			4.1. Hamilton–Jacobi equation with non-smooth Hamiltonian,1440
+			4.2. Bellman differential equation for multicriteria optimization problems,1443
+			4.3. Stochastic optimization,1445
+			4.4. Option pricing,1448
+		5. Non-commutative and non-associative pseudo-operations,1449
+			5.1. Applications on nonlinear PDE,1452
+			5.2. Corresponding pseudo-measure,1454
+		6. Conditional distributive real semiring,1458
+			6.1. Conditional distributivity,1458
+			6.2. Hybrid probability-possibilistic measure and integral,1458
+	36. Qualitative Possibility Functions and Integrals (Didier Dubois and Henri Prade),1469
+		1. Introduction,1471
+		2. Set-relations and ordinal belief structures,1472
+			2.1. Basic postulates of confidence relations,1472
+			2.2. Basic examples of confidence relations,1473
+			2.3. Representing confidence relations by set-functions,1475
+		3. Qualitative possibility theory,1477
+			3.1. Possibility distributions,1478
+			3.2. Information content of a possibility distribution,1479
+			3.3. Interpretation of possibility distributions,1481
+			3.4. Refined possibility relations,1483
+		4. Conditional possibility and plausible inference,1486
+			4.1. Qualitative conditioning,1487
+			4.2. Plausible inference with a possibility distribution,1488
+			4.3. Universal possibilistic entailment,1491
+			4.4. Probabilistic interpretations of plausible inference,1494
+		5. Independence in qualitative possibility theory,1496
+			5.1. The paradoxes of probabilistic independence,1496
+			5.2. The minimum rule in possibility theory,1498
+			5.3. Possibilistic independence between variables,1499
+			5.4. Possibilistic event independence based on conditioning,1502
+			5.5. Qualitative independence and belief revision,1505
+		6. Qualitative integrals,1506
+			6.1. Possibilistic integrals,1507
+			6.2. Axiomatics for possibilistic integrals,1510
+			6.3. Sugeno integrals,1513
+			6.4. Comparing functions without commensurateness,1515
+		7. Conclusion,1518
+		References,1518
+	37. Measures of Information (Wolfgang Sander),1523
+		Introduction,1525
+		1. Probabilistic and non-probabilistic information measures,1526
+		2. Branching inset information measures,1531
+		3. Recursivity and generalized additivity,1534
+		4. Recursive measures of multiplicative type,1536
+		5. Regular weighted (l, m)-additive measures of degree (α, β),1540
+		6. Subadditive information measures for random vectors,1543
+		7. Information measures in a theory of evidence,1546
+		8. Measures of fuzziness,1550
+		9. Weighted entropies,1555
+		10. Summary,1561
+		References,1562
+d=-5
+Author Index,1567
+d=-6
+Subject Index,1587
